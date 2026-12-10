@@ -1,0 +1,7 @@
+.spotlight {
+  text-align: center;
+}
+
+.spotlight:not(:empty) {
+  margin: 1rem 0;
+}

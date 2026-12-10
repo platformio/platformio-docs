@@ -1,0 +1,113 @@
+name: Build
+
+on:
+  push:
+    branches: [develop, master]
+  pull_request:
+  # Publishes both channels in one commit: stable from `master`, latest from
+  # `develop`. Use it for the first deploy or to rebuild everything.
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        # `master` is the stable channel at `/`, everything else is latest
+        # at `/latest/`
+        channel: >-
+          ${{ github.event_name == 'workflow_dispatch' && fromJSON('["stable", "latest"]')
+          || (github.ref == 'refs/heads/master' || github.base_ref == 'master') && fromJSON('["stable"]')
+          || fromJSON('["latest"]') }}
+    env:
+      DOCS_CHANNEL: ${{ matrix.channel }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          # A manual run builds each channel from its branch
+          ref: ${{ github.event_name == 'workflow_dispatch' && (matrix.channel == 'stable' && 'master' || 'develop') || '' }}
+          # "Last updated" dates come from the git history
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Typecheck
+        run: npm run typecheck
+
+      # Fails on broken links, anchors and Markdown links
+      - name: Build
+        run: npm run build
+
+      - name: Save site
+        if: github.event_name != 'pull_request'
+        uses: actions/upload-artifact@v4
+        with:
+          name: site-${{ matrix.channel }}
+          path: build
+
+  # Replaces only the built channels in the gh-pages branch; any other
+  # channel stays as it was last deployed
+  deploy:
+    needs: build
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency:
+      group: gh-pages
+      cancel-in-progress: false
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: site-*
+          path: sites
+
+      - name: Checkout deployed docs
+        # The branch does not exist before the first deploy
+        continue-on-error: true
+        uses: actions/checkout@v5
+        with:
+          ref: gh-pages
+          path: gh-pages
+
+      - name: Synchronize channels
+        id: sync
+        run: |
+          mkdir -p gh-pages
+          rm -rf gh-pages/.git
+          channels=()
+          for site in sites/site-*; do
+            channel=${site#sites/site-}
+            if [[ "$channel" == stable ]]; then
+              find gh-pages -mindepth 1 -maxdepth 1 ! -name latest -exec rm -rf {} +
+              cp -a "$site/." gh-pages/
+              index=gh-pages/index.html
+            else
+              rm -rf gh-pages/latest
+              cp -a "$site" gh-pages/latest
+              index=gh-pages/latest/index.html
+            fi
+            test -s "$index" || { echo "$index is missing. Aborting!"; exit 1; }
+            channels+=("$channel")
+          done
+          echo "channels=${channels[*]}" >> "$GITHUB_OUTPUT"
+
+      - name: Deploy to GitHub Pages
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_branch: gh-pages
+          publish_dir: ./gh-pages
+          # One commit: every build renames its hashed assets
+          force_orphan: true
+          cname: docs.piolabs.com
+          commit_message: Deploy docs (${{ steps.sync.outputs.channels }})

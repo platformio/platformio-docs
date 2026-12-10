@@ -1,0 +1,91 @@
+---
+title: "STM32F373RC (32k RAM. 256k Flash)"
+custom_edit_url: "https://github.com/platformio/platformio-docs/blob/develop/scripts/docspregen.py"
+description: "STM32F373RC (32k RAM. 256k Flash) (STM32F373RCT6, 72MHz, 256KB flash, 32KB RAM): PlatformIO board ID, configuration, uploading and debugging."
+displayed_sidebar: "hardware"
+---
+
+# STM32F373RC (32k RAM. 256k Flash)
+
+## Hardware
+
+Platform [ST STM32](../../platforms/ststm32.mdx): The STM32 family of 32-bit Flash MCUs based on the ARM Cortex-M processor is designed to offer new degrees of freedom to MCU users. It offers a 32-bit product range that combines very high performance, real-time capabilities, digital signal processing, and low-power, low-voltage operation, while maintaining full integration and ease of development.
+
+| Specification | Value |
+|---|---|
+| **Microcontroller** | STM32F373RCT6 |
+| **Frequency** | 72MHz |
+| **Flash** | 256KB |
+| **RAM** | 32KB |
+| **Vendor** | [Generic](https://www.st.com/en/microcontrollers/stm32f373rc.html?utm_source=platformio.org&utm_medium=docs) |
+
+## Configuration
+
+Use the board ID `genericSTM32F373RC` in the [board](../../../reference/platformio-ini/env/board.md) option of [platformio.ini](../../../reference/platformio-ini/index.md):
+
+```ini
+[env:genericSTM32F373RC]
+platform = ststm32
+board = genericSTM32F373RC
+```
+
+To override a setting of the board manifest [genericSTM32F373RC.json](https://github.com/platformio/platform-ststm32/blob/master/boards/genericSTM32F373RC.json) in a project environment, use an option named `board_` followed by the setting's JSON path, for example `board_build.mcu` or `board_build.f_cpu`:
+
+```ini
+[env:genericSTM32F373RC]
+platform = ststm32
+board = genericSTM32F373RC
+
+; change microcontroller
+board_build.mcu = stm32f373rct6
+
+; change MCU frequency
+board_build.f_cpu = 72000000L
+```
+
+## Uploading
+
+STM32F373RC (32k RAM. 256k Flash) supports these upload protocols:
+
+- `blackmagic`
+- `cmsis-dap`
+- `jlink`
+- `stlink`
+
+The default is `stlink`.
+
+To use another one, set the [upload_protocol](../../../reference/platformio-ini/env/upload-protocol.md) option:
+
+```ini
+[env:genericSTM32F373RC]
+platform = ststm32
+board = genericSTM32F373RC
+
+upload_protocol = stlink
+```
+
+## Debugging
+
+The STM32F373RC (32k RAM. 256k Flash) has no on-board debug probe: [Debugging](../../../guides/debugging/index.md) needs one of the external probes below.
+
+Select the probe with the [debug_tool](../../../reference/platformio-ini/env/debug-tool.md) option in [platformio.ini](../../../reference/platformio-ini/index.md). If you do not set it, the probe marked as default is used.
+
+:::warning
+
+Most debug probes need a driver or udev rules. See the probe's page for instructions.
+
+:::
+
+| Compatible probes | On-board | Default |
+|---|---|---|
+| [Black magic probe](../../debug-probes/blackmagic.md) |  | Yes |
+| [CMSIS-DAP](../../debug-probes/cmsis-dap.md) |  |  |
+| [J-LINK](../../debug-probes/jlink.md) |  |  |
+| [ST-LINK](../../debug-probes/stlink.md) |  |  |
+
+## Frameworks
+
+| Name | Description |
+|---|---|
+| [CMSIS](../../frameworks/cmsis.md) | Vendor-independent hardware abstraction layer for the Cortex-M processor series |
+| [STM32Cube](../../frameworks/stm32cube.mdx) | STM32Cube embedded software libraries, including: The HAL hardware abstraction layer, enabling portability between different STM32 devices via standardized API calls; The Low-Layer (LL) APIs, a light-weight, optimized, expert oriented set of APIs designed for both performance and runtime efficiency |
