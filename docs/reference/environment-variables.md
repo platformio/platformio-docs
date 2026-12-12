@@ -37,12 +37,13 @@ In CI, also consider setting
 
 ### `PLATFORMIO_AUTH_TOKEN` {#envvar-PLATFORMIO_AUTH_TOKEN}
 
-A personal authentication token that signs you in to your
+An API token that signs you in to your
 [PlatformIO Account](../get-started/platformio-account.md) without
 [`pio account login`](./cli/pio-account/login.md). Use it in
 [CI](../guides/ci/index.md) and for
-[remote development](../guides/remote-development.md). Get a token with
-[`pio account token`](./cli/pio-account/token.md).
+[remote development](../guides/remote-development.md). Create a token with
+[`pio account token create`](./cli/pio-account/token/create.md) and give it
+only the [scopes](./cli/pio-account/token/index.md#scopes) it needs.
 
 ### `PLATFORMIO_NO_ANSI` {#envvar-PLATFORMIO_NO_ANSI}
 

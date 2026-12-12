@@ -16,8 +16,8 @@ pio account register
 
 You create the account in a web browser, the same way as
 [`pio account login`](./login.md): the command shows a link and a short code.
-On the page, choose **Register**, fill in your details and confirm your email
-address. When you are done, the command signs you in.
+On the page, enter the code, choose **Register**, fill in your details and
+confirm your email address. When you are done, the command signs you in.
 
 The link stays valid for 10 minutes. If it expires, the account is still
 created: sign in with [`pio account login`](./login.md).
