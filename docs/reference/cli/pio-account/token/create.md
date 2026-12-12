@@ -51,17 +51,6 @@ The number of days the token is valid, from 1 to 365.
 
 Default: `365`.
 
-### `--json-output` {#cmdoption-pio-account-token-create-json-output}
-
-Print the result in [JSON](https://en.wikipedia.org/wiki/JSON) format:
-
-```json
-{"auth_token": "...", "name": "github-ci", "scopes": ["registry:read"], "expires_at": "2027-12-12T10:00:00Z"}
-```
-
-The link, the code and the name prompt go to stderr, so stdout holds only the
-JSON.
-
 ## Examples {#examples}
 
 Create a token that can install private packages and publish new ones, valid
