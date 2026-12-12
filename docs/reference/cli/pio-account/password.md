@@ -16,7 +16,9 @@ pio account password
 
 The command opens PlatformIO Account's page for a new password in your web
 browser. When you finish there, the browser returns to the command and it
-reports the result. Press Ctrl+C to stop waiting.
+reports the result. Press Ctrl+C to stop waiting; the command then says that
+it stopped waiting and that the change is in effect if you finished on the
+page. The same happens if the browser doesn't come back within ten minutes.
 
 If you signed up with Google or GitHub, this sets your first password.
 
