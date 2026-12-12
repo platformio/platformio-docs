@@ -19,7 +19,7 @@ You need a PlatformIO Account to:
 **In PlatformIO IDE**, open [PlatformIO Home](./platformio-home.md) and select
 **Account**. There you can create an account, sign in (including with OAuth
 providers), reset your password, update your profile and get an
-authentication token. Signing in with OAuth is available only here.
+authentication token.
 
 <a id="cli-guide"></a>
 
@@ -32,7 +32,7 @@ authentication token. Signing in with OAuth is available only here.
 | [`pio account logout`](../reference/cli/pio-account/logout.md) | Sign out |
 | [`pio account show`](../reference/cli/pio-account/show.md) | Show account details |
 | [`pio account update`](../reference/cli/pio-account/update.md) | Update your profile |
-| [`pio account password`](../reference/cli/pio-account/password.md) | Change your password |
+| [`pio account password`](../reference/cli/pio-account/password.md) | Set or change your password |
 | [`pio account forgot`](../reference/cli/pio-account/forgot.md) | Reset a forgotten password |
 | [`pio account token`](../reference/cli/pio-account/token.md) | Get an authentication token, for example for CI |
 | [`pio account destroy`](../reference/cli/pio-account/destroy.md) | Delete your account |
