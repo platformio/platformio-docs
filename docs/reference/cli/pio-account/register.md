@@ -1,44 +1,31 @@
 ---
-description: Create a PlatformIO Account from the command line.
+description: Create a PlatformIO Account.
 ---
 
 # pio account register
 
-Create a [PlatformIO Account](../../../get-started/platformio-account.md). The command asks for every option you omit.
+Create a [PlatformIO Account](../../../get-started/platformio-account.md).
 
 ## Usage {#usage}
 
 ```bash
-pio account register [OPTIONS]
+pio account register
 ```
 
-## Options {#options}
+## Description {#description}
 
-<a id="cmdoption-pio-account-register-u"></a>
+You create the account in a web browser, the same way as
+[`pio account login`](./login.md): the command shows a link and a short code.
+On the page, choose **Register**, fill in your details and confirm your email
+address. When you are done, the command signs you in.
 
-### `-u, --username` {#cmdoption-pio-account-register-username}
+The link stays valid for 10 minutes. If it expires, the account is still
+created: sign in with [`pio account login`](./login.md).
 
-The username. You use it with [`pio account login`](./login.md), [`pio account update`](./update.md) and [`pio account forgot`](./forgot.md).
+This command needs a web browser, so it refuses to run in
+[CI](../../../guides/ci/index.md). There, set the
+[`PLATFORMIO_AUTH_TOKEN`](../../environment-variables.md#envvar-PLATFORMIO_AUTH_TOKEN)
+environment variable instead.
 
-Usernames can contain letters, digits and single hyphens, cannot begin or end
-with a hyphen, and can be up to 38 characters long.
-
-<a id="cmdoption-pio-account-register-e"></a>
-
-### `-e, --email` {#cmdoption-pio-account-register-email}
-
-Your email address. PlatformIO sends a confirmation email to it.
-
-<a id="cmdoption-pio-account-register-p"></a>
-
-### `-p, --password` {#cmdoption-pio-account-register-password}
-
-The password. When asked for it interactively, you enter it twice.
-
-### `--firstname` {#cmdoption-pio-account-register-firstname}
-
-Your first name.
-
-### `--lastname` {#cmdoption-pio-account-register-lastname}
-
-Your last name.
+Earlier versions of PlatformIO Core took the account details as options. They
+were removed in 6.3.0.
