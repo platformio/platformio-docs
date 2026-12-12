@@ -34,5 +34,5 @@ authentication token.
 | [`pio account update`](../reference/cli/pio-account/update.md) | Update your profile |
 | [`pio account password`](../reference/cli/pio-account/password.md) | Set or change your password |
 | [`pio account forgot`](../reference/cli/pio-account/forgot.md) | Reset a forgotten password |
-| [`pio account token`](../reference/cli/pio-account/token.md) | Get an authentication token, for example for CI |
+| [`pio account token`](../reference/cli/pio-account/token/index.md) | Create, list and revoke API tokens, for example for CI |
 | [`pio account destroy`](../reference/cli/pio-account/destroy.md) | Delete your account |

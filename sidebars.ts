@@ -61,13 +61,17 @@ function iniGroup(section: 'env' | 'platformio', group: string, label: string, o
   };
 }
 
-function cliGroup(command: string, subcommands: string[]): SidebarItemConfig {
+/** `command` is a path under `reference/cli/pio-`, such as `account/token`. */
+function cliGroup(
+  command: string,
+  subcommands: (string | SidebarItemConfig)[],
+): SidebarItemConfig {
   const dir = `reference/cli/pio-${command}`;
   return {
     type: 'category',
-    label: `pio ${command}`,
+    label: `pio ${command.replaceAll('/', ' ')}`,
     link: {type: 'doc', id: `${dir}/index`},
-    items: docs(dir, subcommands),
+    items: subcommands.map((item) => (typeof item === 'string' ? `${dir}/${item}` : item)),
   };
 }
 
@@ -206,7 +210,9 @@ const sidebars: SidebarsConfig = {
     section('CLI', 'reference/cli', [
       cliGroup('access', ['grant', 'list', 'private', 'public', 'revoke']),
       cliGroup('account', [
-        'destroy', 'forgot', 'login', 'logout', 'password', 'register', 'show', 'token', 'update',
+        'destroy', 'forgot', 'login', 'logout', 'password', 'register', 'show',
+        cliGroup('account/token', ['create', 'list', 'revoke']),
+        'update',
       ]),
       'reference/cli/pio-boards',
       'reference/cli/pio-check',

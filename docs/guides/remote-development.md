@@ -71,7 +71,9 @@ computer, such as a Raspberry Pi.
 
    In CI or other non-interactive environments, set
    [`PLATFORMIO_AUTH_TOKEN`](../reference/environment-variables.md#envvar-PLATFORMIO_AUTH_TOKEN)
-   instead of running `pio account login`.
+   instead of running `pio account login`. Any
+   [API token](../reference/cli/pio-account/token/index.md) works for remote
+   development: it needs no scope, so `registry:read`, the default, is enough.
 
 3. In your project directory, upload the firmware to the remote board and open
    its serial monitor:
