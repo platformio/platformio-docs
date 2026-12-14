@@ -34,7 +34,7 @@ Recommended bundles:
 - ["vim-pio" Plugin](https://github.com/normen/vim-pio)
 - ["Neomake-PlatformIO" Plugin](https://github.com/coddingtonbear/neomake-platformio)
 
-Put to the project directory `Makefile` wrapper with contents:
+Add this `Makefile` to your project directory. Indent each recipe line with a literal tab, not spaces.
 
 ```make
 # Uncomment lines below if you have problems with $PATH
@@ -42,22 +42,22 @@ Put to the project directory `Makefile` wrapper with contents:
 #PATH := /usr/local/bin:$(PATH)
 
 all:
-        pio -f -c vim run
+	pio -f -c vim run
 
 upload:
-        pio -f -c vim run --target upload
+	pio -f -c vim run --target upload
 
 clean:
-        pio -f -c vim run --target clean
+	pio -f -c vim run --target clean
 
 program:
-        pio -f -c vim run --target program
+	pio -f -c vim run --target program
 
 uploadfs:
-        pio -f -c vim run --target uploadfs
+	pio -f -c vim run --target uploadfs
 
 update:
-        pio -f -c vim update
+	pio -f -c vim update
 ```
 
 Pre-defined targets:
@@ -68,11 +68,11 @@ Pre-defined targets:
 - `Upload using Programmer` see [Upload using Programmer](/hardware/platforms/atmelavr#atmelavr-upload-via-programmer)
 - `Upload SPIFFS image` see [Using Filesystem](/hardware/platforms/espressif8266#platform-espressif-uploadfs)
 
-Now, in VIM `cd /path/to/this/project` and press `Ctrl+B` or `Cmd+B` (Mac). *PlatformIO* should compile your source code from the `src` directory, make firmware and upload it.
+In Vim, run `:cd /path/to/this/project` and then `:make` to build without uploading. To build and upload, run `:make upload`.
 
 :::note
 
-If hotkey doesn't work for you, try to add this line `nnoremap <C-b> :make<CR>` to `~/.vimrc`
+To bind `Ctrl+B` to build without uploading, add `nnoremap <C-b> :make<CR>` to `~/.vimrc`.
 
 :::
 
