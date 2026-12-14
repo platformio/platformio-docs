@@ -220,7 +220,11 @@ const sidebars: SidebarsConfig = {
       'reference/cli/pio-debug',
       cliGroup('device', ['list', 'monitor']),
       'reference/cli/pio-home',
-      cliGroup('org', ['add', 'create', 'destroy', 'list', 'remove', 'update']),
+      cliGroup('org', [
+        'add', 'create', 'destroy', 'list', 'remove',
+        cliGroup('org/token', ['create', 'list', 'revoke']),
+        'update',
+      ]),
       cliGroup('pkg', [
         'exec', 'install', 'list', 'outdated', 'pack', 'publish', 'search', 'show',
         'uninstall', 'unpublish', 'update',
