@@ -17,9 +17,8 @@ pio account token list [OPTIONS]
 ## Description {#description}
 
 For each token the command shows its ID, name, scopes, the date it was created,
-the date it expires (or `expired`) and when it was last used, with the client
-that used it (or `never`). Dates are in UTC. Use the ID with
-[`pio account token revoke`](./revoke.md).
+the date it expires (or `expired`) and when it was last used (or `never`).
+Dates are in UTC. Use the ID with [`pio account token revoke`](./revoke.md).
 
 ## Options {#options}
 
@@ -37,5 +36,5 @@ pio account token list
 ```text
 ID         Name       Scopes                           Created     Expires     Last used
 <id>       github-ci  registry:read, registry:publish  2026-12-12  2027-03-12  never
-<id>       old-ci     registry:read                    2025-12-01  expired     2026-11-30 (<client>)
+<id>       old-ci     registry:read                    2025-12-01  expired     2026-11-30
 ```

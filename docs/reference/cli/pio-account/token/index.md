@@ -15,6 +15,10 @@ the
 environment variable. Each token has a name, the scopes it may use and an
 expiry date. You can have up to 50 tokens.
 
+For a CI job that works for an organization, such as publishing its packages,
+use a token owned by the organization instead:
+[`pio org token`](../../pio-org/token/index.md).
+
 ## Commands {#commands}
 
 | Command | Description |

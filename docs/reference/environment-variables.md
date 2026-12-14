@@ -43,7 +43,9 @@ An API token that signs you in to your
 [CI](../guides/ci/index.md) and for
 [remote development](../guides/remote-development.md). Create a token with
 [`pio account token create`](./cli/pio-account/token/create.md) and give it
-only the [scopes](./cli/pio-account/token/index.md#scopes) it needs.
+only the [scopes](./cli/pio-account/token/index.md#scopes) it needs. For CI
+that works for an organization, create a token owned by the organization with
+[`pio org token create`](./cli/pio-org/token/create.md).
 
 ### `PLATFORMIO_NO_ANSI` {#envvar-PLATFORMIO_NO_ANSI}
 
