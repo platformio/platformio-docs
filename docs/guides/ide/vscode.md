@@ -222,7 +222,7 @@ monitor_speed = 115200
 
 ## Debugging {#debugging}
 
-Debugging in VSCode works in combination with [Debugging](../debugging/index.md). You should have [PlatformIO Account](../../get-started/platformio-account.md) to work with it.
+Debugging in VSCode works in combination with [Debugging](../debugging/index.md).
 
 VSCode has a separate activity view named "Debug" (accessed by the bug icon on the left toolbar). [Debugging](../debugging/index.md) extends it with more advanced debugging instruments and features:
 
