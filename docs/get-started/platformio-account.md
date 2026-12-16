@@ -16,14 +16,12 @@ You need a PlatformIO Account to:
 
 ## Manage your account {#platformio-ide}
 
-**In PlatformIO IDE**, open [PlatformIO Home](./platformio-home.md) and select
-**Account**. There you can create an account, sign in (including with OAuth
-providers), reset your password, update your profile and get an
-authentication token.
-
 <a id="cli-guide"></a>
 
-**From the command line**, use [`pio account`](../reference/cli/pio-account/index.md):
+Use [`pio account`](../reference/cli/pio-account/index.md) from the command
+line. In PlatformIO IDE for VSCode, open a terminal with **Quick Access →
+Miscellaneous → PlatformIO Core CLI**. The account page in
+[PlatformIO Home](./platformio-home.md) lists the same commands.
 
 | Command | What it does |
 | --- | --- |

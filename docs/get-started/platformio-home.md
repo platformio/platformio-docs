@@ -15,7 +15,7 @@ browser or inside [PlatformIO IDE](./platformio-ide.md). Use it to:
   logical drives and multicast DNS services.
 - Inspect a project: memory usage, firmware sections and symbols, and
   [static code analysis](../guides/static-code-analysis/index.md) results.
-- Manage your [PlatformIO Account](./platformio-account.md).
+- Find the commands that manage your [PlatformIO Account](./platformio-account.md).
 
 PlatformIO Home is part of PlatformIO IDE and PlatformIO Core; there is
 nothing extra to install.
