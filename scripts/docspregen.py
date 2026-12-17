@@ -853,12 +853,12 @@ def update_embedded_board(board):
     )
 
     # Uploading
-    upload_protocols = board_config.get("upload.protocols", [])
+    upload_protocols = sorted(set(board_config.get("upload.protocols", [])))
     if len(upload_protocols) > 1:
         lines.append("## Uploading")
         lines.append("%s supports these upload protocols:" % variables["name"])
         lines.append(
-            "\n".join("- `%s`" % protocol for protocol in sorted(upload_protocols))
+            "\n".join("- `%s`" % protocol for protocol in upload_protocols)
         )
         lines.append("The default is `%s`." % variables["upload_protocol"])
         lines.append(

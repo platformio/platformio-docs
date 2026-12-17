@@ -48,8 +48,6 @@ board_build.f_cpu = 50000000L
 Artix-7 35T Arty FPGA Evaluation Kit supports these upload protocols:
 
 - `ftdi`
-- `ftdi`
-- `jlink`
 - `jlink`
 
 The default is `ftdi`.
