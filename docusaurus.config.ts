@@ -132,6 +132,7 @@ const config: Config = {
           'resources',
         ],
         hideSearchBarWithNoSearchContext: false,
+        searchBarShortcutHint: false,
       },
     ],
   ],
@@ -141,15 +142,6 @@ const config: Config = {
   },
 
   themeConfig: {
-    ...(!IS_STABLE && {
-      announcementBar: {
-        id: 'latest-docs',
-        content:
-          'These docs are for the development version of PlatformIO Core. ' +
-          '<a href="/">Go to the stable docs</a>.',
-        isCloseable: false,
-      },
-    }),
     image: 'img/platformio-docs-logo.png',
     colorMode: {
       defaultMode: 'light',
