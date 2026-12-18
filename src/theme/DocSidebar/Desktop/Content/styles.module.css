@@ -1,3 +1,12 @@
 .search {
   padding: 0.75rem var(--ifm-navbar-padding-horizontal) 0.25rem;
 }
+
+/* The search box fills the sidebar; its navbar styles give it a fixed width */
+.search :global(.navbar__search) {
+  margin-left: 0;
+}
+
+.search :global(.navbar__search-input) {
+  width: 100%;
+}
