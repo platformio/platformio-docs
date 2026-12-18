@@ -21,6 +21,12 @@ const IS_STABLE = DOCS_CHANNEL === 'stable';
 const GITHUB_DOCS = 'https://github.com/platformio/platformio-docs';
 const GITHUB_CORE = 'https://github.com/platformio/platformio-core';
 
+// Written by scripts/fetch-github-stars.mjs (prestart/prebuild)
+const starsFile = path.join(__dirname, 'src', 'generated', 'github-stars.json');
+const GITHUB_STARS: string = fs.existsSync(starsFile)
+  ? JSON.parse(fs.readFileSync(starsFile, 'utf8')).stars
+  : '9.7K';
+
 const config: Config = {
   title: 'PlatformIO Docs',
   tagline:
@@ -113,9 +119,16 @@ const config: Config = {
         highlightSearchTermsOnTargetPage: true,
         searchContextByPaths: [
           'get-started',
-          'guides',
-          'reference',
+          'ide',
+          'core',
+          'registry',
+          'account',
+          'debugging',
+          'unit-testing',
+          'static-analysis',
+          'ci',
           'hardware',
+          'reference',
           'resources',
         ],
         hideSearchBarWithNoSearchContext: false,
@@ -140,11 +153,11 @@ const config: Config = {
     image: 'img/platformio-docs-logo.png',
     colorMode: {
       defaultMode: 'light',
-      respectPrefersColorScheme: false,
+      respectPrefersColorScheme: true,
     },
     docs: {
       sidebar: {
-        hideable: true,
+        hideable: false,
         autoCollapseCategories: true,
       },
     },
@@ -160,35 +173,54 @@ const config: Config = {
         href: '/',
       },
       items: [
+        {type: 'custom-colorModeSwitch', position: 'left'},
+        {label: 'Home', href: 'https://piolabs.com', position: 'right', className: 'header-home-link'},
         {
-          type: 'docSidebar',
-          sidebarId: 'getStarted',
-          position: 'left',
-          label: 'Get started',
+          label: 'Products',
+          type: 'dropdown',
+          position: 'right',
+          items: [
+            {type: 'docSidebar', sidebarId: 'ide', label: 'PlatformIO IDE'},
+            {type: 'docSidebar', sidebarId: 'core', label: 'PlatformIO Core'},
+            {type: 'docSidebar', sidebarId: 'registry', label: 'PlatformIO Registry'},
+            {type: 'docSidebar', sidebarId: 'account', label: 'PlatformIO Account'},
+          ],
         },
         {
-          type: 'docSidebar',
-          sidebarId: 'guides',
-          position: 'left',
-          label: 'Guides',
+          label: 'Solutions',
+          type: 'dropdown',
+          position: 'right',
+          items: [
+            {type: 'docSidebar', sidebarId: 'debugging', label: 'Debugging'},
+            {type: 'docSidebar', sidebarId: 'unitTesting', label: 'Unit testing'},
+            {type: 'docSidebar', sidebarId: 'staticAnalysis', label: 'Static code analysis'},
+            {type: 'docSidebar', sidebarId: 'ci', label: 'CI/CD'},
+          ],
         },
         {
-          type: 'docSidebar',
-          sidebarId: 'reference',
-          position: 'left',
           label: 'Reference',
+          type: 'dropdown',
+          position: 'right',
+          items: [
+            {to: '/reference/cli', activeBasePath: '/reference/cli', label: 'CLI'},
+            {to: '/reference/platformio-ini', activeBasePath: '/reference/platformio-ini', label: 'platformio.ini'},
+            {to: '/reference/library-json', activeBasePath: '/reference/library-json', label: 'library.json'},
+            {to: '/reference/environment-variables', activeBasePath: '/reference/environment-variables', label: 'Environment variables'},
+            {to: '/reference/scripting-api/construction-environments', activeBasePath: '/reference/scripting-api', label: 'Scripting API'},
+            {to: '/hardware', activeBasePath: '/hardware', label: 'Hardware'},
+            {to: '/reference/third-party-ides', activeBasePath: '/reference/third-party-ides', label: 'Third-party IDEs'},
+          ],
         },
         {
-          type: 'docSidebar',
-          sidebarId: 'hardware',
-          position: 'left',
-          label: 'Hardware',
-        },
-        {
-          type: 'docSidebar',
-          sidebarId: 'resources',
-          position: 'left',
           label: 'Resources',
+          type: 'dropdown',
+          position: 'right',
+          items: [
+            {to: '/resources/faq', activeBasePath: '/resources/faq', label: 'FAQ & troubleshooting'},
+            {to: '/resources/migration', activeBasePath: '/resources/migration', label: 'Migration'},
+            {to: '/resources/changelog', activeBasePath: '/resources/changelog', label: 'Changelog'},
+            {to: '/resources/deprecated/pio-remote', activeBasePath: '/resources/deprecated', label: 'Deprecated'},
+          ],
         },
         {
           type: 'custom-docsChannelDropdown',
@@ -196,9 +228,16 @@ const config: Config = {
         },
         {
           href: GITHUB_CORE,
+          html: `<span class="header-github-stars">${GITHUB_STARS}</span>`,
           position: 'right',
           className: 'header-github-link',
           'aria-label': 'GitHub repository',
+        },
+        {
+          label: 'Get started',
+          to: '/get-started',
+          position: 'right',
+          className: 'header-get-started-button',
         },
       ],
     },
@@ -212,12 +251,31 @@ const config: Config = {
       },
       links: [
         {
-          title: 'Docs',
+          title: 'Products',
+          items: [
+            {label: 'PlatformIO IDE', to: '/ide'},
+            {label: 'PlatformIO Core', to: '/core'},
+            {label: 'PlatformIO Registry', to: '/registry'},
+            {label: 'PlatformIO Account', to: '/account'},
+          ],
+        },
+        {
+          title: 'Solutions',
+          items: [
+            {label: 'Debugging', to: '/debugging'},
+            {label: 'Unit testing', to: '/unit-testing'},
+            {label: 'Static code analysis', to: '/static-analysis'},
+            {label: 'CI/CD', to: '/ci'},
+          ],
+        },
+        {
+          title: 'Resources',
           items: [
             {label: 'Get started', to: '/get-started'},
-            {label: 'Guides', to: '/guides'},
-            {label: 'Reference', to: '/reference'},
-            {label: 'Hardware', to: '/hardware'},
+            {label: 'CLI reference', to: '/reference/cli'},
+            {label: 'platformio.ini', to: '/reference/platformio-ini'},
+            {label: 'FAQ & troubleshooting', to: '/resources/faq'},
+            {label: 'Changelog', to: '/resources/changelog'},
           ],
         },
         {
@@ -230,14 +288,8 @@ const config: Config = {
         {
           title: 'PlatformIO Labs',
           items: [
-            {label: 'PlatformIO Labs', href: 'https://piolabs.com'},
-            {label: 'PlatformIO', href: 'https://platformio.org'},
+            {label: 'About', href: 'https://piolabs.com'},
             {label: 'Blog', href: 'https://piolabs.com/blog/'},
-          ],
-        },
-        {
-          title: 'Legal',
-          items: [
             {label: 'Privacy Policy', href: 'https://piolabs.com/legal/privacy.html'},
             {label: 'Terms of Use', href: 'https://piolabs.com/legal/terms-of-use.html'},
             {label: 'Trademarks', href: 'https://piolabs.com/legal/trademarks.html'},

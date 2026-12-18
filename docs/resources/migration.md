@@ -4,7 +4,7 @@ description: Upgrade projects from PlatformIO Core 5.x to 6.0 - required changes
 
 # Migrating from 5.x to 6.0
 
-Guidance on how to upgrade from [PlatformIO Core (CLI)](../get-started/platformio-core.md) v5.x to v6.x with emphasis on major changes, what is new, and what has been removed.
+Guidance on how to upgrade from [PlatformIO Core (CLI)](../core/index.md) v5.x to v6.x with emphasis on major changes, what is new, and what has been removed.
 
 :::note
 
@@ -12,7 +12,7 @@ PlatformIO Core 6.0 is **FULLY BACKWARD COMPATIBLE\*** with PlatformIO 5.0 proje
 
 We highly recommend using the latest PlatformIO Core. See [pio upgrade](../reference/cli/pio-upgrade.md) command.
 
-`*` see a note regarding [Unit Testing](../guides/unit-testing/index.md) and the grouped test suites in the migration steps below.
+`*` see a note regarding [Unit Testing](../unit-testing/index.md) and the grouped test suites in the migration steps below.
 
 :::
 
@@ -78,9 +78,9 @@ Please read [PlatformIO 6.0 Release Notes](./changelog.mdx#release-notes-6) befo
      https://github.com/username/HelloWorld.git#v2.13
    ```
 
-4. If you use a custom testing transport via the "test_transport" option in ["platformio.ini" (Project Configuration File)](../reference/platformio-ini/index.md), please align your codebase with [Custom unity_config.h](../guides/unit-testing/frameworks/unity.md#unit-testing-frameworks-unity-custom-config). The "test_transport" option has been removed.
+4. If you use a custom testing transport via the "test_transport" option in ["platformio.ini" (Project Configuration File)](../reference/platformio-ini/index.md), please align your codebase with [Custom unity_config.h](../unit-testing/frameworks/unity.md#unit-testing-frameworks-unity-custom-config). The "test_transport" option has been removed.
 
-5. There is a known bug in PlatformIO Core 5.0 when Unit Testing didn't handle correctly grouped test suites. Please ensure that a test suite folder that contains test source files is prefixed with `test_`. See [Test Hierarchy](../guides/unit-testing/structure/hierarchy.md) for details.
+5. There is a known bug in PlatformIO Core 5.0 when Unit Testing didn't handle correctly grouped test suites. Please ensure that a test suite folder that contains test source files is prefixed with `test_`. See [Test Hierarchy](../unit-testing/structure/hierarchy.md) for details.
 
 ## What is new {#what-is-new}
 
@@ -125,19 +125,19 @@ Practical use cases include running debugging servers, uploaders or special tool
 
 The most requested feature from the library maintainers was the ability to link the existing package with the project without hard copying (duplicating). As a workaround, developers used a Unix-native symlink solution and hence it was not possible to declare a symlinked dependency in the ["platformio.ini" (Project Configuration File)](../reference/platformio-ini/index.md).
 
-The [PlatformIO Core (CLI)](../get-started/platformio-core.md) 6.0 introduces cross-platform virtual symbolic links without any dependencies on the host OS. PlatformIO `symlink://` resources do not require any specific OS permissions. They are portable between different host machines.
+The [PlatformIO Core (CLI)](../core/index.md) 6.0 introduces cross-platform virtual symbolic links without any dependencies on the host OS. PlatformIO `symlink://` resources do not require any specific OS permissions. They are portable between different host machines.
 
 See [Package Specifications](../reference/cli/pio-pkg/install.md#cmd-pkg-install-specifications) for "Local Folder".
 
 ### Unit Testing {#unit-testing}
 
-It's been [six years](https://github.com/platformio/platformio-core/commit/bb22a1297bc2e4c3131530f15a2b4b3914836560) since we added support for unit testing, and Unity was the only available testing framework. We didn't expect that the PlatformIO [Unit Testing](../guides/unit-testing/index.md) solution will gain broad popularity, especially when it comes to using it on native (host) machines.
+It's been [six years](https://github.com/platformio/platformio-core/commit/bb22a1297bc2e4c3131530f15a2b4b3914836560) since we added support for unit testing, and Unity was the only available testing framework. We didn't expect that the PlatformIO [Unit Testing](../unit-testing/index.md) solution will gain broad popularity, especially when it comes to using it on native (host) machines.
 
 So, the time has come to refresh our view on PlatformIO Unit Testing with taking into account [your feedback and feature requests](https://github.com/platformio/platformio-core/issues?q=is%3Aissue+label%3A%22unit+testing%22+is%3Aclosed+milestone%3A6.0).
 
 #### Test-driven development {#test-driven-development}
 
-The PlatformIO Core 6.0 introduces an absolutely a new workflow for [test-driven development](https://en.wikipedia.org/wiki/Test-driven_development) in the embedded systems industry. Thanks to the rich set of supported [Testing Frameworks](../guides/unit-testing/frameworks/index.md) and the ability to organize tests in groups using the [Test Hierarchy](../guides/unit-testing/structure/hierarchy.md), you can create hybrid projects and benefit from multiple testing frameworks depending on the project requirements simultaneously. See a simple example of the hybrid configuration:
+The PlatformIO Core 6.0 introduces an absolutely a new workflow for [test-driven development](https://en.wikipedia.org/wiki/Test-driven_development) in the embedded systems industry. Thanks to the rich set of supported [Testing Frameworks](../unit-testing/frameworks/index.md) and the ability to organize tests in groups using the [Test Hierarchy](../unit-testing/structure/hierarchy.md), you can create hybrid projects and benefit from multiple testing frameworks depending on the project requirements simultaneously. See a simple example of the hybrid configuration:
 
 ```ini
 [env:native]
@@ -156,15 +156,15 @@ test_filter =
   embedded/*
 ```
 
-Use more advanced C++ testing frameworks with Mocking support such as [GoogleTest](../guides/unit-testing/frameworks/googletest.md) in pair with the [Native](/hardware/platforms/native) development platform to run desktop tests on the host machine and a lightweight framework, such as [Unity](../guides/unit-testing/frameworks/unity.md), for running tests on the target embedded device with constrained resources.
+Use more advanced C++ testing frameworks with Mocking support such as [GoogleTest](../unit-testing/frameworks/googletest.md) in pair with the [Native](/hardware/platforms/native) development platform to run desktop tests on the host machine and a lightweight framework, such as [Unity](../unit-testing/frameworks/unity.md), for running tests on the target embedded device with constrained resources.
 
 #### Hardware-less development {#hardware-less-development}
 
-It's hard to imagine today a next-gen project development workflow that does not benefit from [Continuous Integration](../guides/ci/index.md) systems. PlatformIO already provides multiple solutions to improve code quality including [Static Code Analysis](../guides/static-code-analysis/index.md). In addition to the testing frameworks that allow you to mock objects and simulate the behavior of real objects, the PlatformIO Core 6.0 adds support for the [Simulators](../guides/unit-testing/simulators/index.md).
+It's hard to imagine today a next-gen project development workflow that does not benefit from [Continuous Integration](../ci/index.md) systems. PlatformIO already provides multiple solutions to improve code quality including [Static Code Analysis](../static-analysis/index.md). In addition to the testing frameworks that allow you to mock objects and simulate the behavior of real objects, the PlatformIO Core 6.0 adds support for the [Simulators](../unit-testing/simulators/index.md).
 
-The combination of simulation tools and testing frameworks allow you to simulate hardware systems and run unit tests in virtual environments. Simulators can significantly accelerate project development, especially when used in pair with [Continuous Integration](../guides/ci/index.md).
+The combination of simulation tools and testing frameworks allow you to simulate hardware systems and run unit tests in virtual environments. Simulators can significantly accelerate project development, especially when used in pair with [Continuous Integration](../ci/index.md).
 
-Integration of any simulator tool to the PlatformIO [Unit Testing](../guides/unit-testing/index.md) is very simple and does not require any extra software or code writing. Please take a look at the example below how easy it is to integrate the [Renode](../guides/unit-testing/simulators/renode.md) simulation framework:
+Integration of any simulator tool to the PlatformIO [Unit Testing](../unit-testing/index.md) is very simple and does not require any extra software or code writing. Please take a look at the example below how easy it is to integrate the [Renode](../unit-testing/simulators/renode.md) simulation framework:
 
 ```ini
 [env:hifive1-revb]

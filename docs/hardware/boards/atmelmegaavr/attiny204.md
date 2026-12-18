@@ -1,6 +1,6 @@
 ---
 title: "ATtiny204"
-custom_edit_url: "https://github.com/platformio/platformio-docs/blob/develop/scripts/docspregen.py"
+custom_edit_url: "https://github.com/platformio/platformio-docs/tree/develop/scripts/docspregen"
 description: "ATtiny204 (ATTINY204, 16MHz, 2KB flash, 128B RAM): PlatformIO board ID, configuration, uploading and debugging."
 displayed_sidebar: "hardware"
 ---
@@ -17,7 +17,7 @@ Platform [Atmel megaAVR](../../platforms/atmelmegaavr.mdx): 8-bit MCUs Built for
 | **Frequency** | 16MHz |
 | **Flash** | 2KB |
 | **RAM** | 128B |
-| **Vendor** | [Microchip](https://www.microchip.com/wwwproducts/en/ATTINY204?utm_source=platformio.org&utm_medium=docs) |
+| **Vendor** | [Microchip](https://www.microchip.com/wwwproducts/en/ATTINY204?utm_source=docs.piolabs.com&utm_medium=docs) |
 
 ## Configuration
 
@@ -45,7 +45,7 @@ board_build.f_cpu = 16000000L
 
 ## Debugging
 
-[Debugging](../../../guides/debugging/index.md) does not support the ATtiny204 yet.
+[Debugging](../../../debugging/index.md) does not support the ATtiny204 yet.
 
 ## Frameworks
 

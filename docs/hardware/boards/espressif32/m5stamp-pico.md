@@ -1,6 +1,6 @@
 ---
 title: "M5Stamp-Pico"
-custom_edit_url: "https://github.com/platformio/platformio-docs/blob/develop/scripts/docspregen.py"
+custom_edit_url: "https://github.com/platformio/platformio-docs/tree/develop/scripts/docspregen"
 description: "M5Stamp-Pico (ESP32, 240MHz, 4MB flash, 320KB RAM): PlatformIO board ID, configuration, uploading and debugging."
 displayed_sidebar: "hardware"
 ---
@@ -17,7 +17,7 @@ Platform [Espressif 32](../../platforms/espressif32.mdx): ESP32 is a series of l
 | **Frequency** | 240MHz |
 | **Flash** | 4MB |
 | **RAM** | 320KB |
-| **Vendor** | [M5Stack](https://shop.m5stack.com/products/m5stamp-pico-mate-with-pin-headers?utm_source=platformio.org&utm_medium=docs) |
+| **Vendor** | [M5Stack](https://shop.m5stack.com/products/m5stamp-pico-mate-with-pin-headers?utm_source=docs.piolabs.com&utm_medium=docs) |
 
 ## Configuration
 
@@ -64,7 +64,7 @@ upload_protocol = esptool
 
 ## Debugging
 
-[Debugging](../../../guides/debugging/index.md) does not support the M5Stamp-Pico yet.
+[Debugging](../../../debugging/index.md) does not support the M5Stamp-Pico yet.
 
 ## Frameworks
 

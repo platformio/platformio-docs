@@ -5,7 +5,7 @@ description: Create an API token with scopes and an expiry date.
 # pio account token create
 
 Create an [API token](./index.md) for your
-[PlatformIO Account](../../../../get-started/platformio-account.md).
+[PlatformIO Account](../../../../account/index.md).
 
 ## Usage {#usage}
 
@@ -26,7 +26,7 @@ service's secret store. If you lose it, revoke it with
 [`pio account token revoke`](./revoke.md) and create a new one.
 
 This command needs a web browser, so it refuses to run in
-[CI](../../../../guides/ci/index.md). An API token can't create tokens.
+[CI](../../../../ci/index.md). An API token can't create tokens.
 
 ## Options {#options}
 

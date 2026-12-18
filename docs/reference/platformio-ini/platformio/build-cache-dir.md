@@ -8,7 +8,7 @@ description: "A location where PlatformIO Core keeps derived files from a build 
 - **Multiple values:** No
 - **Environment variable:** [`PLATFORMIO_BUILD_CACHE_DIR`](../../environment-variables.md#envvar-PLATFORMIO_BUILD_CACHE_DIR), overrides the value in `platformio.ini`
 
-[PlatformIO Core (CLI)](../../../get-started/platformio-core.md) uses this folder to store derived files from a build system (objects, firmwares, ELFs). These files are shared between all build environments. To speed up a build process, you can use the same cache folder between different projects if they depend on the same development platform and framework.
+[PlatformIO Core (CLI)](../../../core/index.md) uses this folder to store derived files from a build system (objects, firmwares, ELFs). These files are shared between all build environments. To speed up a build process, you can use the same cache folder between different projects if they depend on the same development platform and framework.
 
 The example of [`platformio.ini`](../index.md) below instructs PlatformIO Build System to check build_cache_dir for already compiled objects for [STM32Cube](/hardware/frameworks/stm32cube) and project source files. The cached object will not be used if the original source file was modified or build environment has a different configuration (new build flags, etc):
 

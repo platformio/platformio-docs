@@ -38,10 +38,9 @@ In CI, also consider setting
 ### `PLATFORMIO_AUTH_TOKEN` {#envvar-PLATFORMIO_AUTH_TOKEN}
 
 An API token that signs you in to your
-[PlatformIO Account](../get-started/platformio-account.md) without
+[PlatformIO Account](../account/index.md) without
 [`pio account login`](./cli/pio-account/login.md). Use it in
-[CI](../guides/ci/index.md) and for
-[remote development](../guides/remote-development.md). Create a token with
+[CI](../ci/index.md). Create a token with
 [`pio account token create`](./cli/pio-account/token/create.md) and give it
 only the [scopes](./cli/pio-account/token/index.md#scopes) it needs. For CI
 that works for an organization, create a token owned by the organization with
@@ -95,7 +94,7 @@ The ID of the application that runs PlatformIO Core, as
 ### `PLATFORMIO_REMOTE_AGENT_DIR` {#envvar-PLATFORMIO_REMOTE_AGENT_DIR}
 
 The working directory of a remote agent, as
-[`pio remote agent start --working-dir`](./cli/pio-remote/agent.md#cmdoption-pio-remote-agent-start-d).
+[`pio remote agent start --working-dir`](../resources/deprecated/pio-remote/cli/agent.md#cmdoption-pio-remote-agent-start-d).
 
 ### `PLATFORMIO_HOME_SESSION_ID` {#envvar-PLATFORMIO_HOME_SESSION_ID}
 
@@ -232,7 +231,7 @@ Sets the [`workspace_dir`](./platformio-ini/platformio/workspace-dir.md) option 
 
 ## Settings {#settings}
 
-Every [setting](./cli/pio-settings.md#settings) can be overridden with
+Every [setting](./cli/pio-settings.md) can be overridden with
 `PLATFORMIO_SETTING_<NAME>`, where `<NAME>` is the setting name in upper case.
 For example, `PLATFORMIO_SETTING_ENABLE_TELEMETRY=no`.
 

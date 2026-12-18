@@ -1,0 +1,24 @@
+[project]
+name = "docspregen"
+version = "0"
+description = "Generates the Hardware pages of the PlatformIO Docs"
+requires-python = ">=3.9"
+dependencies = [
+    "platformio @ git+https://github.com/platformio/platformio-core.git@develop",
+]
+
+[dependency-groups]
+dev = ["pytest"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["docspregen/tests"]
+
+[tool.black]
+line-length = 88
+
+[tool.isort]
+profile = "black"

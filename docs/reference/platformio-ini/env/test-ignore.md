@@ -7,7 +7,7 @@ description: "Ignore tests where the name matches specified patterns (platformio
 - **Type:** String
 - **Multiple values:** Yes
 
-Ignore test suites whose path relative to the [test_dir](../platformio/test-dir.md) matches the specified pattern. See [Test Hierarchy](../../../guides/unit-testing/structure/hierarchy.md) for more details.
+Ignore test suites whose path relative to the [test_dir](../platformio/test-dir.md) matches the specified pattern. See [Test Hierarchy](../../../unit-testing/structure/hierarchy.md) for more details.
 
 Also, you can override this option using the [`pio test --ignore`](../../cli/pio-test.md#cmdoption-pio-test-i) command.
 

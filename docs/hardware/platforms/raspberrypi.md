@@ -1,6 +1,6 @@
 ---
 title: "Raspberry Pi RP2040"
-custom_edit_url: "https://github.com/platformio/platformio-docs/blob/develop/scripts/docspregen.py"
+custom_edit_url: "https://github.com/platformio/platformio-docs/tree/develop/scripts/docspregen"
 description: "The Raspberry Pi RP2040 development platform for PlatformIO: configuration, frameworks, packages, debugging and boards."
 ---
 
@@ -11,22 +11,22 @@ description: "The Raspberry Pi RP2040 development platform for PlatformIO: confi
 
 RP2040 is a low-cost, high-performance microcontroller device with a large on-chip memory, symmetric dual-core processor complex, and rich peripheral.
 
-Vendor website: [www.raspberrypi.org](https://www.raspberrypi.org/documentation/rp2040/getting-started/?utm_source=platformio.org&utm_medium=docs).
+Vendor website: [www.raspberrypi.org](https://www.raspberrypi.org/documentation/rp2040/getting-started/?utm_source=docs.piolabs.com&utm_medium=docs).
 
 ## Examples
 
-Example projects from the [Raspberry Pi RP2040 platform repository](https://github.com/platformio/platform-raspberrypi/tree/master/examples?utm_source=platformio.org&utm_medium=docs):
+Example projects from the [Raspberry Pi RP2040 platform repository](https://github.com/platformio/platform-raspberrypi/tree/master/examples?utm_source=docs.piolabs.com&utm_medium=docs):
 
-- [arduino-blink](https://github.com/platformio/platform-raspberrypi/tree/master/examples/arduino-blink?utm_source=platformio.org&utm_medium=docs)
-- [arduino-external-libs](https://github.com/platformio/platform-raspberrypi/tree/master/examples/arduino-external-libs?utm_source=platformio.org&utm_medium=docs)
+- [arduino-blink](https://github.com/platformio/platform-raspberrypi/tree/master/examples/arduino-blink?utm_source=docs.piolabs.com&utm_medium=docs)
+- [arduino-external-libs](https://github.com/platformio/platform-raspberrypi/tree/master/examples/arduino-external-libs?utm_source=docs.piolabs.com&utm_medium=docs)
 
 ## Debugging
 
-[Debugging](../../guides/debugging/index.md) works with the boards below without extra configuration.
+[Debugging](../../debugging/index.md) works with the boards below without extra configuration.
 
 ### Debug probes
 
-Select a [debug probe](../../guides/debugging/index.md#debugging-tools) with the [debug_tool](../../reference/platformio-ini/env/debug-tool.md) option in [platformio.ini](../../reference/platformio-ini/index.md). Each board's page lists its compatible probes.
+Select a [debug probe](../../debugging/probes/index.md) with the [debug_tool](../../reference/platformio-ini/env/debug-tool.md) option in [platformio.ini](../../reference/platformio-ini/index.md). Each board's page lists its compatible probes.
 
 :::warning
 
@@ -36,7 +36,7 @@ Most debug probes need a driver or udev rules. See the probe's page for instruct
 
 #### Boards that need an external debug probe
 
-These boards support [Debugging](../../guides/debugging/index.md) with an external debug probe. See each board's page for the compatible probes.
+These boards support [Debugging](../../debugging/index.md) with an external debug probe. See each board's page for the compatible probes.
 
 | Name | MCU | Frequency | Flash | RAM |
 |---|---|---|---|---|
@@ -84,7 +84,7 @@ board = ...
 
 **Linux:**
 
-- Install the [udev rules](../../get-started/install/udev-rules.md).
+- Install the [udev rules](../../core/install/udev-rules.md).
 - On a Raspberry Pi, [enable the serial port](https://hallard.me/enable-serial-port-on-raspberry-pi/).
 
 **Windows:**

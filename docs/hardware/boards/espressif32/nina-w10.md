@@ -1,6 +1,6 @@
 ---
 title: "u-blox NINA-W10 series"
-custom_edit_url: "https://github.com/platformio/platformio-docs/blob/develop/scripts/docspregen.py"
+custom_edit_url: "https://github.com/platformio/platformio-docs/tree/develop/scripts/docspregen"
 description: "u-blox NINA-W10 series (ESP32, 240MHz, 2MB flash, 320KB RAM): PlatformIO board ID, configuration, uploading and debugging."
 displayed_sidebar: "hardware"
 ---
@@ -17,7 +17,7 @@ Platform [Espressif 32](../../platforms/espressif32.mdx): ESP32 is a series of l
 | **Frequency** | 240MHz |
 | **Flash** | 2MB |
 | **RAM** | 320KB |
-| **Vendor** | [u-blox](https://www.u-blox.com/en/product/nina-w10-series?utm_source=platformio.org&utm_medium=docs) |
+| **Vendor** | [u-blox](https://www.u-blox.com/en/product/nina-w10-series?utm_source=docs.piolabs.com&utm_medium=docs) |
 
 ## Configuration
 
@@ -64,7 +64,7 @@ upload_protocol = esptool
 
 ## Debugging
 
-[Debugging](../../../guides/debugging/index.md) does not support the u-blox NINA-W10 series yet.
+[Debugging](../../../debugging/index.md) does not support the u-blox NINA-W10 series yet.
 
 ## Frameworks
 

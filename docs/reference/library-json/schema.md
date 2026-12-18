@@ -7,7 +7,7 @@ description: "A JSON Schema to annotate and validate the library.json manifest."
 - **Required:** No
 - **Type:** String
 
-A [JSON Schema](https://json-schema.org/) to annotate and validate the `library.json` manifest. The [PlatformIO IDE for VSCode](../../guides/ide/vscode.md) has built-in support for JSON Schema validation.
+A [JSON Schema](https://json-schema.org/) to annotate and validate the `library.json` manifest. The [PlatformIO IDE](../../ide/index.md) has built-in support for JSON Schema validation.
 
 You can also validate the `library.json` manifest file using the [pio pkg pack](../cli/pio-pkg/pack.md) command.
 

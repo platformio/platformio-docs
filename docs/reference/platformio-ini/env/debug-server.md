@@ -7,7 +7,7 @@ description: "Allows one to setup a custom debugging server (platformio.ini opti
 - **Type:** String
 - **Multiple values:** Yes
 
-Allows one to setup a custom debugging server. By default, boards are pre-configured with a debugging server that is compatible with "on-board" debugging tool (adapter, probe). Also, this option is useful for a [Custom](../../../hardware/debug-probes/custom.md) debugging tool.
+Allows one to setup a custom debugging server. By default, boards are pre-configured with a debugging server that is compatible with "on-board" debugging tool (adapter, probe). Also, this option is useful for a [Custom](../../../debugging/probes/custom.md) debugging tool.
 
 **Option format (multi-line)**:
 

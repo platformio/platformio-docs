@@ -1,6 +1,6 @@
 ---
 title: "Freescale Kinetis"
-custom_edit_url: "https://github.com/platformio/platformio-docs/blob/develop/scripts/docspregen.py"
+custom_edit_url: "https://github.com/platformio/platformio-docs/tree/develop/scripts/docspregen"
 description: "The Freescale Kinetis development platform for PlatformIO: configuration, frameworks, packages, debugging and boards."
 ---
 
@@ -11,27 +11,27 @@ description: "The Freescale Kinetis development platform for PlatformIO: configu
 
 Freescale Kinetis Microcontrollers is family of multiple hardware- and software-compatible ARM Cortex-M0+, Cortex-M4 and Cortex-M7-based MCU series. Kinetis MCUs offer exceptional low-power performance, scalability and feature integration.
 
-Vendor website: [www.freescale.com](http://www.freescale.com/webapp/sps/site/homepage.jsp?code=KINETIS&utm_source=platformio.org&utm_medium=docs).
+Vendor website: [www.freescale.com](http://www.freescale.com/webapp/sps/site/homepage.jsp?code=KINETIS&utm_source=docs.piolabs.com&utm_medium=docs).
 
 ## Examples
 
-Example projects from the [Freescale Kinetis platform repository](https://github.com/platformio/platform-freescalekinetis/tree/master/examples?utm_source=platformio.org&utm_medium=docs):
+Example projects from the [Freescale Kinetis platform repository](https://github.com/platformio/platform-freescalekinetis/tree/master/examples?utm_source=docs.piolabs.com&utm_medium=docs):
 
-- [zephyr-blink](https://github.com/platformio/platform-freescalekinetis/tree/master/examples/zephyr-blink?utm_source=platformio.org&utm_medium=docs)
-- [zephyr-net-telnet](https://github.com/platformio/platform-freescalekinetis/tree/master/examples/zephyr-net-telnet?utm_source=platformio.org&utm_medium=docs)
-- [mbed-rtos-usb-msd](https://github.com/platformio/platform-freescalekinetis/tree/master/examples/mbed-rtos-usb-msd?utm_source=platformio.org&utm_medium=docs)
-- [mbed-rtos-blink-baremetal](https://github.com/platformio/platform-freescalekinetis/tree/master/examples/mbed-rtos-blink-baremetal?utm_source=platformio.org&utm_medium=docs)
-- [mbed-rtos-ethernet-tls](https://github.com/platformio/platform-freescalekinetis/tree/master/examples/mbed-rtos-ethernet-tls?utm_source=platformio.org&utm_medium=docs)
-- [mbed-rtos-psa](https://github.com/platformio/platform-freescalekinetis/tree/master/examples/mbed-rtos-psa?utm_source=platformio.org&utm_medium=docs)
-- [mbed-rtos-kvstore](https://github.com/platformio/platform-freescalekinetis/tree/master/examples/mbed-rtos-kvstore?utm_source=platformio.org&utm_medium=docs)
+- [zephyr-blink](https://github.com/platformio/platform-freescalekinetis/tree/master/examples/zephyr-blink?utm_source=docs.piolabs.com&utm_medium=docs)
+- [zephyr-net-telnet](https://github.com/platformio/platform-freescalekinetis/tree/master/examples/zephyr-net-telnet?utm_source=docs.piolabs.com&utm_medium=docs)
+- [mbed-rtos-usb-msd](https://github.com/platformio/platform-freescalekinetis/tree/master/examples/mbed-rtos-usb-msd?utm_source=docs.piolabs.com&utm_medium=docs)
+- [mbed-rtos-blink-baremetal](https://github.com/platformio/platform-freescalekinetis/tree/master/examples/mbed-rtos-blink-baremetal?utm_source=docs.piolabs.com&utm_medium=docs)
+- [mbed-rtos-ethernet-tls](https://github.com/platformio/platform-freescalekinetis/tree/master/examples/mbed-rtos-ethernet-tls?utm_source=docs.piolabs.com&utm_medium=docs)
+- [mbed-rtos-psa](https://github.com/platformio/platform-freescalekinetis/tree/master/examples/mbed-rtos-psa?utm_source=docs.piolabs.com&utm_medium=docs)
+- [mbed-rtos-kvstore](https://github.com/platformio/platform-freescalekinetis/tree/master/examples/mbed-rtos-kvstore?utm_source=docs.piolabs.com&utm_medium=docs)
 
 ## Debugging
 
-[Debugging](../../guides/debugging/index.md) works with the boards below without extra configuration.
+[Debugging](../../debugging/index.md) works with the boards below without extra configuration.
 
 ### Debug probes
 
-Select a [debug probe](../../guides/debugging/index.md#debugging-tools) with the [debug_tool](../../reference/platformio-ini/env/debug-tool.md) option in [platformio.ini](../../reference/platformio-ini/index.md). Each board's page lists its compatible probes.
+Select a [debug probe](../../debugging/probes/index.md) with the [debug_tool](../../reference/platformio-ini/env/debug-tool.md) option in [platformio.ini](../../reference/platformio-ini/index.md). Each board's page lists its compatible probes.
 
 :::warning
 
@@ -57,7 +57,7 @@ These boards are ready for debugging; no external probe is needed.
 
 #### Boards that need an external debug probe
 
-These boards support [Debugging](../../guides/debugging/index.md) with an external debug probe. See each board's page for the compatible probes.
+These boards support [Debugging](../../debugging/index.md) with an external debug probe. See each board's page for the compatible probes.
 
 | Name | MCU | Frequency | Flash | RAM |
 |---|---|---|---|---|
@@ -110,7 +110,7 @@ board = ...
 
 **Linux:**
 
-- Install the [udev rules](../../get-started/install/udev-rules.md).
+- Install the [udev rules](../../core/install/udev-rules.md).
 - On a Raspberry Pi, [enable the serial port](https://hallard.me/enable-serial-port-on-raspberry-pi/).
 
 **Windows:**

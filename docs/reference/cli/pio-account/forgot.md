@@ -4,7 +4,7 @@ description: Reset the password of your PlatformIO Account.
 
 # pio account forgot
 
-Reset a forgotten password of your [PlatformIO Account](../../../get-started/platformio-account.md).
+Reset a forgotten password of your [PlatformIO Account](../../../account/index.md).
 
 ## Usage {#usage}
 

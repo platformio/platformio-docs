@@ -1,6 +1,6 @@
 ---
 title: "TTGO T7 V1.3 Mini32"
-custom_edit_url: "https://github.com/platformio/platformio-docs/blob/develop/scripts/docspregen.py"
+custom_edit_url: "https://github.com/platformio/platformio-docs/tree/develop/scripts/docspregen"
 description: "TTGO T7 V1.3 Mini32 (ESP32, 240MHz, 4MB flash, 1.25MB RAM): PlatformIO board ID, configuration, uploading and debugging."
 displayed_sidebar: "hardware"
 ---
@@ -17,7 +17,7 @@ Platform [Espressif 32](../../platforms/espressif32.mdx): ESP32 is a series of l
 | **Frequency** | 240MHz |
 | **Flash** | 4MB |
 | **RAM** | 1.25MB |
-| **Vendor** | [TTGO](https://github.com/LilyGO/ESP32-MINI-32-V1.3?utm_source=platformio.org&utm_medium=docs) |
+| **Vendor** | [TTGO](https://github.com/LilyGO/ESP32-MINI-32-V1.3?utm_source=docs.piolabs.com&utm_medium=docs) |
 
 ## Configuration
 
@@ -64,7 +64,7 @@ upload_protocol = esptool
 
 ## Debugging
 
-[Debugging](../../../guides/debugging/index.md) does not support the TTGO T7 V1.3 Mini32 yet.
+[Debugging](../../../debugging/index.md) does not support the TTGO T7 V1.3 Mini32 yet.
 
 ## Frameworks
 

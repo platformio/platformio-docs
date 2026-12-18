@@ -9,4 +9,4 @@ description: "Internal storage where Library Manager will install project depend
 - **Default:** `${platformio.workspace_dir}/libdeps`
 - **Environment variable:** [`PLATFORMIO_LIBDEPS_DIR`](../../environment-variables.md#envvar-PLATFORMIO_LIBDEPS_DIR), overrides the value in `platformio.ini`
 
-Internal storage where [Library Management](../../../guides/libraries/index.md) will install project dependencies ([lib_deps](../env/lib-deps.md)).
+Internal storage where [Library Management](../../../core/libraries/index.md) will install project dependencies ([lib_deps](../env/lib-deps.md)).

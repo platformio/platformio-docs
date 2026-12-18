@@ -15,4 +15,4 @@ This option is **DEPRECATED**. We do not recommend using global libraries for ne
 
 :::
 
-Global library storage for PlatfrmIO projects and [Library Management](../../../guides/libraries/index.md) where [Library Dependency Finder (LDF)](../../../guides/libraries/ldf.md) looks for dependencies.
+Global library storage for PlatfrmIO projects and [Library Management](../../../core/libraries/index.md) where [Library Dependency Finder (LDF)](../../../core/libraries/ldf.md) looks for dependencies.

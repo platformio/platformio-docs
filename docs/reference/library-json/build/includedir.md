@@ -13,7 +13,7 @@ If you need to export additional relative paths, refer to [flags](./flags.md).
 
 :::note
 
-The [Library Dependency Finder (LDF)](../../../guides/libraries/ldf.md) will pick a library automatically only when a project or other dependent libraries include any header file located in `includeDir` or `srcDir`.
+The [Library Dependency Finder (LDF)](../../../core/libraries/ldf.md) will pick a library automatically only when a project or other dependent libraries include any header file located in `includeDir` or `srcDir`.
 
 :::
 

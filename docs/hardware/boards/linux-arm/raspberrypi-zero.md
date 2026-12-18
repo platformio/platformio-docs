@@ -1,6 +1,6 @@
 ---
 title: "Raspberry Pi Zero"
-custom_edit_url: "https://github.com/platformio/platformio-docs/blob/develop/scripts/docspregen.py"
+custom_edit_url: "https://github.com/platformio/platformio-docs/tree/develop/scripts/docspregen"
 description: "Raspberry Pi Zero (BCM2835, 1000MHz, 512MB flash, 512MB RAM): PlatformIO board ID, configuration, uploading and debugging."
 displayed_sidebar: "hardware"
 ---
@@ -17,7 +17,7 @@ Platform [Linux ARM](../../platforms/linux-arm.md): Linux ARM is a Unix-like and
 | **Frequency** | 1000MHz |
 | **Flash** | 512MB |
 | **RAM** | 512MB |
-| **Vendor** | [Raspberry Pi](https://www.raspberrypi.org?utm_source=platformio.org&utm_medium=docs) |
+| **Vendor** | [Raspberry Pi](https://www.raspberrypi.org?utm_source=docs.piolabs.com&utm_medium=docs) |
 
 ## Configuration
 
@@ -45,7 +45,7 @@ board_build.f_cpu = 1000000000L
 
 ## Debugging
 
-[Debugging](../../../guides/debugging/index.md) does not support the Raspberry Pi Zero yet.
+[Debugging](../../../debugging/index.md) does not support the Raspberry Pi Zero yet.
 
 ## Frameworks
 

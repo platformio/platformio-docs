@@ -4,7 +4,7 @@ description: "Run project tests on host (local) machine using PlatformIO Unit Te
 
 # pio test
 
-Helper command for local [Unit Testing](../../guides/unit-testing/index.md).
+Helper command for local [Unit Testing](../../unit-testing/index.md).
 
 ## Usage {#usage}
 
@@ -14,7 +14,7 @@ pio test [OPTIONS]
 
 ## Description {#description}
 
-Run project tests on host (local) machine using PlatformIO [Unit Testing](../../guides/unit-testing/index.md).
+Run project tests on host (local) machine using PlatformIO [Unit Testing](../../unit-testing/index.md).
 
 ## Options {#options}
 
@@ -82,7 +82,7 @@ Disable software reset via `Serial.DTR/RST` before test running. In this case, n
 
 :::warning
 
-If the board does not support software reset via `Serial.DTR/RTS` you should add >2 seconds delay before `UNITY_BEGIN()`. We need that time to establish a `Serial` communication between the host machine and the target device. See [Unit Testing](../../guides/unit-testing/index.md).
+If the board does not support software reset via `Serial.DTR/RTS` you should add >2 seconds delay before `UNITY_BEGIN()`. We need that time to establish a `Serial` communication between the host machine and the target device. See [Unit Testing](../../unit-testing/index.md).
 
 :::
 
@@ -141,4 +141,4 @@ Control verbosity level.
 
 ## Examples {#examples}
 
-For the examples see [Unit Testing](../../guides/unit-testing/index.md) page.
+For the examples see [Unit Testing](../../unit-testing/index.md) page.

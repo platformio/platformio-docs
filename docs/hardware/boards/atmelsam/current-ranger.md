@@ -1,6 +1,6 @@
 ---
 title: "LowPowerLab CurrentRanger"
-custom_edit_url: "https://github.com/platformio/platformio-docs/blob/develop/scripts/docspregen.py"
+custom_edit_url: "https://github.com/platformio/platformio-docs/tree/develop/scripts/docspregen"
 description: "LowPowerLab CurrentRanger (SAMD21G18A, 48MHz, 256KB flash, 32KB RAM): PlatformIO board ID, configuration, uploading and debugging."
 displayed_sidebar: "hardware"
 ---
@@ -17,7 +17,7 @@ Platform [Atmel SAM](../../platforms/atmelsam.md): Atmel | SMART offers Flash- b
 | **Frequency** | 48MHz |
 | **Flash** | 256KB |
 | **RAM** | 32KB |
-| **Vendor** | [LowPowerLab](https://lowpowerlab.com/shop/product/152?search=CurrentRanger&utm_source=platformio.org&utm_medium=docs) |
+| **Vendor** | [LowPowerLab](https://lowpowerlab.com/shop/product/152?search=CurrentRanger&utm_source=docs.piolabs.com&utm_medium=docs) |
 
 ## Configuration
 
@@ -45,7 +45,7 @@ board_build.f_cpu = 48000000L
 
 ## Debugging
 
-[Debugging](../../../guides/debugging/index.md) does not support the LowPowerLab CurrentRanger yet.
+[Debugging](../../../debugging/index.md) does not support the LowPowerLab CurrentRanger yet.
 
 ## Frameworks
 

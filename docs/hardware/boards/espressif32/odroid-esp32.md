@@ -1,6 +1,6 @@
 ---
 title: "ODROID-GO"
-custom_edit_url: "https://github.com/platformio/platformio-docs/blob/develop/scripts/docspregen.py"
+custom_edit_url: "https://github.com/platformio/platformio-docs/tree/develop/scripts/docspregen"
 description: "ODROID-GO (ESP32, 240MHz, 16MB flash, 320KB RAM): PlatformIO board ID, configuration, uploading and debugging."
 displayed_sidebar: "hardware"
 ---
@@ -17,7 +17,7 @@ Platform [Espressif 32](../../platforms/espressif32.mdx): ESP32 is a series of l
 | **Frequency** | 240MHz |
 | **Flash** | 16MB |
 | **RAM** | 320KB |
-| **Vendor** | [Hardkernel](https://www.hardkernel.com/main/products/prdt_info.php?g_code=G152875062626&utm_source=platformio.org&utm_medium=docs) |
+| **Vendor** | [Hardkernel](https://www.hardkernel.com/main/products/prdt_info.php?g_code=G152875062626&utm_source=docs.piolabs.com&utm_medium=docs) |
 
 ## Configuration
 
@@ -64,7 +64,7 @@ upload_protocol = esptool
 
 ## Debugging
 
-[Debugging](../../../guides/debugging/index.md) does not support the ODROID-GO yet.
+[Debugging](../../../debugging/index.md) does not support the ODROID-GO yet.
 
 ## Frameworks
 

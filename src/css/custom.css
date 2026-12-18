@@ -53,7 +53,7 @@
   --ifm-navbar-height: 4rem;
   --ifm-navbar-link-color: #495057;
   --ifm-navbar-link-hover-color: var(--pio-orange);
-  --ifm-footer-background-color: var(--pio-dark);
+  --ifm-footer-background-color: #171714;
   --ifm-menu-color-active: var(--ifm-color-primary);
 
   --docusaurus-highlighted-code-line-bg: rgb(245 130 42 / 12%);
@@ -70,13 +70,25 @@
   --ifm-font-color-base: #e9e9e6;
   --ifm-heading-color: #f5f5f2;
   --ifm-background-color: #171714;
-  --ifm-background-surface-color: var(--pio-dark);
+  --ifm-background-surface-color: #171714;
   --ifm-navbar-link-color: #d4d4cf;
   --docusaurus-highlighted-code-line-bg: rgb(245 130 42 / 18%);
 }
 
 .navbar {
   box-shadow: 0 1px 0 var(--ifm-color-emphasis-200);
+}
+
+.navbar__brand {
+  flex-shrink: 0;
+}
+
+/* Narrow desktop: tighter item spacing keeps the logo, the theme switch and
+   the items from overlapping */
+@media (min-width: 997px) and (max-width: 1150px) {
+  .navbar {
+    --ifm-navbar-item-padding-horizontal: 0.45rem;
+  }
 }
 
 .navbar__logo {
@@ -102,6 +114,14 @@
   --ifm-footer-title-color: #fff;
 }
 
+.footer--dark {
+  background-color: #171714;
+}
+
+[data-theme='dark'] .footer--dark {
+  border-top: 1px solid var(--ifm-color-emphasis-200);
+}
+
 .footer__logo {
   max-width: 180px;
 }
@@ -116,8 +136,44 @@
     no-repeat center / contain;
 }
 
+.header-github-link {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.header-github-stars {
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
 .header-github-link:hover::before {
   background: var(--pio-orange);
+}
+
+/* "Home" links to piolabs.com: no external-link icon */
+.header-home-link svg {
+  display: none;
+}
+
+/* "Get started" button at the right of the navbar */
+.navbar__link.header-get-started-button {
+  background: var(--pio-orange);
+  color: #fff;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+/* Equal padding on both sides; the selector outweighs Infima's
+   `.navbar__items--right > :last-child { padding-right: 0 }` */
+.navbar__items--right > .navbar__link.header-get-started-button {
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.navbar__link.header-get-started-button:hover {
+  background: #f37210;
+  color: #fff;
 }
 
 /* Legacy definition lists (RST) */

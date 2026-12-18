@@ -4,7 +4,7 @@ description: Show your PlatformIO Account profile, packages and subscriptions.
 
 # pio account show
 
-Show your [PlatformIO Account](../../../get-started/platformio-account.md) profile, the packages and services available to you, and
+Show your [PlatformIO Account](../../../account/index.md) profile, the packages and services available to you, and
 your active subscriptions.
 
 ## Usage {#usage}

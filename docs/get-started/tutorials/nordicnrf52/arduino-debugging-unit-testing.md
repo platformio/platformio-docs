@@ -5,7 +5,7 @@ description: Build, upload, debug and unit test an Arduino project on the Nordic
 
 # Arduino on Nordic nRF52-DK: debugging and unit testing
 
-In this tutorial you use [PlatformIO IDE for VS Code](../../../guides/ide/vscode.md)
+In this tutorial you use [PlatformIO IDE](../../../ide/index.md)
 to create an [Arduino](/hardware/frameworks/arduino) project for the Nordic
 nRF52-DK board, debug it with the on-board J-Link probe, run unit tests on the
 board and, finally, control the LED over Bluetooth LE.
@@ -15,14 +15,14 @@ board and, finally, control the LED over Bluetooth LE.
 
 ## What you need {#what-you-need}
 
-- [PlatformIO IDE for VS Code](../../../guides/ide/vscode.md), installed.
+- [PlatformIO IDE](../../../ide/index.md), installed.
 - A [Nordic nRF52-DK](/hardware/boards/nordicnrf52/nrf52-dk) board.
-- The [J-Link drivers](../../../hardware/debug-probes/jlink.md) for the board's
+- The [J-Link drivers](../../../debugging/probes/jlink.md) for the board's
   on-board J-Link probe.
 
 ## Create the project {#setting-up-the-project}
 
-1. Open [PlatformIO Home](../../platformio-home.md) with the **Home** button on
+1. Open [PlatformIO Home](../../../ide/platformio-home.md) with the **Home** button on
    the PlatformIO toolbar, and select **New Project**:
 
    ![PlatformIO Home with the New Project button](./img/arduino-debugging-unit-testing-1.png)
@@ -62,7 +62,7 @@ void loop()
 ## Build and upload {#compiling-and-uploading-the-firmware}
 
 1. Build the project with **Build** in the **Project Tasks** panel, the
-   **Build** button on the [PlatformIO toolbar](../../../guides/ide/vscode.md#platformio-toolbar),
+   **Build** button on the [PlatformIO toolbar](../../../ide/interface.md#platformio-toolbar),
    **Command Palette** > **PlatformIO: Build**, or
    <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>B</kbd>
    (<kbd>Cmd</kbd>+<kbd>Alt</kbd>+<kbd>B</kbd> on macOS):
@@ -108,12 +108,12 @@ The green LED1 starts blinking.
 
    ![Debugging with breakpoints and watched variables](./img/arduino-debugging-unit-testing-9.png)
 
-For more about debugging, see [Debugging](../../../guides/debugging/index.md).
+For more about debugging, see [Debugging](../../../debugging/index.md).
 
 ## Write unit tests {#writing-unit-tests}
 
-[Unit tests](../../../guides/unit-testing/index.md) with the
-[Unity](../../../guides/unit-testing/frameworks/unity.md) framework use four
+[Unit tests](../../../unit-testing/index.md) with the
+[Unity](../../../unit-testing/frameworks/unity.md) framework use four
 functions:
 
 - `setUp()` runs before each test and `tearDown()` after it. Use them to
@@ -312,6 +312,6 @@ To go further:
 
 - [Nordic nRF52 platform](/hardware/platforms/nordicnrf52): SoftDevices,
   bootloaders and upload methods.
-- [Unit testing](../../../guides/unit-testing/index.md): test on the host or
+- [Unit testing](../../../unit-testing/index.md): test on the host or
   in CI.
-- [Debugging](../../../guides/debugging/index.md): all debugging features.
+- [Debugging](../../../debugging/index.md): all debugging features.

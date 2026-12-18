@@ -31,7 +31,7 @@ service's secret store. If you lose it, revoke it with
 [`pio org token revoke`](./revoke.md) and create a new one.
 
 This command needs a web browser, so it refuses to run in
-[CI](../../../../guides/ci/index.md). Sign in with
+[CI](../../../../ci/index.md). Sign in with
 [`pio account login`](../../pio-account/login.md): an API token in
 [`PLATFORMIO_AUTH_TOKEN`](../../../environment-variables.md#envvar-PLATFORMIO_AUTH_TOKEN)
 can't create tokens.

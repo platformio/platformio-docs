@@ -4,7 +4,7 @@ description: Manage your PlatformIO Account from the command line.
 
 # pio account
 
-Manage your [PlatformIO Account](../../../get-started/platformio-account.md) from the command line.
+Manage your [PlatformIO Account](../../../account/index.md) from the command line.
 
 ## Commands {#commands}
 

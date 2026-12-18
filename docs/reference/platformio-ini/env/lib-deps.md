@@ -10,7 +10,7 @@ description: "A list of project library dependencies which should be installed a
 
 :::info[See also]
 
-Read [Dependency Management](../../../guides/libraries/dependencies.md) guide first.
+Read [Dependency Management](../../../core/libraries/dependencies.md) guide first.
 
 :::
 

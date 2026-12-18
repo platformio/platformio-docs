@@ -9,7 +9,7 @@ owns these tokens, not the owner who created them: they keep working when that
 owner leaves the organization or deletes their account.
 
 Use an organization's token where PlatformIO Core acts for the organization
-without a web browser, such as a [CI](../../../../guides/ci/index.md) job that
+without a web browser, such as a [CI](../../../../ci/index.md) job that
 publishes the organization's packages: set it in the
 [`PLATFORMIO_AUTH_TOKEN`](../../../environment-variables.md#envvar-PLATFORMIO_AUTH_TOKEN)
 environment variable. With it, [`pio pkg publish`](../../pio-pkg/publish.md)

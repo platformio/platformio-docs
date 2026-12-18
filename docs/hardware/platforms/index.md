@@ -18,7 +18,7 @@ platforms build on Windows, macOS and Linux hosts; some also on ARM Linux
 hosts such as the Raspberry Pi.
 
 For an architecture that is not listed, you can create a
-[custom development platform](../../guides/custom-platforms-and-boards/creating-platform.md).
+[custom development platform](../../core/custom-platforms-and-boards/creating-platform.md).
 All published platforms, including community ones, are in the
 [PlatformIO Registry](https://registry.platformio.org/search?t=platform).
 
@@ -57,7 +57,7 @@ Platforms for microcontrollers and embedded processors:
 
 ## Desktop {#desktop}
 
-Platforms that build programs for your computer, for example to [run unit tests on the host](../../guides/unit-testing/runner.md#native):
+Platforms that build programs for your computer, for example to [run unit tests on the host](../../unit-testing/runner.md#native):
 
 - [Native](/hardware/platforms/native)
 - [Linux ARM](/hardware/platforms/linux-arm)

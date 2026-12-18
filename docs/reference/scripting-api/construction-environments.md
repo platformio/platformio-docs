@@ -8,7 +8,7 @@ The PlatformIO Build System uses the following construction environments to proc
 
 - `DefaultEnvironment()` - the global construction environment.
 
-  It is used for the [Development Platforms](../../hardware/platforms/index.md) and [Frameworks](../../hardware/frameworks/index.md) build scripts, [Pre & Post Actions](./actions.md), upload tools, [Library Dependency Finder (LDF)](../../guides/libraries/ldf.md), and for other internal operations.
+  It is used for the [Development Platforms](../../hardware/platforms/index.md) and [Frameworks](../../hardware/frameworks/index.md) build scripts, [Pre & Post Actions](./actions.md), upload tools, [Library Dependency Finder (LDF)](../../core/libraries/ldf.md), and for other internal operations.
 
 - `Import("projenv")` - the isolated construction environment used for processing the project source code in [src_dir](../platformio-ini/platformio/src-dir.md).
 

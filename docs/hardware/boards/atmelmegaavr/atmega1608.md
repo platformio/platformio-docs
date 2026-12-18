@@ -1,6 +1,6 @@
 ---
 title: "ATmega1608"
-custom_edit_url: "https://github.com/platformio/platformio-docs/blob/develop/scripts/docspregen.py"
+custom_edit_url: "https://github.com/platformio/platformio-docs/tree/develop/scripts/docspregen"
 description: "ATmega1608 (ATMEGA1608, 16MHz, 16KB flash, 2KB RAM): PlatformIO board ID, configuration, uploading and debugging."
 displayed_sidebar: "hardware"
 ---
@@ -17,7 +17,7 @@ Platform [Atmel megaAVR](../../platforms/atmelmegaavr.mdx): 8-bit MCUs Built for
 | **Frequency** | 16MHz |
 | **Flash** | 16KB |
 | **RAM** | 2KB |
-| **Vendor** | [Microchip](https://www.microchip.com/wwwproducts/en/ATMEGA1608?utm_source=platformio.org&utm_medium=docs) |
+| **Vendor** | [Microchip](https://www.microchip.com/wwwproducts/en/ATMEGA1608?utm_source=docs.piolabs.com&utm_medium=docs) |
 
 ## Configuration
 
@@ -45,7 +45,7 @@ board_build.f_cpu = 16000000L
 
 ## Debugging
 
-[Debugging](../../../guides/debugging/index.md) does not support the ATmega1608 yet.
+[Debugging](../../../debugging/index.md) does not support the ATmega1608 yet.
 
 ## Frameworks
 

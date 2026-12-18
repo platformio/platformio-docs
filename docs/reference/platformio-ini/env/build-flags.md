@@ -107,7 +107,7 @@ int main(void) {
 }
 ```
 
-If you use [Advanced Scripting](../../../guides/scripting/index.md), we recommend benefiting from the `env.StringifyMacro(value)` helper function. In this case, you don't need to apply any escaping, PlatformIO will do this for you:
+If you use [Advanced Scripting](../../../core/scripting/index.md), we recommend benefiting from the `env.StringifyMacro(value)` helper function. In this case, you don't need to apply any escaping, PlatformIO will do this for you:
 
 **platformio.ini**
 
@@ -145,7 +145,7 @@ Use cases:
 
 :::note
 
-If you need more advanced control and would like to apply changes to a PlatformIO Build System environment, see [Advanced Scripting](../../../guides/scripting/index.md).
+If you need more advanced control and would like to apply changes to a PlatformIO Build System environment, see [Advanced Scripting](../../../core/scripting/index.md).
 
 :::
 

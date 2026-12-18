@@ -1,6 +1,6 @@
 ---
 title: "Lattice iCE40"
-custom_edit_url: "https://github.com/platformio/platformio-docs/blob/develop/scripts/docspregen.py"
+custom_edit_url: "https://github.com/platformio/platformio-docs/tree/develop/scripts/docspregen"
 description: "The Lattice iCE40 development platform for PlatformIO: configuration, frameworks, packages, debugging and boards."
 ---
 
@@ -11,14 +11,14 @@ description: "The Lattice iCE40 development platform for PlatformIO: configurati
 
 The iCE40 family of ultra-low power, non-volatile FPGAs has five devices with densities ranging from 384 to 7680 Look-Up Tables (LUTs). In addition to LUT-based,low-cost programmable logic, these devices feature Embedded Block RAM (EBR), Non-volatile Configuration Memory (NVCM) and Phase Locked Loops (PLLs). These features allow the devices to be used in low-cost, high-volume consumer and system applications.
 
-Vendor website: [www.latticesemi.com](http://www.latticesemi.com/Products/FPGAandCPLD/iCE40.aspx?utm_source=platformio.org&utm_medium=docs).
+Vendor website: [www.latticesemi.com](http://www.latticesemi.com/Products/FPGAandCPLD/iCE40.aspx?utm_source=docs.piolabs.com&utm_medium=docs).
 
 ## Examples
 
-Example projects from the [Lattice iCE40 platform repository](https://github.com/platformio/platform-lattice_ice40/tree/master/examples?utm_source=platformio.org&utm_medium=docs):
+Example projects from the [Lattice iCE40 platform repository](https://github.com/platformio/platform-lattice_ice40/tree/master/examples?utm_source=docs.piolabs.com&utm_medium=docs):
 
-- [leds](https://github.com/platformio/platform-lattice_ice40/tree/master/examples/leds?utm_source=platformio.org&utm_medium=docs)
-- [counter](https://github.com/platformio/platform-lattice_ice40/tree/master/examples/counter?utm_source=platformio.org&utm_medium=docs)
+- [leds](https://github.com/platformio/platform-lattice_ice40/tree/master/examples/leds?utm_source=docs.piolabs.com&utm_medium=docs)
+- [counter](https://github.com/platformio/platform-lattice_ice40/tree/master/examples/counter?utm_source=docs.piolabs.com&utm_medium=docs)
 
 ## Stable and upstream versions
 
@@ -58,7 +58,7 @@ board = ...
 
 **Linux:**
 
-- Install the [udev rules](../../get-started/install/udev-rules.md).
+- Install the [udev rules](../../core/install/udev-rules.md).
 - On a Raspberry Pi, [enable the serial port](https://hallard.me/enable-serial-port-on-raspberry-pi/).
 
 **Windows:**

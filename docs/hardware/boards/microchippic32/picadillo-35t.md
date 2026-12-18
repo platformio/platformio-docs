@@ -1,6 +1,6 @@
 ---
 title: "4D Systems PICadillo 35T"
-custom_edit_url: "https://github.com/platformio/platformio-docs/blob/develop/scripts/docspregen.py"
+custom_edit_url: "https://github.com/platformio/platformio-docs/tree/develop/scripts/docspregen"
 description: "4D Systems PICadillo 35T (32MX795F512L, 80MHz, 508KB flash, 128KB RAM): PlatformIO board ID, configuration, uploading and debugging."
 displayed_sidebar: "hardware"
 ---
@@ -17,7 +17,7 @@ Platform [Microchip PIC32](../../platforms/microchippic32.md): Microchip's 32-bi
 | **Frequency** | 80MHz |
 | **Flash** | 508KB |
 | **RAM** | 128KB |
-| **Vendor** | [4D Systems](http://www.4dsystems.com.au/product/Picadillo_35T/?utm_source=platformio.org&utm_medium=docs) |
+| **Vendor** | [4D Systems](http://www.4dsystems.com.au/product/Picadillo_35T/?utm_source=docs.piolabs.com&utm_medium=docs) |
 
 ## Configuration
 
@@ -45,7 +45,7 @@ board_build.f_cpu = 80000000L
 
 ## Debugging
 
-[Debugging](../../../guides/debugging/index.md) does not support the 4D Systems PICadillo 35T yet.
+[Debugging](../../../debugging/index.md) does not support the 4D Systems PICadillo 35T yet.
 
 ## Frameworks
 

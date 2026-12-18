@@ -153,7 +153,7 @@ Always print verbose output when processing environments, as if you passed
 ### `projects_dir` {#projects-dir}
 
 The default folder for new projects created in
-[PlatformIO Home](../../get-started/platformio-home.md). The folder must exist.
+[PlatformIO Home](../../ide/platformio-home.md). The folder must exist.
 
 - Type: path
 - Default: `~/Documents/PlatformIO/Projects`
@@ -164,7 +164,7 @@ The default folder for new projects created in
 
 Verify the proxy server's certificate against the trusted certificate
 authorities. Turn it off if your proxy uses its own certificate. See
-[Configure a proxy](../../get-started/install/proxy-configuration.md).
+[Configure a proxy](../../core/install/proxy-configuration.md).
 
 - Type: Yes/No
 - Default: Yes
@@ -174,7 +174,7 @@ authorities. Turn it off if your proxy uses its own certificate. See
 ### `disable_udev_rules_check` {#disable-udev-rules-check}
 
 Linux only. Do not check whether the
-[udev rules](../../get-started/install/udev-rules.md) are installed.
+[udev rules](../../core/install/udev-rules.md) are installed.
 
 - Type: Yes/No
 - Default: No

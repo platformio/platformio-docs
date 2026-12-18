@@ -89,4 +89,4 @@ To reuse options from another section, see [`extends`](./extends.md) and
 | [Advanced options](./advanced-options.md) | `extends`, `extra_scripts` |
 
 You can also add your own options, for example to read them from
-[scripts](../../../guides/scripting/examples/platformio-ini-custom-options.md).
+[scripts](../../../core/scripting/examples/platformio-ini-custom-options.md).

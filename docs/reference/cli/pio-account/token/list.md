@@ -5,7 +5,7 @@ description: List the API tokens of your PlatformIO Account.
 # pio account token list
 
 List the [API tokens](./index.md) of your
-[PlatformIO Account](../../../../get-started/platformio-account.md), newest
+[PlatformIO Account](../../../../account/index.md), newest
 first. Expired tokens stay in the list until you revoke them.
 
 ## Usage {#usage}

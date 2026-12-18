@@ -4,7 +4,7 @@ description: Start the PlatformIO Home server from the command line.
 
 # pio home
 
-Start the [PlatformIO Home](../../get-started/platformio-home.md) web server
+Start the [PlatformIO Home](../../ide/platformio-home.md) web server
 and open it in your browser.
 
 ## Usage {#usage}

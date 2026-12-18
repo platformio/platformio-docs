@@ -1,6 +1,6 @@
 ---
 title: "LibOpenCM3"
-custom_edit_url: "https://github.com/platformio/platformio-docs/blob/develop/scripts/docspregen.py"
+custom_edit_url: "https://github.com/platformio/platformio-docs/tree/develop/scripts/docspregen"
 description: "The LibOpenCM3 framework in PlatformIO: configuration, platforms, debugging and boards."
 ---
 
@@ -19,16 +19,16 @@ The libopencm3 project aims to create an open-source firmware library for variou
 
 ## Examples
 
-- [LibOpenCM3 for ST STM32](https://github.com/platformio/platform-ststm32/tree/master/examples?utm_source=platformio.org&utm_medium=docs)
-- [LibOpenCM3 for TI TIVA](https://github.com/platformio/platform-titiva/tree/master/examples?utm_source=platformio.org&utm_medium=docs)
+- [LibOpenCM3 for ST STM32](https://github.com/platformio/platform-ststm32/tree/master/examples?utm_source=docs.piolabs.com&utm_medium=docs)
+- [LibOpenCM3 for TI TIVA](https://github.com/platformio/platform-titiva/tree/master/examples?utm_source=docs.piolabs.com&utm_medium=docs)
 
 ## Debugging
 
-[Debugging](../../guides/debugging/index.md) works with the boards below without extra configuration.
+[Debugging](../../debugging/index.md) works with the boards below without extra configuration.
 
 ### Debug probes
 
-Select a [debug probe](../../guides/debugging/index.md#debugging-tools) with the [debug_tool](../../reference/platformio-ini/env/debug-tool.md) option in [platformio.ini](../../reference/platformio-ini/index.md). Each board's page lists its compatible probes.
+Select a [debug probe](../../debugging/probes/index.md) with the [debug_tool](../../reference/platformio-ini/env/debug-tool.md) option in [platformio.ini](../../reference/platformio-ini/index.md). Each board's page lists its compatible probes.
 
 :::warning
 
@@ -142,7 +142,7 @@ These boards are ready for debugging; no external probe is needed.
 
 #### Boards that need an external debug probe
 
-These boards support [Debugging](../../guides/debugging/index.md) with an external debug probe. See each board's page for the compatible probes.
+These boards support [Debugging](../../debugging/index.md) with an external debug probe. See each board's page for the compatible probes.
 
 | Name | Platform | MCU | Frequency | Flash | RAM |
 |---|---|---|---|---|---|
