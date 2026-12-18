@@ -48,8 +48,6 @@ board_build.f_cpu = 50000000L
 Parashu on Artix-7 100T Arty FPGA Evaluation Kit supports these upload protocols:
 
 - `ftdi`
-- `ftdi`
-- `jlink`
 - `jlink`
 
 The default is `ftdi`.
