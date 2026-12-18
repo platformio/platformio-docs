@@ -133,6 +133,9 @@ const config: Config = {
         ],
         hideSearchBarWithNoSearchContext: false,
         searchBarShortcutHint: false,
+        // `latest` pages carry `noindex` for search engines, which this
+        // plugin also honours: without this its search index stays empty
+        forceIgnoreNoIndex: !IS_STABLE,
       },
     ],
   ],
