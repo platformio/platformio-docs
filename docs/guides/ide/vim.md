@@ -76,6 +76,20 @@ To bind `Ctrl+B` to build without uploading, add `nnoremap <C-b> :make<CR>` to `
 
 :::
 
+### Generate a compilation database for ccls
+
+If ccls cannot find declarations from your project's libraries, generate a
+[compilation database](../compile-commands.md) from the project directory:
+
+```bash
+pio run -t compiledb
+```
+
+By default, PlatformIO writes `compile_commands.json` in the project directory.
+Open that directory as the ccls workspace so it can read the compilation
+commands and include paths. Regenerate the file after you change the project's
+libraries or build flags.
+
 ## Articles / manuals {#articles-manuals}
 
 - [コマンドラインでArduino開発 : vim + platformio (Arduino development at the command line: VIM + PlatformIO, Japanese)](http://qiita.com/caad1229/items/7b5fb47f034ae6e0baf2)
