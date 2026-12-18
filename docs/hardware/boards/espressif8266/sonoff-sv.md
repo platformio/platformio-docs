@@ -1,6 +1,6 @@
 ---
 title: "Sonoff SV"
-custom_edit_url: "https://github.com/platformio/platformio-docs/blob/develop/scripts/docspregen.py"
+custom_edit_url: "https://github.com/platformio/platformio-docs/tree/develop/scripts/docspregen"
 description: "Sonoff SV (ESP8266, 80MHz, 1MB flash, 80KB RAM): PlatformIO board ID, configuration, uploading and debugging."
 displayed_sidebar: "hardware"
 ---
@@ -17,7 +17,7 @@ Platform [Espressif 8266](../../platforms/espressif8266.mdx): ESP8266 is a cost-
 | **Frequency** | 80MHz |
 | **Flash** | 1MB |
 | **RAM** | 80KB |
-| **Vendor** | [ITEAD](https://www.itead.cc/sonoff-sv.html?utm_source=platformio.org&utm_medium=docs) |
+| **Vendor** | [ITEAD](https://www.itead.cc/sonoff-sv.html?utm_source=docs.piolabs.com&utm_medium=docs) |
 
 ## Configuration
 
@@ -64,7 +64,7 @@ upload_protocol = esptool
 
 ## Debugging
 
-[Debugging](../../../guides/debugging/index.md) does not support the Sonoff SV yet.
+[Debugging](../../../debugging/index.md) does not support the Sonoff SV yet.
 
 ## Frameworks
 

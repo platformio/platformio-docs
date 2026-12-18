@@ -4,7 +4,7 @@ description: Create a PlatformIO Account.
 
 # pio account register
 
-Create a [PlatformIO Account](../../../get-started/platformio-account.md).
+Create a [PlatformIO Account](../../../account/index.md).
 
 ## Usage {#usage}
 
@@ -23,7 +23,7 @@ The link stays valid for 10 minutes. If it expires, the account is still
 created: sign in with [`pio account login`](./login.md).
 
 This command needs a web browser, so it refuses to run in
-[CI](../../../guides/ci/index.md). There, set the
+[CI](../../../ci/index.md). There, set the
 [`PLATFORMIO_AUTH_TOKEN`](../../environment-variables.md#envvar-PLATFORMIO_AUTH_TOKEN)
 environment variable instead.
 

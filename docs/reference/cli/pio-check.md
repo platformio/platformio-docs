@@ -4,7 +4,7 @@ description: "Perform static analysis check on PlatformIO based project."
 
 # pio check
 
-Helper command for [Static Code Analysis](../../guides/static-code-analysis/index.md).
+Helper command for [Static Code Analysis](../../static-analysis/index.md).
 
 ## Usage {#usage}
 
@@ -14,9 +14,9 @@ pio check [OPTIONS]
 
 ## Description {#description}
 
-Perform static analysis check on PlatformIO based project. By default [Cppcheck](../../guides/static-code-analysis/tools/cppcheck.md) analysis tool is used.
+Perform static analysis check on PlatformIO based project. By default [Cppcheck](../../static-analysis/tools/cppcheck.md) analysis tool is used.
 
-More details about PlatformIO [Static Code Analysis](../../guides/static-code-analysis/index.md).
+More details about PlatformIO [Static Code Analysis](../../static-analysis/index.md).
 
 ## Options {#options}
 
@@ -55,7 +55,7 @@ Example: `pio check --flags "-DDEBUG cppcheck: --std=c++11 --platform=avr8"`
 
 ### `--severity` {#cmdoption-pio-check-severity}
 
-Specify the [Defect severity](../../guides/static-code-analysis/severity.md) types which will be reported by the [Check tools](../../guides/static-code-analysis/tools/index.md). Possible values described in [Defect severity](../../guides/static-code-analysis/severity.md) section. Multiple `--severity` options are allowed.
+Specify the [Defect severity](../../static-analysis/severity.md) types which will be reported by the [Check tools](../../static-analysis/tools/index.md). Possible values described in [Defect severity](../../static-analysis/severity.md) section. Multiple `--severity` options are allowed.
 
 Example: `pio check --severity=high`
 
@@ -77,7 +77,7 @@ Print the result in [JSON](https://en.wikipedia.org/wiki/JSON) format.
 
 ### `--fail-on-defect` {#cmdoption-pio-check-fail-on-defect}
 
-Fail (exit with non-zero code) if there is a defect found with specified severity. By default exit code is the same as the exit code returned by a tool selected for performing check. Possible values described in [Defect severity](../../guides/static-code-analysis/severity.md) section. Multiple `--fail-on-defect` options are allowed.
+Fail (exit with non-zero code) if there is a defect found with specified severity. By default exit code is the same as the exit code returned by a tool selected for performing check. Possible values described in [Defect severity](../../static-analysis/severity.md) section. Multiple `--fail-on-defect` options are allowed.
 
 Example: `pio check --fail-on-defect=low --fail-on-defect=medium`
 
@@ -91,7 +91,7 @@ Example: `pio check --skip-packages`
 
 ### `-s, --silent` {#cmdoption-pio-check-s}
 
-Suppress progress reporting and show only defects with `high` severity. See [Defect severity](../../guides/static-code-analysis/severity.md).
+Suppress progress reporting and show only defects with `high` severity. See [Defect severity](../../static-analysis/severity.md).
 
 <a id="cmdoption-pio-check-verbose"></a>
 
@@ -103,4 +103,4 @@ This option can also be set globally using [force_verbose](./pio-settings.md#set
 
 ## Examples {#examples}
 
-For the examples see [Static Code Analysis](../../guides/static-code-analysis/index.md) page.
+For the examples see [Static Code Analysis](../../static-analysis/index.md) page.

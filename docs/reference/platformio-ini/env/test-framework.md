@@ -8,4 +8,4 @@ description: "A unit testing framework (platformio.ini option test_framework)."
 - **Multiple values:** No
 - **Default:** `unity`
 
-A Unit Testing framework name. See the [Testing Frameworks](../../../guides/unit-testing/frameworks/index.md) for the available frameworks.
+A Unit Testing framework name. See the [Testing Frameworks](../../../unit-testing/frameworks/index.md) for the available frameworks.

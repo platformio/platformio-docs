@@ -4,9 +4,9 @@
   "private": true,
   "scripts": {
     "docusaurus": "docusaurus",
-    "prestart": "node scripts/fetch-changelog.mjs",
+    "prestart": "node scripts/fetch-changelog.mjs && node scripts/fetch-github-stars.mjs",
     "start": "docusaurus start",
-    "prebuild": "node scripts/fetch-changelog.mjs",
+    "prebuild": "node scripts/fetch-changelog.mjs && node scripts/fetch-github-stars.mjs",
     "build": "docusaurus build",
     "serve": "docusaurus serve",
     "clear": "docusaurus clear",

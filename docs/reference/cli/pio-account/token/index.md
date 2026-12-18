@@ -5,11 +5,10 @@ description: Create, list and revoke API tokens of your PlatformIO Account.
 # pio account token
 
 Create, list and revoke the API tokens of your
-[PlatformIO Account](../../../../get-started/platformio-account.md).
+[PlatformIO Account](../../../../account/index.md).
 
 An API token signs PlatformIO Core in to your account where you can't sign in
-with a web browser, such as in [CI](../../../../guides/ci/index.md) or on a
-[remote development](../../../../guides/remote-development.md) agent: set it in
+with a web browser, such as in [CI](../../../../ci/index.md): set it in
 the
 [`PLATFORMIO_AUTH_TOKEN`](../../../environment-variables.md#envvar-PLATFORMIO_AUTH_TOKEN)
 environment variable. Each token has a name, the scopes it may use and an

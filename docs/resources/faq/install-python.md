@@ -4,7 +4,7 @@ description: Install a Python interpreter for PlatformIO Core on Linux, macOS an
 
 # Install a Python interpreter
 
-[PlatformIO Core](../../get-started/platformio-core.md) needs Python 3.9 or
+[PlatformIO Core](../../core/index.md) needs Python 3.9 or
 later. macOS and most Linux distributions include Python; on Windows, you
 usually need to install it. Download the latest version from
 [python.org](https://www.python.org/downloads/), and note the following.
@@ -12,7 +12,7 @@ usually need to install it. Download the latest version from
 ## Linux {#linux}
 
 Make sure the Python `venv` module is installed: the
-[installer script](../../get-started/install/installer-script.md) needs it. On
+[installer script](../../core/install/installer-script.md) needs it. On
 Debian, Ubuntu and their derivatives:
 
 ```bash

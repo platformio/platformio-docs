@@ -1,6 +1,6 @@
 ---
 title: "VNG VBLUNO51"
-custom_edit_url: "https://github.com/platformio/platformio-docs/blob/develop/scripts/docspregen.py"
+custom_edit_url: "https://github.com/platformio/platformio-docs/tree/develop/scripts/docspregen"
 description: "VNG VBLUNO51 (NRF51822, 16MHz, 128KB flash, 32KB RAM): PlatformIO board ID, configuration, uploading and debugging."
 displayed_sidebar: "hardware"
 ---
@@ -17,7 +17,7 @@ Platform [Nordic nRF51](../../platforms/nordicnrf51.md): The Nordic nRF51 Series
 | **Frequency** | 16MHz |
 | **Flash** | 128KB |
 | **RAM** | 32KB |
-| **Vendor** | [VNG](https://vngiotlab.github.io/vbluno/mydoc_introduction.html?utm_source=platformio.org&utm_medium=docs) |
+| **Vendor** | [VNG](https://vngiotlab.github.io/vbluno/mydoc_introduction.html?utm_source=docs.piolabs.com&utm_medium=docs) |
 
 ## Configuration
 
@@ -45,7 +45,7 @@ board_build.f_cpu = 16000000L
 
 ## Debugging
 
-The VNG VBLUNO51 has an on-board debug probe: [Debugging](../../../guides/debugging/index.md) works without extra hardware.
+The VNG VBLUNO51 has an on-board debug probe: [Debugging](../../../debugging/index.md) works without extra hardware.
 
 Select the probe with the [debug_tool](../../../reference/platformio-ini/env/debug-tool.md) option in [platformio.ini](../../../reference/platformio-ini/index.md). If you do not set it, the probe marked as default is used.
 
@@ -57,7 +57,7 @@ Most debug probes need a driver or udev rules. See the probe's page for instruct
 
 | Compatible probes | On-board | Default |
 |---|---|---|
-| [CMSIS-DAP](../../debug-probes/cmsis-dap.md) | Yes | Yes |
+| [CMSIS-DAP](../../../debugging/probes/cmsis-dap.md) | Yes | Yes |
 
 ## Frameworks
 

@@ -1,6 +1,6 @@
 ---
 title: "Generic ATtiny43U"
-custom_edit_url: "https://github.com/platformio/platformio-docs/blob/develop/scripts/docspregen.py"
+custom_edit_url: "https://github.com/platformio/platformio-docs/tree/develop/scripts/docspregen"
 description: "Generic ATtiny43U (ATTINY43U, 8MHz, 4KB flash, 256B RAM): PlatformIO board ID, configuration, uploading and debugging."
 displayed_sidebar: "hardware"
 ---
@@ -17,7 +17,7 @@ Platform [Atmel AVR](../../platforms/atmelavr.mdx): Atmel AVR 8-bit MCUs deliver
 | **Frequency** | 8MHz |
 | **Flash** | 4KB |
 | **RAM** | 256B |
-| **Vendor** | [Atmel](https://www.microchip.com/wwwproducts/en/ATtiny43U?utm_source=platformio.org&utm_medium=docs) |
+| **Vendor** | [Atmel](https://www.microchip.com/wwwproducts/en/ATtiny43U?utm_source=docs.piolabs.com&utm_medium=docs) |
 
 ## Configuration
 
@@ -45,7 +45,7 @@ board_build.f_cpu = 8000000L
 
 ## Debugging
 
-[Debugging](../../../guides/debugging/index.md) does not support the Generic ATtiny43U yet.
+[Debugging](../../../debugging/index.md) does not support the Generic ATtiny43U yet.
 
 ## Frameworks
 

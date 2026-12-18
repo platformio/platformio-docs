@@ -7,7 +7,7 @@ description: "A debug adapter speed (JTAG speed) (platformio.ini option debug_sp
 - **Type:** String
 - **Multiple values:** No
 
-The debug adapter speed. The value format depends on the type of [Tools & Debug Probes](../../../guides/debugging/index.md#debugging-tools).
+The debug adapter speed. The value format depends on the type of [Tools & Debug Probes](../../../debugging/probes/index.md).
 
 :::note
 

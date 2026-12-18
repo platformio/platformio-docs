@@ -27,7 +27,7 @@ function docs(dir: string, names: string[]): string[] {
 }
 
 /**
- * Pages written by scripts/docspregen.py (platforms, frameworks) or added
+ * Pages written by scripts/docspregen/ (platforms, frameworks) or added
  * over time (debug probes): list whatever exists, sorted by title.
  */
 function listDir(dir: string): SidebarItemConfig[] {
@@ -75,28 +75,16 @@ function cliGroup(
   };
 }
 
+/** Deprecated PIO Remote: the guide and its CLI pages. */
+const PIO_REMOTE = 'resources/deprecated/pio-remote';
+
 const sidebars: SidebarsConfig = {
   getStarted: [
-    'get-started/index',
+    {type: 'doc', id: 'get-started/index', label: 'Overview'},
     'get-started/what-is-platformio',
-    'get-started/platformio-ide',
-    'get-started/quick-start',
-    section('Install PlatformIO Core', 'get-started/install', [
-      'get-started/install/requirements',
-      'get-started/install/installer-script',
-      'get-started/install/pip',
-      'get-started/install/homebrew',
-      'get-started/install/shell-commands',
-      'get-started/install/udev-rules',
-      'get-started/install/proxy-configuration',
-      'get-started/install/development-version',
-      'get-started/install/integration',
-      'get-started/install/uninstall',
-      'get-started/install/troubleshooting',
-    ]),
-    'get-started/platformio-core',
-    'get-started/platformio-home',
-    'get-started/platformio-account',
+    {type: 'ref', label: 'Install PlatformIO IDE', id: 'ide/install'},
+    {type: 'ref', label: 'Your first project', id: 'ide/quick-start'},
+    {type: 'ref', label: 'Use PlatformIO Core without an IDE', id: 'core/install/index'},
     section('Tutorials', 'get-started/tutorials', [
       'get-started/tutorials/unit-testing-blink',
       'get-started/tutorials/espressif32/arduino-debugging-unit-testing',
@@ -108,101 +96,143 @@ const sidebars: SidebarsConfig = {
     ]),
   ],
 
-  guides: [
-    'guides/index',
+  ide: [
+    'ide/index',
+    'ide/install',
+    'ide/quick-start',
+    'ide/interface',
+    'ide/projects',
+    'ide/serial-monitor',
+    'ide/debugging',
+    'ide/unit-testing',
+    'ide/platformio-home',
+    'ide/settings',
+    {
+      type: 'link',
+      label: 'Release notes',
+      href: 'https://github.com/platformio/platformio-vscode-ide/releases',
+    },
+  ],
+
+  core: [
+    'core/index',
+    'core/quick-start',
+    section('Install', 'core/install', [
+      'core/install/requirements',
+      'core/install/installer-script',
+      'core/install/pip',
+      'core/install/homebrew',
+      'core/install/shell-commands',
+      'core/install/udev-rules',
+      'core/install/proxy-configuration',
+      'core/install/development-version',
+      'core/install/integration',
+      'core/install/uninstall',
+      'core/install/troubleshooting',
+    ]),
     {
       type: 'category',
       label: 'Projects & build configuration',
       items: [
-        'guides/projects/build-configurations',
-        'guides/projects/examples',
+        'core/projects/build-configurations',
+        'core/projects/examples',
       ],
     },
-    section('Libraries', 'guides/libraries', [
-      'guides/libraries/dependencies',
-      'guides/libraries/ldf',
-      'guides/libraries/creating',
+    section('Libraries', 'core/libraries', [
+      'core/libraries/dependencies',
+      'core/libraries/ldf',
+      'core/libraries/creating',
     ]),
-    'guides/debugging/index',
-    section('Unit testing', 'guides/unit-testing', [
-      section('Project structure', 'guides/unit-testing/structure', [
-        'guides/unit-testing/structure/hierarchy',
-        'guides/unit-testing/structure/shared-code',
-        'guides/unit-testing/structure/best-practices',
+    section('Extending the build', 'core/scripting', [
+      'core/scripting/custom-targets',
+      section('Examples', 'core/scripting/examples', [
+        'core/scripting/examples/asking-for-input',
+        'core/scripting/examples/custom-program-name',
+        'core/scripting/examples/external-sources',
+        'core/scripting/examples/extra-linker-flags',
+        'core/scripting/examples/extra-python-packages',
+        'core/scripting/examples/override-board-configuration',
+        'core/scripting/examples/override-package-files',
+        'core/scripting/examples/platformio-ini-custom-options',
+        'core/scripting/examples/split-build-flags',
+        'core/scripting/examples/upload-to-cloud',
       ]),
-      'guides/unit-testing/runner',
-      section('Testing frameworks', 'guides/unit-testing/frameworks', [
-        'guides/unit-testing/frameworks/unity',
-        'guides/unit-testing/frameworks/googletest',
-        'guides/unit-testing/frameworks/doctest',
-        section('Custom framework', 'guides/unit-testing/frameworks/custom', [
-          'guides/unit-testing/frameworks/custom/runner',
-          'guides/unit-testing/frameworks/custom/api',
-          section('Examples', 'guides/unit-testing/frameworks/custom/examples', [
-            'guides/unit-testing/frameworks/custom/examples/custom-unity-library',
-          ]),
+    ]),
+    section('Custom platforms & boards', 'core/custom-platforms-and-boards', [
+      'core/custom-platforms-and-boards/creating-platform',
+      'core/custom-platforms-and-boards/creating-board',
+    ]),
+    'core/compile-commands',
+  ],
+
+  registry: [
+    'registry/index',
+    'registry/packages',
+    'registry/publish',
+    'registry/access-control',
+    'registry/usage-and-limits',
+  ],
+
+  account: [
+    'account/index',
+    'account/organizations',
+    'account/tokens',
+  ],
+
+  debugging: [
+    'debugging/index',
+    'debugging/quick-start',
+    'debugging/configuration',
+    section('Debug probes', 'debugging/probes', listDir('debugging/probes')),
+    'debugging/unit-tests',
+    'debugging/supported',
+  ],
+
+  unitTesting: [
+    'unit-testing/index',
+    section('Project structure', 'unit-testing/structure', [
+      'unit-testing/structure/hierarchy',
+      'unit-testing/structure/shared-code',
+      'unit-testing/structure/best-practices',
+    ]),
+    'unit-testing/runner',
+    section('Testing frameworks', 'unit-testing/frameworks', [
+      'unit-testing/frameworks/unity',
+      'unit-testing/frameworks/googletest',
+      'unit-testing/frameworks/doctest',
+      section('Custom framework', 'unit-testing/frameworks/custom', [
+        'unit-testing/frameworks/custom/runner',
+        'unit-testing/frameworks/custom/api',
+        section('Examples', 'unit-testing/frameworks/custom/examples', [
+          'unit-testing/frameworks/custom/examples/custom-unity-library',
         ]),
       ]),
-      section('Simulators', 'guides/unit-testing/simulators', [
-        'guides/unit-testing/simulators/qemu',
-        'guides/unit-testing/simulators/renode',
-        'guides/unit-testing/simulators/simavr',
-      ]),
-      'guides/unit-testing/semihosting',
     ]),
-    section('Static code analysis', 'guides/static-code-analysis', [
-      section('Check tools', 'guides/static-code-analysis/tools', [
-        'guides/static-code-analysis/tools/cppcheck',
-        'guides/static-code-analysis/tools/clang-tidy',
-      ]),
-      'guides/static-code-analysis/severity',
+    section('Simulators', 'unit-testing/simulators', [
+      'unit-testing/simulators/qemu',
+      'unit-testing/simulators/renode',
+      'unit-testing/simulators/simavr',
     ]),
-    'guides/remote-development',
-    section('Custom platforms & boards', 'guides/custom-platforms-and-boards', [
-      'guides/custom-platforms-and-boards/creating-platform',
-      'guides/custom-platforms-and-boards/creating-board',
+    'unit-testing/semihosting',
+  ],
+
+  staticAnalysis: [
+    'static-analysis/index',
+    section('Check tools', 'static-analysis/tools', [
+      'static-analysis/tools/cppcheck',
+      'static-analysis/tools/clang-tidy',
     ]),
-    section('Extending the build', 'guides/scripting', [
-      'guides/scripting/custom-targets',
-      section('Examples', 'guides/scripting/examples', [
-        'guides/scripting/examples/asking-for-input',
-        'guides/scripting/examples/custom-program-name',
-        'guides/scripting/examples/external-sources',
-        'guides/scripting/examples/extra-linker-flags',
-        'guides/scripting/examples/extra-python-packages',
-        'guides/scripting/examples/override-board-configuration',
-        'guides/scripting/examples/override-package-files',
-        'guides/scripting/examples/platformio-ini-custom-options',
-        'guides/scripting/examples/split-build-flags',
-        'guides/scripting/examples/upload-to-cloud',
-      ]),
-    ]),
-    section('IDE integrations', 'guides/ide', [
-      'guides/ide/vscode',
-      'guides/ide/clion',
-      'guides/ide/neovim',
-      'guides/ide/vim',
-      'guides/ide/emacs',
-      'guides/ide/sublimetext',
-      'guides/ide/eclipse',
-      'guides/ide/qtcreator',
-      'guides/ide/visualstudio',
-      'guides/ide/netbeans',
-      'guides/ide/codeblocks',
-      'guides/ide/cloud9',
-      'guides/ide/codeanywhere',
-      'guides/ide/eclipseche',
-    ]),
-    section('CI integrations', 'guides/ci', [
-      'guides/ci/github-actions',
-      'guides/ci/gitlab',
-      'guides/ci/circleci',
-      'guides/ci/travis',
-      'guides/ci/appveyor',
-      'guides/ci/drone',
-      'guides/ci/shippable',
-    ]),
-    'guides/compile-commands',
+    'static-analysis/severity',
+  ],
+
+  ci: [
+    'ci/index',
+    'ci/github-actions',
+    'ci/gitlab',
+    'ci/circleci',
+    'ci/travis',
+    'ci/appveyor',
+    'ci/drone',
   ],
 
   reference: [
@@ -230,7 +260,6 @@ const sidebars: SidebarsConfig = {
         'uninstall', 'unpublish', 'update',
       ]),
       cliGroup('project', ['config', 'init', 'metadata']),
-      cliGroup('remote', ['agent', 'device', 'run', 'test', 'update']),
       'reference/cli/pio-run',
       'reference/cli/pio-settings',
       {
@@ -319,6 +348,19 @@ const sidebars: SidebarsConfig = {
         'construction-environments', 'actions', 'middlewares', 'launch-types',
       ]),
     },
+  
+    section('Third-party IDEs', 'reference/third-party-ides', [
+      'reference/third-party-ides/clion',
+      'reference/third-party-ides/neovim',
+      'reference/third-party-ides/vim',
+      'reference/third-party-ides/emacs',
+      'reference/third-party-ides/sublimetext',
+      'reference/third-party-ides/eclipse',
+      'reference/third-party-ides/qtcreator',
+      'reference/third-party-ides/visualstudio',
+      'reference/third-party-ides/netbeans',
+      'reference/third-party-ides/codeblocks',
+    ]),
   ],
 
   hardware: [
@@ -326,11 +368,6 @@ const sidebars: SidebarsConfig = {
     section('Platforms', 'hardware/platforms', listDir('hardware/platforms')),
     section('Frameworks', 'hardware/frameworks', listDir('hardware/frameworks')),
     'hardware/boards/index',
-    {
-      type: 'category',
-      label: 'Debug probes',
-      items: listDir('hardware/debug-probes'),
-    },
   ],
 
   resources: [
@@ -345,6 +382,22 @@ const sidebars: SidebarsConfig = {
     ], false),
     'resources/migration',
     'resources/changelog',
+    {
+      type: 'category',
+      label: 'Deprecated',
+      items: [
+        {
+          type: 'category',
+          label: 'PIO Remote',
+          link: {type: 'doc', id: `${PIO_REMOTE}/index`},
+          items: [
+            section('pio remote', `${PIO_REMOTE}/cli`, docs(`${PIO_REMOTE}/cli`, [
+              'agent', 'device', 'run', 'test', 'update',
+            ])),
+          ],
+        },
+      ],
+    },
   ],
 };
 

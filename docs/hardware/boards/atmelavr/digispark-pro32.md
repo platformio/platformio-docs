@@ -1,6 +1,6 @@
 ---
 title: "Digispark Pro (32 byte buffer)"
-custom_edit_url: "https://github.com/platformio/platformio-docs/blob/develop/scripts/docspregen.py"
+custom_edit_url: "https://github.com/platformio/platformio-docs/tree/develop/scripts/docspregen"
 description: "Digispark Pro (32 byte buffer) (ATTINY167, 16MHz, 14.50KB flash, 512B RAM): PlatformIO board ID, configuration, uploading and debugging."
 displayed_sidebar: "hardware"
 ---
@@ -17,7 +17,7 @@ Platform [Atmel AVR](../../platforms/atmelavr.mdx): Atmel AVR 8-bit MCUs deliver
 | **Frequency** | 16MHz |
 | **Flash** | 14.50KB |
 | **RAM** | 512B |
-| **Vendor** | [Digistump](http://digistump.com/products/109?utm_source=platformio.org&utm_medium=docs) |
+| **Vendor** | [Digistump](http://digistump.com/products/109?utm_source=docs.piolabs.com&utm_medium=docs) |
 
 ## Configuration
 
@@ -45,7 +45,7 @@ board_build.f_cpu = 16000000L
 
 ## Debugging
 
-[Debugging](../../../guides/debugging/index.md) does not support the Digispark Pro (32 byte buffer) yet.
+[Debugging](../../../debugging/index.md) does not support the Digispark Pro (32 byte buffer) yet.
 
 ## Frameworks
 

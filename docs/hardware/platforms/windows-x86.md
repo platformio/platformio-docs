@@ -1,6 +1,6 @@
 ---
 title: "Windows x86"
-custom_edit_url: "https://github.com/platformio/platformio-docs/blob/develop/scripts/docspregen.py"
+custom_edit_url: "https://github.com/platformio/platformio-docs/tree/develop/scripts/docspregen"
 description: "The Windows x86 development platform for PlatformIO: configuration, frameworks, packages, debugging and boards."
 ---
 
@@ -11,13 +11,13 @@ description: "The Windows x86 development platform for PlatformIO: configuration
 
 Windows x86 (32-bit) is a metafamily of graphical operating systems developed and marketed by Microsoft. Using host OS (Windows, Linux 32/64 or Mac OS X) you can build native application for Windows x86 platform.
 
-Vendor website: [registry.platformio.org](https://registry.platformio.org/platforms/platformio/windows_x86?utm_source=platformio.org&utm_medium=docs).
+Vendor website: [registry.platformio.org](https://registry.platformio.org/platforms/platformio/windows_x86?utm_source=docs.piolabs.com&utm_medium=docs).
 
 ## Examples
 
-Example projects from the [Windows x86 platform repository](https://github.com/platformio/platform-windows_x86/tree/master/examples?utm_source=platformio.org&utm_medium=docs):
+Example projects from the [Windows x86 platform repository](https://github.com/platformio/platform-windows_x86/tree/master/examples?utm_source=docs.piolabs.com&utm_medium=docs):
 
-- [hello-world](https://github.com/platformio/platform-windows_x86/tree/master/examples/hello-world?utm_source=platformio.org&utm_medium=docs)
+- [hello-world](https://github.com/platformio/platform-windows_x86/tree/master/examples/hello-world?utm_source=docs.piolabs.com&utm_medium=docs)
 
 ## Stable and upstream versions
 

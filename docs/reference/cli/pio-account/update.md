@@ -4,7 +4,7 @@ description: Update the profile of your PlatformIO Account.
 
 # pio account update
 
-Update the profile or the email address of your [PlatformIO Account](../../../get-started/platformio-account.md).
+Update the profile or the email address of your [PlatformIO Account](../../../account/index.md).
 
 ## Usage {#usage}
 
@@ -22,7 +22,7 @@ and that the change is in effect if you finished on the page. The same happens
 if the browser doesn't come back within ten minutes.
 
 This command needs a web browser, so it refuses to run in
-[CI](../../../guides/ci/index.md). There, set the
+[CI](../../../ci/index.md). There, set the
 [`PLATFORMIO_AUTH_TOKEN`](../../environment-variables.md#envvar-PLATFORMIO_AUTH_TOKEN)
 environment variable instead.
 

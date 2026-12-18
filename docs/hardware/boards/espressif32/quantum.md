@@ -1,6 +1,6 @@
 ---
 title: "Noduino Quantum"
-custom_edit_url: "https://github.com/platformio/platformio-docs/blob/develop/scripts/docspregen.py"
+custom_edit_url: "https://github.com/platformio/platformio-docs/tree/develop/scripts/docspregen"
 description: "Noduino Quantum (ESP32, 240MHz, 16MB flash, 320KB RAM): PlatformIO board ID, configuration, uploading and debugging."
 displayed_sidebar: "hardware"
 ---
@@ -17,7 +17,7 @@ Platform [Espressif 32](../../platforms/espressif32.mdx): ESP32 is a series of l
 | **Frequency** | 240MHz |
 | **Flash** | 16MB |
 | **RAM** | 320KB |
-| **Vendor** | [Noduino](http://wiki.jackslab.org/Noduino?utm_source=platformio.org&utm_medium=docs) |
+| **Vendor** | [Noduino](http://wiki.jackslab.org/Noduino?utm_source=docs.piolabs.com&utm_medium=docs) |
 
 ## Configuration
 
@@ -64,7 +64,7 @@ upload_protocol = esptool
 
 ## Debugging
 
-[Debugging](../../../guides/debugging/index.md) does not support the Noduino Quantum yet.
+[Debugging](../../../debugging/index.md) does not support the Noduino Quantum yet.
 
 ## Frameworks
 

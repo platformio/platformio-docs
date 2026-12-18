@@ -6,7 +6,7 @@ description: "Control how Library Dependency Finder (LDF) should analyze depende
 
 :::info[See also]
 
-Read [Library Dependency Finder (LDF)](../../../guides/libraries/ldf.md) guide first.
+Read [Library Dependency Finder (LDF)](../../../core/libraries/ldf.md) guide first.
 
 :::
 
@@ -14,7 +14,7 @@ Read [Library Dependency Finder (LDF)](../../../guides/libraries/ldf.md) guide f
 - **Multiple values:** No
 - **Default:** `chain`
 
-This option specifies how does Library Dependency Finder should analyze dependencies (`#include` directives). See [Dependency Finder Mode](../../../guides/libraries/ldf.md#ldf-mode) for details and available options.
+This option specifies how does Library Dependency Finder should analyze dependencies (`#include` directives). See [Dependency Finder Mode](../../../core/libraries/ldf.md#ldf-mode) for details and available options.
 
 ## Example
 

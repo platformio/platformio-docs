@@ -68,7 +68,7 @@ board_build.stm32cube.startup_file = startup_stm32l152xca.s
 
 Type: `Bool (yes or no)` | Multiple: `No` | Default: `no`
 
-By default, PlatformIO adds dynamic library manifests to STM32Cube components (BSPs, middleware, etc.), so [Library Dependency Finder (LDF)](../../guides/libraries/ldf.md) can be used to resolve project dependencies and suitable components will be added to the build process as standalone libraries. If your project doesn't require this feature, it can be disabled via the `disable_embedded_libs` option, for example:
+By default, PlatformIO adds dynamic library manifests to STM32Cube components (BSPs, middleware, etc.), so [Library Dependency Finder (LDF)](../../core/libraries/ldf.md) can be used to resolve project dependencies and suitable components will be added to the build process as standalone libraries. If your project doesn't require this feature, it can be disabled via the `disable_embedded_libs` option, for example:
 
 ```ini
 [env:disco_f303vc]

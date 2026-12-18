@@ -5,7 +5,7 @@ description: Solutions to common PlatformIO package manager and build errors.
 # Troubleshooting
 
 Solutions to common errors. For installation problems, see
-[Troubleshoot the installation](../../get-started/install/troubleshooting.md).
+[Troubleshoot the installation](../../core/install/troubleshooting.md).
 
 ## Package manager {#package-manager}
 
@@ -75,7 +75,7 @@ Try these solutions in order:
    If `pio` is not found, use the PlatformIO Core that PlatformIO IDE installed:
    `C:\Users\<user name>\.platformio\penv\Scripts\platformio` on Windows,
    or `~/.platformio/penv/bin/platformio` on macOS and Linux. To make `pio`
-   available everywhere, [install the shell commands](../../get-started/install/shell-commands.md).
+   available everywhere, [install the shell commands](../../core/install/shell-commands.md).
 
 ## Building {#building}
 

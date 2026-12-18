@@ -7,11 +7,25 @@ on:
   # Publishes both channels in one commit: stable from `master`, latest from
   # `develop`. Use it for the first deploy or to rebuild everything.
   workflow_dispatch:
+  # The same, weekly: refreshes data fetched at build time (GitHub stars)
+  schedule:
+    - cron: '0 6 * * 1'
 
 permissions:
   contents: read
 
 jobs:
+  # Unit tests of the generator of the Hardware pages (scripts/docspregen)
+  test-generator:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: astral-sh/setup-uv@v6
+
+      - name: Test docspregen
+        run: uv run --directory scripts pytest
+
   build:
     runs-on: ubuntu-latest
     strategy:
@@ -19,7 +33,7 @@ jobs:
         # `master` is the stable channel at `/`, everything else is latest
         # at `/latest/`
         channel: >-
-          ${{ github.event_name == 'workflow_dispatch' && fromJSON('["stable", "latest"]')
+          ${{ (github.event_name == 'workflow_dispatch' || github.event_name == 'schedule') && fromJSON('["stable", "latest"]')
           || (github.ref == 'refs/heads/master' || github.base_ref == 'master') && fromJSON('["stable"]')
           || fromJSON('["latest"]') }}
     env:
@@ -27,8 +41,8 @@ jobs:
     steps:
       - uses: actions/checkout@v5
         with:
-          # A manual run builds each channel from its branch
-          ref: ${{ github.event_name == 'workflow_dispatch' && (matrix.channel == 'stable' && 'master' || 'develop') || '' }}
+          # A manual or scheduled run builds each channel from its branch
+          ref: ${{ (github.event_name == 'workflow_dispatch' || github.event_name == 'schedule') && (matrix.channel == 'stable' && 'master' || 'develop') || '' }}
           # "Last updated" dates come from the git history
           fetch-depth: 0
 
@@ -46,6 +60,9 @@ jobs:
       # Fails on broken links, anchors and Markdown links
       - name: Build
         run: npm run build
+        env:
+          # Raises the GitHub API rate limit of the stars fetch
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Save site
         if: github.event_name != 'pull_request'

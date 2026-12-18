@@ -14,4 +14,4 @@ description: "A board ID (platformio.ini option board)."
 - debugging configuration
 - connectivity information, etc.
 
-You can find a valid  `board` ID in [Boards](/hardware/boards) catalog, [Boards Explorer](https://platformio.org/boards) or [pio boards](../../cli/pio-boards.md) command.
+You can find a valid  `board` ID in the [Boards](/hardware/boards) catalog or with the [pio boards](../../cli/pio-boards.md) command.

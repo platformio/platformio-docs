@@ -8,4 +8,4 @@ description: "Project build configuration (platformio.ini option build_type)."
 - **Multiple values:** No
 - **Default:** `release`
 
-See extended documentation for [Build Configurations](../../../guides/projects/build-configurations.md).
+See extended documentation for [Build Configurations](../../../core/projects/build-configurations.md).

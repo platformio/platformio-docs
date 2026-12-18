@@ -1,6 +1,6 @@
 ---
 title: "Raspberry Pi Pico"
-custom_edit_url: "https://github.com/platformio/platformio-docs/blob/develop/scripts/docspregen.py"
+custom_edit_url: "https://github.com/platformio/platformio-docs/tree/develop/scripts/docspregen"
 description: "Raspberry Pi Pico (RP2040, 133MHz, 2MB flash, 264KB RAM): PlatformIO board ID, configuration, uploading and debugging."
 displayed_sidebar: "hardware"
 ---
@@ -17,7 +17,7 @@ Platform [Raspberry Pi RP2040](../../platforms/raspberrypi.md): RP2040 is a low-
 | **Frequency** | 133MHz |
 | **Flash** | 2MB |
 | **RAM** | 264KB |
-| **Vendor** | [Raspberry Pi](https://www.raspberrypi.org/products/raspberry-pi-pico/?utm_source=platformio.org&utm_medium=docs) |
+| **Vendor** | [Raspberry Pi](https://www.raspberrypi.org/products/raspberry-pi-pico/?utm_source=docs.piolabs.com&utm_medium=docs) |
 
 ## Configuration
 
@@ -66,7 +66,7 @@ upload_protocol = picotool
 
 ## Debugging
 
-The Raspberry Pi Pico has no on-board debug probe: [Debugging](../../../guides/debugging/index.md) needs one of the external probes below.
+The Raspberry Pi Pico has no on-board debug probe: [Debugging](../../../debugging/index.md) needs one of the external probes below.
 
 Select the probe with the [debug_tool](../../../reference/platformio-ini/env/debug-tool.md) option in [platformio.ini](../../../reference/platformio-ini/index.md). If you do not set it, the probe marked as default is used.
 
@@ -78,9 +78,9 @@ Most debug probes need a driver or udev rules. See the probe's page for instruct
 
 | Compatible probes | On-board | Default |
 |---|---|---|
-| [CMSIS-DAP](../../debug-probes/cmsis-dap.md) |  | Yes |
-| [J-LINK](../../debug-probes/jlink.md) |  |  |
-| [Raspberry pi SWD](../../debug-probes/raspberrypi-swd.md) |  |  |
+| [CMSIS-DAP](../../../debugging/probes/cmsis-dap.md) |  | Yes |
+| [J-LINK](../../../debugging/probes/jlink.md) |  |  |
+| [Raspberry pi SWD](../../../debugging/probes/raspberrypi-swd.md) |  |  |
 
 ## Frameworks
 

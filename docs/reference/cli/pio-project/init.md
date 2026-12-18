@@ -22,8 +22,8 @@ In a directory that is not yet a project, the command creates:
 | [`platformio.ini`](../../platformio-ini/index.md) | The project configuration file |
 | [`include`](../../platformio-ini/platformio/include-dir.md) | Project header files |
 | [`src`](../../platformio-ini/platformio/src-dir.md) | Project source files (`.c`, `.cpp`, `.S`, `.ino`, ...) |
-| [`lib`](../../platformio-ini/platformio/lib-dir.md) | Project-specific (private) libraries; see [Library Dependency Finder](../../../guides/libraries/ldf.md) |
-| [`test`](../../platformio-ini/platformio/test-dir.md) | [Unit tests](../../../guides/unit-testing/index.md) |
+| [`lib`](../../platformio-ini/platformio/lib-dir.md) | Project-specific (private) libraries; see [Library Dependency Finder](../../../core/libraries/ldf.md) |
+| [`test`](../../platformio-ini/platformio/test-dir.md) | [Unit tests](../../../unit-testing/index.md) |
 | `.gitignore` | Excludes the build output from version control |
 
 In an existing project, it keeps your files and only adds what you ask for.
@@ -55,7 +55,7 @@ Boards that already have an environment are skipped. Find board IDs with
 Generate project files for an IDE: `clion`, `codeblocks`, `eclipse`, `emacs`,
 `netbeans`, `qtcreator`, `sublimetext`, `vim`, `visualstudio` or `vscode`. Then
 open or import the project in that IDE. See
-[IDE integrations](../../../guides/ide/index.md).
+[IDE integrations](../../third-party-ides/index.md).
 
 <a id="cmdoption-pio-project-init-environment"></a>
 

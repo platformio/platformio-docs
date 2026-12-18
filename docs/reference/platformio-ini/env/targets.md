@@ -13,14 +13,14 @@ See [`pio run --list-targets`](../../cli/pio-run.md#cmdoption-pio-run-list-targe
 
 ## Examples
 
-1. Build a project using [Release Configuration](../../../guides/projects/build-configurations.md), upload the firmware, and start [Serial Monitor](../../cli/pio-device/monitor.md) automatically:
+1. Build a project using [Release Configuration](../../../core/projects/build-configurations.md), upload the firmware, and start [Serial Monitor](../../cli/pio-device/monitor.md) automatically:
 
    ```ini
    [env:upload_and_monitor]
    targets = upload, monitor
    ```
 
-2. Build a project using [Debug Configuration](../../../guides/projects/build-configurations.md).
+2. Build a project using [Debug Configuration](../../../core/projects/build-configurations.md).
 
 **Tip!** You can use these targets like an option to [`pio run --target`](../../cli/pio-run.md#cmdoption-pio-run-t) command. For example:
 

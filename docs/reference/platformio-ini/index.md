@@ -49,7 +49,7 @@ errors.
 
 ## Example {#example}
 
-More examples: [platformio.ini examples](../../guides/projects/examples.md)
+More examples: [platformio.ini examples](../../core/projects/examples.md)
 and the [tutorials](../../get-started/tutorials/index.md).
 
 ```ini

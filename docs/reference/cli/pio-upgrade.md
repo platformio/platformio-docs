@@ -16,7 +16,7 @@ pio upgrade [OPTIONS]
 
 ### `--dev` {#cmdoption-pio-upgrade-dev}
 
-Upgrade to the [development version](../../get-started/install/development-version.md)
+Upgrade to the [development version](../../core/install/development-version.md)
 from the `develop` branch.
 
 ### `--only-dependencies` {#cmdoption-pio-upgrade-only-dependencies}

@@ -6,7 +6,7 @@ description: "Configure a strictness (compatibility mode by frameworks, developm
 
 :::info[See also]
 
-Read [Library Dependency Finder (LDF)](../../../guides/libraries/ldf.md) guide first.
+Read [Library Dependency Finder (LDF)](../../../core/libraries/ldf.md) guide first.
 
 :::
 
@@ -14,7 +14,7 @@ Read [Library Dependency Finder (LDF)](../../../guides/libraries/ldf.md) guide f
 - **Multiple values:** No
 - **Default:** `soft`
 
-Library compatibility mode allows one to control strictness of Library Dependency Finder. See [Compatibility Mode](../../../guides/libraries/ldf.md#ldf-compat-mode) for details and available options.
+Library compatibility mode allows one to control strictness of Library Dependency Finder. See [Compatibility Mode](../../../core/libraries/ldf.md#ldf-compat-mode) for details and available options.
 
 By default, this value is set to `lib_compat_mode = soft` and means that LDF will check only for framework compatibility.
 

@@ -38,7 +38,7 @@ Platform
 
 <dd>
 
-A `platform.json` is a manifest file of a development platform package. See [Manifest File platform.json](../../../guides/custom-platforms-and-boards/creating-platform.md#platform-creating-manifest-file).
+A `platform.json` is a manifest file of a development platform package. See [Manifest File platform.json](../../../core/custom-platforms-and-boards/creating-platform.md#platform-creating-manifest-file).
 
 </dd>
 
