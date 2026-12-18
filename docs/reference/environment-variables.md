@@ -97,6 +97,13 @@ The ID of the application that runs PlatformIO Core, as
 The working directory of a remote agent, as
 [`pio remote agent start --working-dir`](./cli/pio-remote/agent.md#cmdoption-pio-remote-agent-start-d).
 
+### `PLATFORMIO_HOME_SESSION_ID` {#envvar-PLATFORMIO_HOME_SESSION_ID}
+
+The session ID of the PlatformIO Home server, as
+[`pio home --session-id`](./cli/pio-home.md#cmdoption-pio-home-session-id).
+Other users of the computer can read a process's command line, but not its
+environment, so prefer this variable when you choose the session ID yourself.
+
 ## Project options {#building}
 
 These variables set [`platformio.ini`](./platformio-ini/index.md) options for
