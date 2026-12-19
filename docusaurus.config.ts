@@ -59,7 +59,7 @@ const config: Config = {
   },
 
   // Spotlight loader, fills placements from src/components/Spotlight
-  // scripts: [{src: 'https://spotlight.piolabs.com/v1/loader.js', async: true}],
+  scripts: [{src: 'https://spotlight.piolabs.com/delivery/revasyncjs.dll', async: true}],
 
   future: {
     v4: true,
@@ -219,10 +219,8 @@ const config: Config = {
             {to: '/resources/deprecated/pio-remote', activeBasePath: '/resources/deprecated', label: 'Deprecated'},
           ],
         },
-        {
-          type: 'custom-docsChannelDropdown',
-          position: 'right',
-        },
+        // Mobile menu only; on desktop it is next to the sidebar search
+        {type: 'custom-docsChannelSwitch', position: 'right'},
         {
           href: GITHUB_CORE,
           html: `<span class="header-github-stars">${GITHUB_STARS}</span>`,
