@@ -4,6 +4,12 @@ description: Revoke one or all API tokens of your PlatformIO Account.
 
 # pio account token revoke
 
+:::info
+
+Added in PlatformIO Core 6.3.0.
+
+:::
+
 Revoke an [API token](./index.md) of your
 [PlatformIO Account](../../../../account/index.md), or all of
 them. Whatever uses a revoked token, such as a CI job, can no longer sign in

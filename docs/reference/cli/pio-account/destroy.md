@@ -4,6 +4,12 @@ description: Permanently delete your PlatformIO Account.
 
 # pio account destroy
 
+:::info
+
+Changed in PlatformIO Core 6.3.0: you approve the deletion in a web browser.
+
+:::
+
 Permanently delete your [PlatformIO Account](../../../account/index.md) and its data: organizations, teams and resources.
 
 ## Usage {#usage}

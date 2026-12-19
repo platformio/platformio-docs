@@ -4,6 +4,13 @@ description: Start the PlatformIO Home server from the command line.
 
 # pio home
 
+:::info
+
+Changed in PlatformIO Core 6.3.0: PlatformIO Home is served at a session URL,
+with a new random session ID on each start.
+
+:::
+
 Start the [PlatformIO Home](../../ide/platformio-home.md) web server
 and open it in your browser.
 

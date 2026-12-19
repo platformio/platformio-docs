@@ -30,12 +30,6 @@ Process specified environments.
 
 ### `-f, --src-filters` {#cmdoption-pio-check-f}
 
-:::info
-
-Added in version 6.1.7.
-
-:::
-
 You can specify which source files or folders should be included/excluded from check process. By default only [src_dir](../platformio-ini/platformio/src-dir.md) and [include_dir](../platformio-ini/platformio/include-dir.md) are checked. Multiple `--src-filters` options and [GLOB Patterns](http://en.wikipedia.org/wiki/Glob_%28programming%29) are allowed.
 
 Example: `pio check --src-filters="+<src/app/>" --src-filters="-<src/app/uart/>"`

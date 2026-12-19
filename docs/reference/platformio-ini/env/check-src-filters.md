@@ -4,12 +4,6 @@ description: "Configure a list of target files or directories for checking (plat
 
 # `check_src_filters`
 
-:::info
-
-Added in PlatformIO Core 6.1.7.
-
-:::
-
 - **Type:** String
 - **Multiple values:** Yes
 - **Deprecated name:** `check_patterns` (still accepted, with a warning)

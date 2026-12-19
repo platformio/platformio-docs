@@ -4,6 +4,12 @@ description: Revoke one or all API tokens owned by an organization.
 
 # pio org token revoke
 
+:::info
+
+Added in PlatformIO Core 6.3.0.
+
+:::
+
 Revoke an [API token](./index.md) of an organization, or all of them. You must
 be one of its owners. Whatever uses a revoked token, such as a CI job, can no
 longer sign in with it.

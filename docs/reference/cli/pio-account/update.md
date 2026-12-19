@@ -4,6 +4,14 @@ description: Update the profile of your PlatformIO Account.
 
 # pio account update
 
+:::info
+
+Changed in PlatformIO Core 6.3.0: you update the profile in a web browser. The
+options for the new values and the current password were removed, except
+`--email`.
+
+:::
+
 Update the profile or the email address of your [PlatformIO Account](../../../account/index.md).
 
 ## Usage {#usage}
@@ -25,9 +33,6 @@ This command needs a web browser, so it refuses to run in
 [CI](../../../ci/index.md). There, set the
 [`PLATFORMIO_AUTH_TOKEN`](../../environment-variables.md#envvar-PLATFORMIO_AUTH_TOKEN)
 environment variable instead.
-
-Earlier versions of PlatformIO Core took the new values and the current
-password as options. They were removed in 6.3.0.
 
 ## Options {#options}
 

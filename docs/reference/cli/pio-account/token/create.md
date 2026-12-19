@@ -4,6 +4,12 @@ description: Create an API token with scopes and an expiry date.
 
 # pio account token create
 
+:::info
+
+Added in PlatformIO Core 6.3.0.
+
+:::
+
 Create an [API token](./index.md) for your
 [PlatformIO Account](../../../../account/index.md).
 
