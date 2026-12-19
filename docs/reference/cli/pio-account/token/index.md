@@ -4,6 +4,14 @@ description: Create, list and revoke API tokens of your PlatformIO Account.
 
 # pio account token
 
+:::info
+
+Changed in PlatformIO Core 6.3.0: this command creates, lists and revokes
+several tokens with scopes. See
+[Tokens from earlier versions](#legacy-tokens).
+
+:::
+
 Create, list and revoke the API tokens of your
 [PlatformIO Account](../../../../account/index.md).
 

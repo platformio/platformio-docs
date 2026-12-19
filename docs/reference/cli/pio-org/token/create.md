@@ -4,6 +4,12 @@ description: Create an API token owned by an organization.
 
 # pio org token create
 
+:::info
+
+Added in PlatformIO Core 6.3.0.
+
+:::
+
 Create an [API token](./index.md) owned by an organization. You must be one of
 its owners.
 

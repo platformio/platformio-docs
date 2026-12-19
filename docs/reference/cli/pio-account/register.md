@@ -4,6 +4,13 @@ description: Create a PlatformIO Account.
 
 # pio account register
 
+:::info
+
+Changed in PlatformIO Core 6.3.0: you create the account in a web browser. The
+options for the account details were removed.
+
+:::
+
 Create a [PlatformIO Account](../../../account/index.md).
 
 ## Usage {#usage}
@@ -26,6 +33,3 @@ This command needs a web browser, so it refuses to run in
 [CI](../../../ci/index.md). There, set the
 [`PLATFORMIO_AUTH_TOKEN`](../../environment-variables.md#envvar-PLATFORMIO_AUTH_TOKEN)
 environment variable instead.
-
-Earlier versions of PlatformIO Core took the account details as options. They
-were removed in 6.3.0.

@@ -4,6 +4,13 @@ description: Sign in to your PlatformIO Account.
 
 # pio account login
 
+:::info
+
+Changed in PlatformIO Core 6.3.0: you sign in with a web browser. The
+`--username` and `--password` options were removed.
+
+:::
+
 Sign in to your [PlatformIO Account](../../../account/index.md).
 
 ## Usage {#usage}
@@ -31,6 +38,3 @@ This command needs a web browser, so it refuses to run in
 [`PLATFORMIO_AUTH_TOKEN`](../../environment-variables.md#envvar-PLATFORMIO_AUTH_TOKEN)
 environment variable instead. Create a token with
 [`pio account token create`](./token/create.md).
-
-Earlier versions of PlatformIO Core had `--username` and `--password`
-options. They were removed in 6.3.0.

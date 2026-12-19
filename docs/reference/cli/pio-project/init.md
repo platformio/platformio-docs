@@ -89,7 +89,7 @@ Do not install the packages and libraries the project needs.
 ### `--sample-code` {#cmdoption-pio-project-init-sample-code}
 
 Add a sample `main` source file to `src` if the environment's development
-platform or framework provides one. Added in PlatformIO Core 6.1.7.
+platform or framework provides one.
 
 <a id="cmdoption-pio-project-init-silent"></a>
 

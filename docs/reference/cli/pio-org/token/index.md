@@ -4,6 +4,12 @@ description: Create, list and revoke API tokens owned by an organization.
 
 # pio org token
 
+:::info
+
+Added in PlatformIO Core 6.3.0.
+
+:::
+
 Create, list and revoke the API tokens of an organization. The organization
 owns these tokens, not the owner who created them: they keep working when that
 owner leaves the organization or deletes their account.

@@ -4,6 +4,12 @@ description: List the API tokens of your PlatformIO Account.
 
 # pio account token list
 
+:::info
+
+Added in PlatformIO Core 6.3.0.
+
+:::
+
 List the [API tokens](./index.md) of your
 [PlatformIO Account](../../../../account/index.md), newest
 first. Expired tokens stay in the list until you revoke them.

@@ -4,6 +4,12 @@ description: List the API tokens owned by an organization.
 
 # pio org token list
 
+:::info
+
+Added in PlatformIO Core 6.3.0.
+
+:::
+
 List the [API tokens](./index.md) of an organization, newest first. You must
 be one of its owners. Expired tokens stay in the list until you revoke them.
 

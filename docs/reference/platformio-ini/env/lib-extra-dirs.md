@@ -6,7 +6,7 @@ description: "A list of extra directories/storages where Library Dependency Find
 
 :::info
 
-Deprecated since version 6.0: The `lib_extra_dirs` option has been deprecated and will be removed in the next major release.
+The `lib_extra_dirs` option is deprecated and will be removed in the next major release.
 
 If you need to use an external local library that is not part of the project, please utilize the [Local Folder](../../cli/pio-pkg/install.md#cmd-pkg-install-local-folder) and "Symbolic Link" features.
 

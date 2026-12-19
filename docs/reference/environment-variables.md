@@ -102,6 +102,7 @@ The session ID of the PlatformIO Home server, as
 [`pio home --session-id`](./cli/pio-home.md#cmdoption-pio-home-session-id).
 Other users of the computer can read a process's command line, but not its
 environment, so prefer this variable when you choose the session ID yourself.
+Added in PlatformIO Core 6.3.0.
 
 ## Project options {#building}
 
