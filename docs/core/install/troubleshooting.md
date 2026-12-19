@@ -51,6 +51,25 @@ The terminal cannot find PlatformIO Core in your `PATH`.
   it. `export PATH="/my/custom/path"` hides every other folder; use
   `export PATH="/my/custom/path:$PATH"`.
 
+## PlatformIO cannot find a working Python interpreter on Linux
+
+If PlatformIO IDE reports that it cannot find a working Python interpreter,
+check whether that interpreter can create a virtual environment. With Visual
+Studio Code Remote SSH, run the check on the remote host where the extension
+runs. Use the same Python executable you selected in PlatformIO IDE; replace
+`python3` with its full path if needed.
+
+```bash
+probe_dir=$(mktemp -d)
+python3 -m venv "$probe_dir/venv"
+```
+
+If this reports that `venv` or `ensurepip` is unavailable on Debian or Ubuntu,
+install the [venv package for your Python interpreter](../../resources/faq/install-python.md#linux)
+on that host. If you use a version-specific system Python, the error may name
+the matching package, such as `python3.13-venv`. Retry the check, then restart
+PlatformIO IDE to retry the installation.
+
 ## `ImportError: cannot import name _remove_dead_weakref` {#importerror-cannot-import-name-remove-dead-weakref}
 
 On Windows, this error means several Python installations conflict with each
