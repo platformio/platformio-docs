@@ -1,6 +1,6 @@
 ---
 title: "Digilent chipKIT Cmod"
-custom_edit_url: "https://github.com/platformio/platformio-docs/blob/develop/scripts/docspregen.py"
+custom_edit_url: "https://github.com/platformio/platformio-docs/tree/develop/scripts/docspregen"
 description: "Digilent chipKIT Cmod (32MX150F128D, 40MHz, 124KB flash, 32KB RAM): PlatformIO board ID, configuration, uploading and debugging."
 displayed_sidebar: "hardware"
 ---
@@ -17,7 +17,7 @@ Platform [Microchip PIC32](../../platforms/microchippic32.md): Microchip's 32-bi
 | **Frequency** | 40MHz |
 | **Flash** | 124KB |
 | **RAM** | 32KB |
-| **Vendor** | [Digilent](http://store.digilentinc.com/chipkit-cmod-breadboardable-mz-microcontroller-board/?utm_source=platformio.org&utm_medium=docs) |
+| **Vendor** | [Digilent](http://store.digilentinc.com/chipkit-cmod-breadboardable-mz-microcontroller-board/?utm_source=docs.piolabs.com&utm_medium=docs) |
 
 ## Configuration
 
@@ -45,7 +45,7 @@ board_build.f_cpu = 40000000L
 
 ## Debugging
 
-[Debugging](../../../guides/debugging/index.md) does not support the Digilent chipKIT Cmod yet.
+[Debugging](../../../debugging/index.md) does not support the Digilent chipKIT Cmod yet.
 
 ## Frameworks
 

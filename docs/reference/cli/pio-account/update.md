@@ -4,7 +4,15 @@ description: Update the profile of your PlatformIO Account.
 
 # pio account update
 
-Update the profile of your [PlatformIO Account](../../../get-started/platformio-account.md).
+:::info
+
+Changed in PlatformIO Core 6.3.0: you update the profile in a web browser. The
+options for the new values and the current password were removed, except
+`--email`.
+
+:::
+
+Update the profile or the email address of your [PlatformIO Account](../../../account/index.md).
 
 ## Usage {#usage}
 
@@ -14,39 +22,26 @@ pio account update [OPTIONS]
 
 ## Description {#description}
 
-Pass the fields to change as options. If you pass none, the command asks for
-each field, with the current value as the default.
+The command opens PlatformIO Account's profile page in your web browser, where
+you change your username, first name and last name. When you finish there, the
+browser returns to the command, and the command shows your updated account.
+Press Ctrl+C to stop waiting; the command then says that it stopped waiting
+and that the change is in effect if you finished on the page. The same happens
+if the browser doesn't come back within ten minutes.
+
+This command needs a web browser, so it refuses to run in
+[CI](../../../ci/index.md). There, set the
+[`PLATFORMIO_AUTH_TOKEN`](../../environment-variables.md#envvar-PLATFORMIO_AUTH_TOKEN)
+environment variable instead.
 
 ## Options {#options}
-
-<a id="cmdoption-pio-account-register-current-password"></a>
-
-### `--current-password` {#cmdoption-pio-account-update-current-password}
-
-Your current password, to confirm the change. If you omit it, the command asks
-for it.
-
-<a id="cmdoption-pio-account-register-username"></a>
-
-### `--username` {#cmdoption-pio-account-update-username}
-
-A new username. Usernames can contain letters, digits and single hyphens, cannot begin or end
-with a hyphen, and can be up to 38 characters long.
 
 <a id="cmdoption-pio-account-register-email"></a>
 
 ### `--email` {#cmdoption-pio-account-update-email}
 
-A new email address. PlatformIO sends a confirmation email to it.
-
-<a id="cmdoption-pio-account-register-firstname"></a>
-
-### `--firstname` {#cmdoption-pio-account-update-firstname}
-
-A new first name.
-
-<a id="cmdoption-pio-account-register-lastname"></a>
-
-### `--lastname` {#cmdoption-pio-account-update-lastname}
-
-A new last name.
+Open the page that changes your email address instead. PlatformIO sends a
+confirmation link to the new address, and the address changes when you open
+that link. The command doesn't wait for the browser: it shows the page's
+address, tells you to open the emailed link and exits. Run `pio account show`
+afterwards to see the new address.

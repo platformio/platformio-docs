@@ -1,6 +1,6 @@
 ---
 title: "Microchip PIC32"
-custom_edit_url: "https://github.com/platformio/platformio-docs/blob/develop/scripts/docspregen.py"
+custom_edit_url: "https://github.com/platformio/platformio-docs/tree/develop/scripts/docspregen"
 description: "The Microchip PIC32 development platform for PlatformIO: configuration, frameworks, packages, debugging and boards."
 ---
 
@@ -11,14 +11,14 @@ description: "The Microchip PIC32 development platform for PlatformIO: configura
 
 Microchip's 32-bit portfolio with the MIPS microAptiv or M4K core offer high performance microcontrollers, and all the tools needed to develop your embedded projects. PIC32 MCUs gives your application the processing power, memory and peripherals your design needs!
 
-Vendor website: [www.microchip.com](http://www.microchip.com/design-centers/32-bit?utm_source=platformio.org&utm_medium=docs).
+Vendor website: [www.microchip.com](http://www.microchip.com/design-centers/32-bit?utm_source=docs.piolabs.com&utm_medium=docs).
 
 ## Examples
 
-Example projects from the [Microchip PIC32 platform repository](https://github.com/platformio/platform-microchippic32/tree/master/examples?utm_source=platformio.org&utm_medium=docs):
+Example projects from the [Microchip PIC32 platform repository](https://github.com/platformio/platform-microchippic32/tree/master/examples?utm_source=docs.piolabs.com&utm_medium=docs):
 
-- [arduino-blink](https://github.com/platformio/platform-microchippic32/tree/master/examples/arduino-blink?utm_source=platformio.org&utm_medium=docs)
-- [arduino-internal-libs](https://github.com/platformio/platform-microchippic32/tree/master/examples/arduino-internal-libs?utm_source=platformio.org&utm_medium=docs)
+- [arduino-blink](https://github.com/platformio/platform-microchippic32/tree/master/examples/arduino-blink?utm_source=docs.piolabs.com&utm_medium=docs)
+- [arduino-internal-libs](https://github.com/platformio/platform-microchippic32/tree/master/examples/arduino-internal-libs?utm_source=docs.piolabs.com&utm_medium=docs)
 
 ## Stable and upstream versions
 
@@ -59,7 +59,7 @@ board = ...
 
 **Linux:**
 
-- Install the [udev rules](../../get-started/install/udev-rules.md).
+- Install the [udev rules](../../core/install/udev-rules.md).
 - On a Raspberry Pi, [enable the serial port](https://hallard.me/enable-serial-port-on-raspberry-pi/).
 
 **Windows:**

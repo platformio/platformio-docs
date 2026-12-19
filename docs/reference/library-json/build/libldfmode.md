@@ -7,4 +7,4 @@ description: "Specify Library Dependency Finder Mode."
 - **Required:** No
 - **Type:** String
 
-Specify Library Dependency Finder Mode. See [Dependency Finder Mode](../../../guides/libraries/ldf.md#ldf-mode) for details.
+Specify Library Dependency Finder Mode. See [Dependency Finder Mode](../../../core/libraries/ldf.md#ldf-mode) for details.

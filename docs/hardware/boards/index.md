@@ -1,6 +1,6 @@
 ---
 title: "Boards"
-custom_edit_url: "https://github.com/platformio/platformio-docs/blob/develop/scripts/docspregen.py"
+custom_edit_url: "https://github.com/platformio/platformio-docs/tree/develop/scripts/docspregen"
 description: "All boards supported by PlatformIO, grouped by development platform."
 ---
 

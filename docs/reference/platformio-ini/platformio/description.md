@@ -7,4 +7,4 @@ description: "Describe a project with a short information (platformio.ini option
 - **Type:** String
 - **Multiple values:** No
 
-Short description of the project. PlatformIO uses it for [PlatformIO Home](../../../get-started/platformio-home.md) in the multiple places.
+Short description of the project. PlatformIO uses it for [PlatformIO Home](../../../ide/platformio-home.md) in the multiple places.

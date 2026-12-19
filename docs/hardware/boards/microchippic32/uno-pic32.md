@@ -1,6 +1,6 @@
 ---
 title: "Digilent chipKIT UNO32"
-custom_edit_url: "https://github.com/platformio/platformio-docs/blob/develop/scripts/docspregen.py"
+custom_edit_url: "https://github.com/platformio/platformio-docs/tree/develop/scripts/docspregen"
 description: "Digilent chipKIT UNO32 (32MX320F128H, 80MHz, 124KB flash, 16KB RAM): PlatformIO board ID, configuration, uploading and debugging."
 displayed_sidebar: "hardware"
 ---
@@ -17,7 +17,7 @@ Platform [Microchip PIC32](../../platforms/microchippic32.md): Microchip's 32-bi
 | **Frequency** | 80MHz |
 | **Flash** | 124KB |
 | **RAM** | 16KB |
-| **Vendor** | [Digilent](http://store.digilentinc.com/chipkit-uno32-basic-microcontroller-board-retired-see-chipkit-uc32/?utm_source=platformio.org&utm_medium=docs) |
+| **Vendor** | [Digilent](http://store.digilentinc.com/chipkit-uno32-basic-microcontroller-board-retired-see-chipkit-uc32/?utm_source=docs.piolabs.com&utm_medium=docs) |
 
 ## Configuration
 
@@ -45,7 +45,7 @@ board_build.f_cpu = 80000000L
 
 ## Debugging
 
-[Debugging](../../../guides/debugging/index.md) does not support the Digilent chipKIT UNO32 yet.
+[Debugging](../../../debugging/index.md) does not support the Digilent chipKIT UNO32 yet.
 
 ## Frameworks
 

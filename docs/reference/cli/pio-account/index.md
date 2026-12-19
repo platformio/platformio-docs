@@ -4,7 +4,7 @@ description: Manage your PlatformIO Account from the command line.
 
 # pio account
 
-Manage your [PlatformIO Account](../../../get-started/platformio-account.md) from the command line.
+Manage your [PlatformIO Account](../../../account/index.md) from the command line.
 
 ## Commands {#commands}
 
@@ -17,7 +17,7 @@ Manage your [PlatformIO Account](../../../get-started/platformio-account.md) fro
 | [`pio account update`](./update.md) | Update the profile |
 | [`pio account password`](./password.md) | Change the password |
 | [`pio account forgot`](./forgot.md) | Reset a forgotten password |
-| [`pio account token`](./token.md) | Get or regenerate the authentication token |
+| [`pio account token`](./token/index.md) | Create, list and revoke API tokens |
 | [`pio account destroy`](./destroy.md) | Delete the account |
 
 For the options of a command, run `pio account COMMAND --help`.

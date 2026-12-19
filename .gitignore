@@ -4,3 +4,10 @@
 /.docusaurus
 /.cache-loader
 docs/resources/_history.md
+src/generated/
+
+# docspregen
+__pycache__/
+/scripts/.venv/
+/scripts/.pytest_cache/
+/scripts/uv.lock

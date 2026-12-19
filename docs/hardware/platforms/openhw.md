@@ -1,6 +1,6 @@
 ---
 title: "OpenHW Group"
-custom_edit_url: "https://github.com/platformio/platformio-docs/blob/develop/scripts/docspregen.py"
+custom_edit_url: "https://github.com/platformio/platformio-docs/tree/develop/scripts/docspregen"
 description: "The OpenHW Group development platform for PlatformIO: configuration, frameworks, packages, debugging and boards."
 ---
 
@@ -11,25 +11,25 @@ description: "The OpenHW Group development platform for PlatformIO: configuratio
 
 OpenHW Group is a not-for-profit, global organization that provides an infrastructure for hosting high quality open-source HW developments in line with industry best practices. The OpenHW CV32E40P RISC-V core is the first open-source core for high-volume chips verified with the state-of-the-art process required for high-integrity, commercial SoCs.
 
-Vendor website: [www.openhwgroup.org](https://www.openhwgroup.org/?utm_source=platformio.org&utm_medium=docs).
+Vendor website: [www.openhwgroup.org](https://www.openhwgroup.org/?utm_source=docs.piolabs.com&utm_medium=docs).
 
 ## Examples
 
-Example projects from the [OpenHW Group platform repository](https://github.com/platformio/platform-openhw/tree/master/examples?utm_source=platformio.org&utm_medium=docs):
+Example projects from the [OpenHW Group platform repository](https://github.com/platformio/platform-openhw/tree/master/examples?utm_source=docs.piolabs.com&utm_medium=docs):
 
-- [pulp-sdk-asm](https://github.com/platformio/platform-openhw/tree/master/examples/pulp-sdk-asm?utm_source=platformio.org&utm_medium=docs)
-- [pulp-runtime-sort](https://github.com/platformio/platform-openhw/tree/master/examples/pulp-runtime-sort?utm_source=platformio.org&utm_medium=docs)
-- [pulp-sdk-sort](https://github.com/platformio/platform-openhw/tree/master/examples/pulp-sdk-sort?utm_source=platformio.org&utm_medium=docs)
-- [native-sort](https://github.com/platformio/platform-openhw/tree/master/examples/native-sort?utm_source=platformio.org&utm_medium=docs)
-- [native-asm](https://github.com/platformio/platform-openhw/tree/master/examples/native-asm?utm_source=platformio.org&utm_medium=docs)
+- [pulp-sdk-asm](https://github.com/platformio/platform-openhw/tree/master/examples/pulp-sdk-asm?utm_source=docs.piolabs.com&utm_medium=docs)
+- [pulp-runtime-sort](https://github.com/platformio/platform-openhw/tree/master/examples/pulp-runtime-sort?utm_source=docs.piolabs.com&utm_medium=docs)
+- [pulp-sdk-sort](https://github.com/platformio/platform-openhw/tree/master/examples/pulp-sdk-sort?utm_source=docs.piolabs.com&utm_medium=docs)
+- [native-sort](https://github.com/platformio/platform-openhw/tree/master/examples/native-sort?utm_source=docs.piolabs.com&utm_medium=docs)
+- [native-asm](https://github.com/platformio/platform-openhw/tree/master/examples/native-asm?utm_source=docs.piolabs.com&utm_medium=docs)
 
 ## Debugging
 
-[Debugging](../../guides/debugging/index.md) works with the boards below without extra configuration.
+[Debugging](../../debugging/index.md) works with the boards below without extra configuration.
 
 ### Debug probes
 
-Select a [debug probe](../../guides/debugging/index.md#debugging-tools) with the [debug_tool](../../reference/platformio-ini/env/debug-tool.md) option in [platformio.ini](../../reference/platformio-ini/index.md). Each board's page lists its compatible probes.
+Select a [debug probe](../../debugging/probes/index.md) with the [debug_tool](../../reference/platformio-ini/env/debug-tool.md) option in [platformio.ini](../../reference/platformio-ini/index.md). Each board's page lists its compatible probes.
 
 :::warning
 
@@ -87,7 +87,7 @@ board = ...
 
 **Linux:**
 
-- Install the [udev rules](../../get-started/install/udev-rules.md).
+- Install the [udev rules](../../core/install/udev-rules.md).
 - On a Raspberry Pi, [enable the serial port](https://hallard.me/enable-serial-port-on-raspberry-pi/).
 
 **Windows:**

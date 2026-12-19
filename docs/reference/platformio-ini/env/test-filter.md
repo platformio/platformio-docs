@@ -7,7 +7,7 @@ description: "Process tests where the name matches specified patterns (platformi
 - **Type:** String
 - **Multiple values:** Yes
 
-Process only test suites whose path relative to the [test_dir](../platformio/test-dir.md) matches the specified pattern. See [Test Hierarchy](../../../guides/unit-testing/structure/hierarchy.md) for more details.
+Process only test suites whose path relative to the [test_dir](../platformio/test-dir.md) matches the specified pattern. See [Test Hierarchy](../../../unit-testing/structure/hierarchy.md) for more details.
 
 Also, you can override this option using the [`pio test --filter`](../../cli/pio-test.md#cmdoption-pio-test-f) command.
 

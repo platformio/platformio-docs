@@ -9,9 +9,9 @@ description: "A location which PlatformIO Remote Development service uses to syn
 - **Default:** `${PROJECT_DIR}/shared`
 - **Environment variable:** [`PLATFORMIO_SHARED_DIR`](../../environment-variables.md#envvar-PLATFORMIO_SHARED_DIR), overrides the value in `platformio.ini`
 
-[Remote Development](../../../guides/remote-development.md) uses this folder to synchronize extra files between remote machine. For example, you can share [extra_scripts](../env/extra-scripts.md).
+[Remote Development](../../../resources/deprecated/pio-remote/index.md) uses this folder to synchronize extra files between remote machine. For example, you can share [extra_scripts](../env/extra-scripts.md).
 
-Note that these folders are automatically shared between remote machine with [`pio remote run --force-remote`](../../cli/pio-remote/run.md#cmdoption-pio-remote-run-r) or [`pio remote test --force-remote`](../../cli/pio-remote/test.md#cmdoption-pio-remote-test-r) commands:
+Note that these folders are automatically shared between remote machine with [`pio remote run --force-remote`](../../../resources/deprecated/pio-remote/cli/run.md#cmdoption-pio-remote-run-r) or [`pio remote test --force-remote`](../../../resources/deprecated/pio-remote/cli/test.md#cmdoption-pio-remote-test-r) commands:
 
 - [lib_dir](./lib-dir.md)
 - [include_dir](./include-dir.md)

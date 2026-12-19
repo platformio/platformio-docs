@@ -35,9 +35,9 @@ same way on every machine.
 
 | Component | What it does |
 | --- | --- |
-| [PlatformIO Core (CLI)](./platformio-core.md) | The command-line tool (`pio`) and build system. Everything else is built on it. |
-| [PlatformIO IDE](./platformio-ide.md) | Extensions for Visual Studio Code and CLion that add a toolbar, project wizard, debugger and terminal on top of PlatformIO Core. |
-| [PlatformIO Home](./platformio-home.md) | A browser-based UI for projects, libraries, platforms, boards and devices. |
+| [PlatformIO Core (CLI)](../core/index.md) | The command-line tool (`pio`) and build system. Everything else is built on it. |
+| [PlatformIO IDE](../ide/index.md) | The extension for Visual Studio Code that adds a toolbar, project wizard, debugger and terminal on top of PlatformIO Core. |
+| [PlatformIO Home](../ide/platformio-home.md) | A browser-based UI for projects, libraries, platforms, boards and devices. |
 | [PlatformIO Registry](https://registry.platformio.org) | The package registry for development platforms, toolchains and libraries. |
 
 PlatformIO Core is free, open source and permissively licensed (Apache 2.0).
@@ -59,18 +59,18 @@ PlatformIO Core is free, open source and permissively licensed (Apache 2.0).
 
 2. On the first build, PlatformIO downloads the development platform, the
    toolchain, the framework and the
-   [libraries](../guides/libraries/index.md) the project depends on.
+   [libraries](../core/libraries/index.md) the project depends on.
 3. The build system compiles and links the firmware, and can
    [upload](../reference/cli/pio-run.md) it to the board,
-   [debug](../guides/debugging/index.md) it,
-   [run unit tests](../guides/unit-testing/index.md) on the host or the
-   target, and [analyze the code](../guides/static-code-analysis/index.md).
+   [debug](../debugging/index.md) it,
+   [run unit tests](../unit-testing/index.md) on the host or the
+   target, and [analyze the code](../static-analysis/index.md).
 
 The same project builds identically in an IDE, in a terminal and on a
-[CI server](../guides/ci/index.md).
+[CI server](../ci/index.md).
 
 ## Next steps {#next-steps}
 
-- [Install PlatformIO IDE](./platformio-ide.md) to start in Visual Studio Code.
-- Prefer the terminal? [Install PlatformIO Core](./install/index.md) and
-  follow the [Quick start](./quick-start.md).
+- [Install PlatformIO IDE](../ide/index.md) to start in Visual Studio Code.
+- Prefer the terminal? [Install PlatformIO Core](../core/install/index.md) and
+  follow the [Quick start](../core/quick-start.md).

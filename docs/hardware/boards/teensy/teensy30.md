@@ -1,6 +1,6 @@
 ---
 title: "Teensy 3.0"
-custom_edit_url: "https://github.com/platformio/platformio-docs/blob/develop/scripts/docspregen.py"
+custom_edit_url: "https://github.com/platformio/platformio-docs/tree/develop/scripts/docspregen"
 description: "Teensy 3.0 (MK20DX128, 48MHz, 128KB flash, 16KB RAM): PlatformIO board ID, configuration, uploading and debugging."
 displayed_sidebar: "hardware"
 ---
@@ -17,7 +17,7 @@ Platform [Teensy](../../platforms/teensy.mdx): Teensy is a complete USB-based mi
 | **Frequency** | 48MHz |
 | **Flash** | 128KB |
 | **RAM** | 16KB |
-| **Vendor** | [Teensy](https://www.pjrc.com/store/teensy3.html?utm_source=platformio.org&utm_medium=docs) |
+| **Vendor** | [Teensy](https://www.pjrc.com/store/teensy3.html?utm_source=docs.piolabs.com&utm_medium=docs) |
 
 ## Configuration
 
@@ -64,7 +64,7 @@ upload_protocol = teensy-gui
 
 ## Debugging
 
-[Debugging](../../../guides/debugging/index.md) does not support the Teensy 3.0 yet.
+[Debugging](../../../debugging/index.md) does not support the Teensy 3.0 yet.
 
 ## Frameworks
 

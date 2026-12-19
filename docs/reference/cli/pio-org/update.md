@@ -36,7 +36,7 @@ A new display name, for example the company name.
 ## Examples {#examples}
 
 ```bash
-pio org update platformio --email contact@platformio.org --displayname PlatformIO
+pio org update platformio --email hello@example.com --displayname PlatformIO
 ```
 
 ```text

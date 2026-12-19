@@ -1,0 +1,32 @@
+.search {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem var(--ifm-navbar-padding-horizontal) 0.25rem;
+}
+
+/* The search box fills the space left by the version switch; its navbar styles give it a fixed width */
+.search :global(.navbar__search) {
+  flex: 1;
+  min-width: 0;
+  margin-left: 0;
+}
+
+.search :global(.navbar__search-input) {
+  width: 100%;
+}
+
+/* The wrapper that autocomplete.js puts around the input once it loads */
+.search :global(.navbar__search) > span {
+  width: 100%;
+}
+
+/* While you search, the box takes the whole row. The version switch is only
+   collapsed, not removed, so that Tab still reaches it */
+.search :global(.navbar__search):focus-within + * {
+  width: 0;
+  margin-left: -0.5rem; /* the gap */
+  padding: 0;
+  border: 0;
+  overflow: hidden;
+}

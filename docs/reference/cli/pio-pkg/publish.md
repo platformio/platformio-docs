@@ -26,7 +26,7 @@ To list published packages, please use the [pio access list](../pio-access/list.
 
 ### `--owner` {#cmdoption-pio-pkg-publish-owner}
 
-[PlatformIO Account](../../../get-started/platformio-account.md) username (can be organization username). The default is set to a username of the authorized [PlatformIO Account](../../../get-started/platformio-account.md).
+[PlatformIO Account](../../../account/index.md) username (can be organization username). The default is set to a username of the authorized [PlatformIO Account](../../../account/index.md).
 
 ### `--type` {#cmdoption-pio-pkg-publish-type}
 
@@ -36,7 +36,7 @@ Set a custom package type. See supported [Package Types](./install.md#cmd-pkg-in
 
 Custom release date and time in the next format (UTC): 2014-06-13 17:08:52
 
-The permission to set custom release dates and times is only available in the [Enterprises](https://registry.platformio.org/pricing) plan.
+The permission to set custom release dates and times is only available in the [Business](https://registry.platformio.org/pricing) plan.
 
 ### `--private` {#cmdoption-pio-pkg-publish-private}
 

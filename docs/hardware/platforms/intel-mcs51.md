@@ -1,6 +1,6 @@
 ---
 title: "Intel MCS-51 (8051)"
-custom_edit_url: "https://github.com/platformio/platformio-docs/blob/develop/scripts/docspregen.py"
+custom_edit_url: "https://github.com/platformio/platformio-docs/tree/develop/scripts/docspregen"
 description: "The Intel MCS-51 (8051) development platform for PlatformIO: configuration, frameworks, packages, debugging and boards."
 ---
 
@@ -11,18 +11,18 @@ description: "The Intel MCS-51 (8051) development platform for PlatformIO: confi
 
 The Intel MCS-51 (commonly termed 8051) is an internally Harvard architecture, complex instruction set computer (CISC) instruction set, single chip microcontroller (uC) series developed by Intel in 1980 for use in embedded systems.
 
-Vendor website: [en.wikipedia.org](https://en.wikipedia.org/wiki/Intel_MCS-51?utm_source=platformio.org&utm_medium=docs).
+Vendor website: [en.wikipedia.org](https://en.wikipedia.org/wiki/Intel_MCS-51?utm_source=docs.piolabs.com&utm_medium=docs).
 
 ## Examples
 
-Example projects from the [Intel MCS-51 (8051) platform repository](https://github.com/platformio/platform-intel_mcs51/tree/master/examples?utm_source=platformio.org&utm_medium=docs):
+Example projects from the [Intel MCS-51 (8051) platform repository](https://github.com/platformio/platform-intel_mcs51/tree/master/examples?utm_source=docs.piolabs.com&utm_medium=docs):
 
-- [anymcu-blink](https://github.com/platformio/platform-intel_mcs51/tree/master/examples/anymcu-blink?utm_source=platformio.org&utm_medium=docs)
-- [stc-header](https://github.com/platformio/platform-intel_mcs51/tree/master/examples/stc-header?utm_source=platformio.org&utm_medium=docs)
-- [assembly-blink](https://github.com/platformio/platform-intel_mcs51/tree/master/examples/assembly-blink?utm_source=platformio.org&utm_medium=docs)
-- [native-blink](https://github.com/platformio/platform-intel_mcs51/tree/master/examples/native-blink?utm_source=platformio.org&utm_medium=docs)
-- [anymcu-header](https://github.com/platformio/platform-intel_mcs51/tree/master/examples/anymcu-header?utm_source=platformio.org&utm_medium=docs)
-- [stc-blink](https://github.com/platformio/platform-intel_mcs51/tree/master/examples/stc-blink?utm_source=platformio.org&utm_medium=docs)
+- [anymcu-blink](https://github.com/platformio/platform-intel_mcs51/tree/master/examples/anymcu-blink?utm_source=docs.piolabs.com&utm_medium=docs)
+- [stc-header](https://github.com/platformio/platform-intel_mcs51/tree/master/examples/stc-header?utm_source=docs.piolabs.com&utm_medium=docs)
+- [assembly-blink](https://github.com/platformio/platform-intel_mcs51/tree/master/examples/assembly-blink?utm_source=docs.piolabs.com&utm_medium=docs)
+- [native-blink](https://github.com/platformio/platform-intel_mcs51/tree/master/examples/native-blink?utm_source=docs.piolabs.com&utm_medium=docs)
+- [anymcu-header](https://github.com/platformio/platform-intel_mcs51/tree/master/examples/anymcu-header?utm_source=docs.piolabs.com&utm_medium=docs)
+- [stc-blink](https://github.com/platformio/platform-intel_mcs51/tree/master/examples/stc-blink?utm_source=docs.piolabs.com&utm_medium=docs)
 
 ## Stable and upstream versions
 
@@ -63,7 +63,7 @@ board = ...
 
 **Linux:**
 
-- Install the [udev rules](../../get-started/install/udev-rules.md).
+- Install the [udev rules](../../core/install/udev-rules.md).
 - On a Raspberry Pi, [enable the serial port](https://hallard.me/enable-serial-port-on-raspberry-pi/).
 
 **Windows:**

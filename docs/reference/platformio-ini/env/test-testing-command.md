@@ -32,4 +32,4 @@ test_testing_command =
 
 Note that you can pass extra arguments to the program using CLI and [`pio test --program-arg`](../../cli/pio-test.md#cmdoption-pio-test-a) option.
 
-See [Simulators](../../../guides/unit-testing/simulators/index.md) examples.
+See [Simulators](../../../unit-testing/simulators/index.md) examples.

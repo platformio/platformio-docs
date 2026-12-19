@@ -4,17 +4,23 @@ description: Reset the password of your PlatformIO Account.
 
 # pio account forgot
 
-Start a password reset for your [PlatformIO Account](../../../get-started/platformio-account.md). PlatformIO sends the reset
-instructions to the account's email address.
+:::info
+
+Changed in PlatformIO Core 6.3.0: you reset the password in a web browser. The
+`--username` option was removed.
+
+:::
+
+Reset a forgotten password of your [PlatformIO Account](../../../account/index.md).
 
 ## Usage {#usage}
 
 ```bash
-pio account forgot [OPTIONS]
+pio account forgot
 ```
 
-## Options {#options}
+## Description {#description}
 
-### `--username` {#cmdoption-pio-account-forgot-username}
-
-Your username or email. If you omit it, the command asks for it.
+The command shows PlatformIO Account's password reset page and opens it in your
+web browser when it can. Enter your username or email there, and PlatformIO
+sends the reset instructions to the account's email address.

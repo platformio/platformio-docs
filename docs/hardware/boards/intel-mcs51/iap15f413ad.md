@@ -1,6 +1,6 @@
 ---
 title: "Generic IAP15F413AD"
-custom_edit_url: "https://github.com/platformio/platformio-docs/blob/develop/scripts/docspregen.py"
+custom_edit_url: "https://github.com/platformio/platformio-docs/tree/develop/scripts/docspregen"
 description: "Generic IAP15F413AD (IAP15F413AD, 11MHz, 13KB flash, 512B RAM): PlatformIO board ID, configuration, uploading and debugging."
 displayed_sidebar: "hardware"
 ---
@@ -17,7 +17,7 @@ Platform [Intel MCS-51 (8051)](../../platforms/intel-mcs51.md): The Intel MCS-51
 | **Frequency** | 11MHz |
 | **Flash** | 13KB |
 | **RAM** | 512B |
-| **Vendor** | [STC](http://www.stcmicro.com/STC/STC15F408AD.html?utm_source=platformio.org&utm_medium=docs) |
+| **Vendor** | [STC](http://www.stcmicro.com/STC/STC15F408AD.html?utm_source=docs.piolabs.com&utm_medium=docs) |
 
 ## Configuration
 
@@ -45,4 +45,4 @@ board_build.f_cpu = 11059200L
 
 ## Debugging
 
-[Debugging](../../../guides/debugging/index.md) does not support the Generic IAP15F413AD yet.
+[Debugging](../../../debugging/index.md) does not support the Generic IAP15F413AD yet.

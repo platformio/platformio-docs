@@ -9,7 +9,7 @@ description: "Initial commands to be passed to a back-end debugger (platformio.i
 
 Initial commands that will be passed to back-end debugger.
 
-PlatformIO dynamically configures back-end debugger depending on a debug environment. Here is [a list with default initial commands](https://github.com/platformio/platformio-core/tree/develop/platformio/debug/config) for the popular [Tools & Debug Probes](../../../guides/debugging/index.md#debugging-tools).
+PlatformIO dynamically configures back-end debugger depending on a debug environment. Here is [a list with default initial commands](https://github.com/platformio/platformio-core/tree/develop/platformio/debug/config) for the popular [Tools & Debug Probes](../../../debugging/probes/index.md).
 
 For example, the custom initial commands for GDB:
 

@@ -1,6 +1,6 @@
 ---
 title: "Ethernet IoT Starter Kit"
-custom_edit_url: "https://github.com/platformio/platformio-docs/blob/develop/scripts/docspregen.py"
+custom_edit_url: "https://github.com/platformio/platformio-docs/tree/develop/scripts/docspregen"
 description: "Ethernet IoT Starter Kit (MK64FN1M0VLL12, 120MHz, 1MB flash, 256KB RAM): PlatformIO board ID, configuration, uploading and debugging."
 displayed_sidebar: "hardware"
 ---
@@ -17,7 +17,7 @@ Platform [Freescale Kinetis](../../platforms/freescalekinetis.md): Freescale Kin
 | **Frequency** | 120MHz |
 | **Flash** | 1MB |
 | **RAM** | 256KB |
-| **Vendor** | [Freescale](http://developer.mbed.org/platforms/IBMEthernetKit/?utm_source=platformio.org&utm_medium=docs) |
+| **Vendor** | [Freescale](http://developer.mbed.org/platforms/IBMEthernetKit/?utm_source=docs.piolabs.com&utm_medium=docs) |
 
 ## Configuration
 
@@ -65,7 +65,7 @@ upload_protocol = mbed
 
 ## Debugging
 
-The Ethernet IoT Starter Kit has an on-board debug probe: [Debugging](../../../guides/debugging/index.md) works without extra hardware.
+The Ethernet IoT Starter Kit has an on-board debug probe: [Debugging](../../../debugging/index.md) works without extra hardware.
 
 Select the probe with the [debug_tool](../../../reference/platformio-ini/env/debug-tool.md) option in [platformio.ini](../../../reference/platformio-ini/index.md). If you do not set it, the probe marked as default is used.
 
@@ -77,8 +77,8 @@ Most debug probes need a driver or udev rules. See the probe's page for instruct
 
 | Compatible probes | On-board | Default |
 |---|---|---|
-| [CMSIS-DAP](../../debug-probes/cmsis-dap.md) | Yes | Yes |
-| [J-LINK](../../debug-probes/jlink.md) |  |  |
+| [CMSIS-DAP](../../../debugging/probes/cmsis-dap.md) | Yes | Yes |
+| [J-LINK](../../../debugging/probes/jlink.md) |  |  |
 
 ## Frameworks
 

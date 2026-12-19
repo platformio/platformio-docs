@@ -31,7 +31,7 @@ The display name, for example the company name.
 ## Examples {#examples}
 
 ```bash
-pio org create platformio --email contact@platformio.org --displayname PlatformIO
+pio org create platformio --email hello@example.com --displayname PlatformIO
 ```
 
 ```text

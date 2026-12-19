@@ -1,6 +1,6 @@
 ---
 title: "CHIPS Alliance"
-custom_edit_url: "https://github.com/platformio/platformio-docs/blob/develop/scripts/docspregen.py"
+custom_edit_url: "https://github.com/platformio/platformio-docs/tree/develop/scripts/docspregen"
 description: "The CHIPS Alliance development platform for PlatformIO: configuration, frameworks, packages, debugging and boards."
 ---
 
@@ -11,24 +11,24 @@ description: "The CHIPS Alliance development platform for PlatformIO: configurat
 
 The CHIPS Alliance develops high-quality, open source hardware designs relevant to silicon devices and FPGAs.
 
-Vendor website: [chipsalliance.org](https://chipsalliance.org?utm_source=platformio.org&utm_medium=docs).
+Vendor website: [chipsalliance.org](https://chipsalliance.org?utm_source=docs.piolabs.com&utm_medium=docs).
 
 ## Examples
 
-Example projects from the [CHIPS Alliance platform repository](https://github.com/platformio/platform-chipsalliance/tree/master/examples?utm_source=platformio.org&utm_medium=docs):
+Example projects from the [CHIPS Alliance platform repository](https://github.com/platformio/platform-chipsalliance/tree/master/examples?utm_source=docs.piolabs.com&utm_medium=docs):
 
-- [native-bare_c](https://github.com/platformio/platform-chipsalliance/tree/master/examples/native-bare_c?utm_source=platformio.org&utm_medium=docs)
-- [rtosal-freertos](https://github.com/platformio/platform-chipsalliance/tree/master/examples/rtosal-freertos?utm_source=platformio.org&utm_medium=docs)
-- [native-asm](https://github.com/platformio/platform-chipsalliance/tree/master/examples/native-asm?utm_source=platformio.org&utm_medium=docs)
-- [psp-hello-world](https://github.com/platformio/platform-chipsalliance/tree/master/examples/psp-hello-world?utm_source=platformio.org&utm_medium=docs)
+- [native-bare_c](https://github.com/platformio/platform-chipsalliance/tree/master/examples/native-bare_c?utm_source=docs.piolabs.com&utm_medium=docs)
+- [rtosal-freertos](https://github.com/platformio/platform-chipsalliance/tree/master/examples/rtosal-freertos?utm_source=docs.piolabs.com&utm_medium=docs)
+- [native-asm](https://github.com/platformio/platform-chipsalliance/tree/master/examples/native-asm?utm_source=docs.piolabs.com&utm_medium=docs)
+- [psp-hello-world](https://github.com/platformio/platform-chipsalliance/tree/master/examples/psp-hello-world?utm_source=docs.piolabs.com&utm_medium=docs)
 
 ## Debugging
 
-[Debugging](../../guides/debugging/index.md) works with the boards below without extra configuration.
+[Debugging](../../debugging/index.md) works with the boards below without extra configuration.
 
 ### Debug probes
 
-Select a [debug probe](../../guides/debugging/index.md#debugging-tools) with the [debug_tool](../../reference/platformio-ini/env/debug-tool.md) option in [platformio.ini](../../reference/platformio-ini/index.md). Each board's page lists its compatible probes.
+Select a [debug probe](../../debugging/probes/index.md) with the [debug_tool](../../reference/platformio-ini/env/debug-tool.md) option in [platformio.ini](../../reference/platformio-ini/index.md). Each board's page lists its compatible probes.
 
 :::warning
 
@@ -85,7 +85,7 @@ board = ...
 
 **Linux:**
 
-- Install the [udev rules](../../get-started/install/udev-rules.md).
+- Install the [udev rules](../../core/install/udev-rules.md).
 - On a Raspberry Pi, [enable the serial port](https://hallard.me/enable-serial-port-on-raspberry-pi/).
 
 **Windows:**

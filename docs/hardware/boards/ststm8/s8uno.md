@@ -1,6 +1,6 @@
 ---
 title: "sduino UNO (STM8S105K6)"
-custom_edit_url: "https://github.com/platformio/platformio-docs/blob/develop/scripts/docspregen.py"
+custom_edit_url: "https://github.com/platformio/platformio-docs/tree/develop/scripts/docspregen"
 description: "sduino UNO (STM8S105K6) (STM8S105K6T6, 16MHz, 32KB flash, 2KB RAM): PlatformIO board ID, configuration, uploading and debugging."
 displayed_sidebar: "hardware"
 ---
@@ -17,7 +17,7 @@ Platform [ST STM8](../../platforms/ststm8.md): The STM8 is an 8-bit microcontrol
 | **Frequency** | 16MHz |
 | **Flash** | 32KB |
 | **RAM** | 2KB |
-| **Vendor** | [sduino](https://github.com/roybaer/sduino_uno?utm_source=platformio.org&utm_medium=docs) |
+| **Vendor** | [sduino](https://github.com/roybaer/sduino_uno?utm_source=docs.piolabs.com&utm_medium=docs) |
 
 ## Configuration
 
@@ -64,7 +64,7 @@ upload_protocol = serial
 
 ## Debugging
 
-The sduino UNO (STM8S105K6) has no on-board debug probe: [Debugging](../../../guides/debugging/index.md) needs one of the external probes below.
+The sduino UNO (STM8S105K6) has no on-board debug probe: [Debugging](../../../debugging/index.md) needs one of the external probes below.
 
 Select the probe with the [debug_tool](../../../reference/platformio-ini/env/debug-tool.md) option in [platformio.ini](../../../reference/platformio-ini/index.md). If you do not set it, the probe marked as default is used.
 
@@ -76,7 +76,7 @@ Most debug probes need a driver or udev rules. See the probe's page for instruct
 
 | Compatible probes | On-board | Default |
 |---|---|---|
-| [ST-LINK](../../debug-probes/stlink.md) |  | Yes |
+| [ST-LINK](../../../debugging/probes/stlink.md) |  | Yes |
 
 ## Frameworks
 

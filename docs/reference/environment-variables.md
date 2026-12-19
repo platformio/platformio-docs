@@ -37,12 +37,14 @@ In CI, also consider setting
 
 ### `PLATFORMIO_AUTH_TOKEN` {#envvar-PLATFORMIO_AUTH_TOKEN}
 
-A personal authentication token that signs you in to your
-[PlatformIO Account](../get-started/platformio-account.md) without
+An API token that signs you in to your
+[PlatformIO Account](../account/index.md) without
 [`pio account login`](./cli/pio-account/login.md). Use it in
-[CI](../guides/ci/index.md) and for
-[remote development](../guides/remote-development.md). Get a token with
-[`pio account token`](./cli/pio-account/token.md).
+[CI](../ci/index.md). Create a token with
+[`pio account token create`](./cli/pio-account/token/create.md) and give it
+only the [scopes](./cli/pio-account/token/index.md#scopes) it needs. For CI
+that works for an organization, create a token owned by the organization with
+[`pio org token create`](./cli/pio-org/token/create.md).
 
 ### `PLATFORMIO_NO_ANSI` {#envvar-PLATFORMIO_NO_ANSI}
 
@@ -92,7 +94,15 @@ The ID of the application that runs PlatformIO Core, as
 ### `PLATFORMIO_REMOTE_AGENT_DIR` {#envvar-PLATFORMIO_REMOTE_AGENT_DIR}
 
 The working directory of a remote agent, as
-[`pio remote agent start --working-dir`](./cli/pio-remote/agent.md#cmdoption-pio-remote-agent-start-d).
+[`pio remote agent start --working-dir`](../resources/deprecated/pio-remote/cli/agent.md#cmdoption-pio-remote-agent-start-d).
+
+### `PLATFORMIO_HOME_SESSION_ID` {#envvar-PLATFORMIO_HOME_SESSION_ID}
+
+The session ID of the PlatformIO Home server, as
+[`pio home --session-id`](./cli/pio-home.md#cmdoption-pio-home-session-id).
+Other users of the computer can read a process's command line, but not its
+environment, so prefer this variable when you choose the session ID yourself.
+Added in PlatformIO Core 6.3.0.
 
 ## Project options {#building}
 
@@ -222,7 +232,7 @@ Sets the [`workspace_dir`](./platformio-ini/platformio/workspace-dir.md) option 
 
 ## Settings {#settings}
 
-Every [setting](./cli/pio-settings.md#settings) can be overridden with
+Every [setting](./cli/pio-settings.md) can be overridden with
 `PLATFORMIO_SETTING_<NAME>`, where `<NAME>` is the setting name in upper case.
 For example, `PLATFORMIO_SETTING_ENABLE_TELEMETRY=no`.
 

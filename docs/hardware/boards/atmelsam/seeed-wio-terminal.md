@@ -1,6 +1,6 @@
 ---
 title: "Seeeduino Wio Terminal"
-custom_edit_url: "https://github.com/platformio/platformio-docs/blob/develop/scripts/docspregen.py"
+custom_edit_url: "https://github.com/platformio/platformio-docs/tree/develop/scripts/docspregen"
 description: "Seeeduino Wio Terminal (SAMD51P19A, 120MHz, 496KB flash, 192KB RAM): PlatformIO board ID, configuration, uploading and debugging."
 displayed_sidebar: "hardware"
 ---
@@ -17,7 +17,7 @@ Platform [Atmel SAM](../../platforms/atmelsam.md): Atmel | SMART offers Flash- b
 | **Frequency** | 120MHz |
 | **Flash** | 496KB |
 | **RAM** | 192KB |
-| **Vendor** | [Seeed](https://www.seeedstudio.com/Wio-Terminal-p-4509.html?utm_source=platformio.org&utm_medium=docs) |
+| **Vendor** | [Seeed](https://www.seeedstudio.com/Wio-Terminal-p-4509.html?utm_source=docs.piolabs.com&utm_medium=docs) |
 
 ## Configuration
 
@@ -66,7 +66,7 @@ upload_protocol = sam-ba
 
 ## Debugging
 
-The Seeeduino Wio Terminal has no on-board debug probe: [Debugging](../../../guides/debugging/index.md) needs one of the external probes below.
+The Seeeduino Wio Terminal has no on-board debug probe: [Debugging](../../../debugging/index.md) needs one of the external probes below.
 
 Select the probe with the [debug_tool](../../../reference/platformio-ini/env/debug-tool.md) option in [platformio.ini](../../../reference/platformio-ini/index.md). If you do not set it, the probe marked as default is used.
 
@@ -78,9 +78,9 @@ Most debug probes need a driver or udev rules. See the probe's page for instruct
 
 | Compatible probes | On-board | Default |
 |---|---|---|
-| [Atmel-ICE](../../debug-probes/atmel-ice.md) |  | Yes |
-| [Black magic probe](../../debug-probes/blackmagic.md) |  |  |
-| [J-LINK](../../debug-probes/jlink.md) |  |  |
+| [Atmel-ICE](../../../debugging/probes/atmel-ice.md) |  | Yes |
+| [Black magic probe](../../../debugging/probes/blackmagic.md) |  |  |
+| [J-LINK](../../../debugging/probes/jlink.md) |  |  |
 
 ## Frameworks
 

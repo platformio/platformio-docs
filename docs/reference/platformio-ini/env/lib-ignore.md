@@ -6,7 +6,7 @@ description: "A list of library names which should be ignored by Library Depende
 
 :::info[See also]
 
-Read [Library Dependency Finder (LDF)](../../../guides/libraries/ldf.md) guide first.
+Read [Library Dependency Finder (LDF)](../../../core/libraries/ldf.md) guide first.
 
 :::
 
