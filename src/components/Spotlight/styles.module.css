@@ -2,6 +2,12 @@
   text-align: center;
 }
 
+/* Reserve the place of the top banner, so the page doesn't jump when it loads:
+   a card with a one-line title and its margin */
+.spotlight:not(:last-child) {
+  min-height: 5.5rem;
+}
+
 /* Space above the bottom placement, the last in the article. A zone with nothing
    to show delivers only a hidden beacon: no space then */
 .spotlight:last-child:has(> ins > :not([id^='beacon_'])) {
@@ -14,7 +20,7 @@
  *   <a class="spotlight-card" href="..."><svg>...</svg><b>Label</b><span>Title</span></a>
  *
  * - spotlight-card: the most prominent, an icon tile and two lines
- * - spotlight-strip: one line on a tinted background
+ * - spotlight-strip: two lines on a tinted background, a small icon
  * - spotlight-line: the quietest, text above a thin line, no icon
  */
 .spotlight a[class^='spotlight-'] {
@@ -100,17 +106,12 @@
   grid-column: 3;
 }
 
-/* A title that doesn't fit next to the label moves below it as a whole. The icon
-   and the arrow are out of the flow, so only the text wraps */
-.spotlight a:global(.spotlight-strip),
-.spotlight a:global(.spotlight-line) {
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 0.125rem 0.75rem;
-}
-
+/* The label is above the title. The icon and the arrow are out of the flow */
 .spotlight a:global(.spotlight-strip) {
   position: relative;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.125rem;
   padding: 0.625rem 2.75rem;
   border-radius: var(--ifm-card-border-radius);
   background: rgb(245 130 42 / 9%);
@@ -133,7 +134,11 @@
   right: 1rem;
 }
 
+/* A title that doesn't fit next to the label moves below it as a whole */
 .spotlight a:global(.spotlight-line) {
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.125rem 0.75rem;
   padding-right: 1.5rem;
   padding-bottom: 0.75rem;
   border-bottom: 1px solid var(--pio-border-color);
@@ -159,7 +164,6 @@
 
 /* No room for the label next to the title */
 @media (max-width: 996px) {
-  .spotlight a:global(.spotlight-strip) > b,
   .spotlight a:global(.spotlight-line) > b {
     display: none;
   }
