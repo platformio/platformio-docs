@@ -108,6 +108,15 @@
   outline-offset: 2px;
 }
 
+/* The search results are wider than the sidebar: do not clip them (the theme
+   clips for its collapse animation, which is off) and keep them above the page */
+@media (min-width: 997px) {
+  aside.theme-doc-sidebar-container {
+    clip-path: none;
+    z-index: var(--ifm-z-index-dropdown);
+  }
+}
+
 .footer--dark {
   --ifm-footer-link-color: #c9c9c3;
   --ifm-footer-link-hover-color: var(--pio-orange);
