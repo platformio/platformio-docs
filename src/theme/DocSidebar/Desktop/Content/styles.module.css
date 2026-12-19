@@ -20,3 +20,13 @@
 .search :global(.navbar__search) > span {
   width: 100%;
 }
+
+/* While you search, the box takes the whole row. The version switch is only
+   collapsed, not removed, so that Tab still reaches it */
+.search :global(.navbar__search):focus-within + * {
+  width: 0;
+  margin-left: -0.5rem; /* the gap */
+  padding: 0;
+  border: 0;
+  overflow: hidden;
+}
