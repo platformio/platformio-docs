@@ -1,0 +1,6 @@
+/* Keeps the server-rendered search box from flashing before hydration */
+@media (min-width: 997px) {
+  .navbarSearch {
+    display: none;
+  }
+}

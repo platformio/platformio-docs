@@ -10,3 +10,8 @@
 .search :global(.navbar__search-input) {
   width: 100%;
 }
+
+/* The wrapper that autocomplete.js puts around the input once it loads */
+.search :global(.navbar__search) > span {
+  width: 100%;
+}

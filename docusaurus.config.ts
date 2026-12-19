@@ -133,6 +133,8 @@ const config: Config = {
         ],
         hideSearchBarWithNoSearchContext: false,
         searchBarShortcutHint: false,
+        // The search box is in the left sidebar: its results open to the right
+        searchBarPosition: 'left',
         // `latest` pages carry `noindex` for search engines, which this
         // plugin also honours: without this its search index stays empty
         forceIgnoreNoIndex: !IS_STABLE,
