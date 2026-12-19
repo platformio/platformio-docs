@@ -29,6 +29,8 @@
   --pio-orange: #f5822a;
   --pio-ink: #0a0903;
   --pio-dark: #252520;
+  /* Lines between the parts of the page: navbar, sidebar, footer */
+  --pio-border-color: var(--ifm-color-emphasis-200);
 
   --ifm-color-primary: #b35400;
   --ifm-color-primary-dark: #a14c00;
@@ -72,11 +74,14 @@
   --ifm-background-color: #171714;
   --ifm-background-surface-color: #171714;
   --ifm-navbar-link-color: #d4d4cf;
+  /* Just visible on the page background */
+  --pio-border-color: #262728;
+  --ifm-toc-border-color: var(--pio-border-color);
   --docusaurus-highlighted-code-line-bg: rgb(245 130 42 / 18%);
 }
 
 .navbar {
-  box-shadow: 0 1px 0 var(--ifm-color-emphasis-200);
+  box-shadow: 0 1px 0 var(--pio-border-color);
 }
 
 .navbar__brand {
@@ -101,6 +106,20 @@
 
 .menu__link--active:not(.menu__link--sublist) {
   box-shadow: inset 3px 0 0 var(--pio-orange);
+}
+
+/* Half of Infima's 2rem. The icon is smaller than its box now, so don't tile it */
+.menu__caret::before,
+.menu__link--sublist-caret::after {
+  background-repeat: no-repeat;
+  background-size: 1rem 1rem;
+}
+
+/* 25% smaller than Infima's 0.4em arrow, drawn with borders; `top` keeps its
+   center at the same height */
+.dropdown > .navbar__link::after {
+  border-width: 0.3em 0.3em 0;
+  top: calc(2px - 0.1em);
 }
 
 :focus-visible {
@@ -128,7 +147,7 @@
 }
 
 [data-theme='dark'] .footer--dark {
-  border-top: 1px solid var(--ifm-color-emphasis-200);
+  border-top: 1px solid var(--pio-border-color);
 }
 
 .footer__logo {
@@ -138,8 +157,8 @@
 .header-github-link::before {
   content: '';
   display: flex;
-  width: 24px;
-  height: 24px;
+  width: 20px;
+  height: 20px;
   background: var(--ifm-navbar-link-color);
   mask: url("data:image/svg+xml,%3Csvg viewBox='0 0 24 24' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12'/%3E%3C/svg%3E")
     no-repeat center / contain;
@@ -152,7 +171,7 @@
 }
 
 .header-github-stars {
-  font-size: 0.875rem;
+  font-size: 0.8125rem;
   font-weight: 600;
 }
 
