@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkplatformio_docs=self.webpackChunkplatformio_docs||[]).push([["16785"],{56535(s,e,c){c.d(e,{A:()=>l});var r=c(74848),a=c(41214),n=c(90040),i=c(69352);function l(s){return(0,r.jsxs)(r.Fragment,{children:[(0,r.jsxs)("div",{className:"search_u75z",children:[(0,r.jsx)(n.A,{}),(0,r.jsx)(i.A,{})]}),(0,r.jsx)(a.A,{...s})]})}}}]);
