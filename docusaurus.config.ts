@@ -266,7 +266,7 @@ const config: Config = {
           ],
         },
         {
-          title: 'PlatformIO Labs',
+          title: 'Company',
           items: [
             {label: 'About', href: 'https://piolabs.com'},
             {label: 'Blog', href: 'https://piolabs.com/blog/'},
