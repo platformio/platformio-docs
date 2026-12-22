@@ -6,7 +6,7 @@ description: "The Maxim 32 development platform for PlatformIO: configuration, f
 
 # Maxim 32
 
-**Registry:** [https://registry.platformio.org/platforms/platformio/maxim32](https://registry.platformio.org/platforms/platformio/maxim32)  
+**Registry:** [https://registry.piolabs.com/platforms/platformio/maxim32](https://registry.piolabs.com/platforms/platformio/maxim32)  
 **Configuration:** [platform](../../reference/platformio-ini/env/platform.md) = `platformio/maxim32`
 
 Maxim's microcontrollers provide low-power, efficient, and secure solutions for challenging embedded applications. Maxim's processors embed cutting-edge technologies to secure data and intellectual property, proven analog circuitry for real-world applications, and battery-conserving low power operation.
@@ -84,10 +84,10 @@ board = ...
 
 | Name | Description |
 |---|---|
-| [framework-mbed](https://registry.platformio.org/tools/platformio/framework-mbed) | Arm Mbed OS is a platform operating system designed for the internet of things |
-| [tool-jlink](https://registry.platformio.org/tools/platformio/tool-jlink) | Software and Documentation Pack for SEGGER J-Link debug probes |
-| [tool-pyocd](https://registry.platformio.org/tools/platformio/tool-pyocd) | Open source python library for programming and debugging ARM Cortex-M microcontrollers using CMSIS-DAP |
-| [toolchain-gccarmnoneeabi](https://registry.platformio.org/tools/platformio/toolchain-gccarmnoneeabi) | GNU toolchain for Arm Cortex-M and Cortex-R processors |
+| [framework-mbed](https://registry.piolabs.com/tools/platformio/framework-mbed) | Arm Mbed OS is a platform operating system designed for the internet of things |
+| [tool-jlink](https://registry.piolabs.com/tools/platformio/tool-jlink) | Software and Documentation Pack for SEGGER J-Link debug probes |
+| [tool-pyocd](https://registry.piolabs.com/tools/platformio/tool-pyocd) | Open source python library for programming and debugging ARM Cortex-M microcontrollers using CMSIS-DAP |
+| [toolchain-gccarmnoneeabi](https://registry.piolabs.com/tools/platformio/toolchain-gccarmnoneeabi) | GNU toolchain for Arm Cortex-M and Cortex-R processors |
 
 :::warning
 

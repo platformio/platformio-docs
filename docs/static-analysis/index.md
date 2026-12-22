@@ -60,7 +60,7 @@ one run.
 To use a specific version of a tool, set it with
 [`platform_packages`](../reference/platformio-ini/env/platform-packages.md).
 Available versions are listed in the
-[PlatformIO Registry](https://registry.platformio.org/):
+[PlatformIO Registry](https://registry.piolabs.com/):
 
 ```ini
 [env:myenv]

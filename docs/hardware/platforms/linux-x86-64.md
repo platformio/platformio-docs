@@ -6,7 +6,7 @@ description: "The Linux x86_64 development platform for PlatformIO: configuratio
 
 # Linux x86_64
 
-**Registry:** [https://registry.platformio.org/platforms/platformio/linux_x86_64](https://registry.platformio.org/platforms/platformio/linux_x86_64)  
+**Registry:** [https://registry.piolabs.com/platforms/platformio/linux_x86_64](https://registry.piolabs.com/platforms/platformio/linux_x86_64)  
 **Configuration:** [platform](../../reference/platformio-ini/env/platform.md) = `platformio/linux_x86_64`
 
 Linux x86_64 (64-bit) is a Unix-like and mostly POSIX-compliant computer operating system (OS) assembled under the model of free and open-source software development and distribution. Using host OS (Mac OS X or Linux 64-bit) you can build native application for Linux x86_64 platform.
@@ -47,4 +47,4 @@ platform = https://github.com/platformio/platform-linux_x86_64.git
 
 | Name | Description |
 |---|---|
-| [toolchain-gcclinux64](https://registry.platformio.org/tools/platformio/toolchain-gcclinux64) | GCC Toolchain for Linux x86_64 machines |
+| [toolchain-gcclinux64](https://registry.piolabs.com/tools/platformio/toolchain-gcclinux64) | GCC Toolchain for Linux x86_64 machines |

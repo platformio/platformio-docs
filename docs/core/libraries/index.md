@@ -9,7 +9,7 @@ PlatformIO manages the libraries your project uses: you declare them in
 environment, keeps them separate between projects, and finds the ones your
 code actually includes.
 
-Libraries can come from the [PlatformIO Registry](https://registry.platformio.org/),
+Libraries can come from the [PlatformIO Registry](https://registry.piolabs.com/),
 Git, Mercurial or Subversion repositories, archives, or local folders.
 
 | Guide | What it covers |

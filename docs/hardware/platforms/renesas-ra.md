@@ -6,7 +6,7 @@ description: "The Renesas RA development platform for PlatformIO: configuration,
 
 # Renesas RA
 
-**Registry:** [https://registry.platformio.org/platforms/platformio/renesas-ra](https://registry.platformio.org/platforms/platformio/renesas-ra)  
+**Registry:** [https://registry.piolabs.com/platforms/platformio/renesas-ra](https://registry.piolabs.com/platforms/platformio/renesas-ra)  
 **Configuration:** [platform](../../reference/platformio-ini/env/platform.md) = `platformio/renesas-ra`
 
 Renesas Advanced (RA) 32-bit microcontrollers with the Arm Cortex-M33, -M23 and -M4 processor cores deliver key advantages compared to competitive Arm Cortex-M MCUs by providing stronger embedded security, superior CoreMark performance and ultra-low power operation.
@@ -89,15 +89,15 @@ board = ...
 
 | Name | Description |
 |---|---|
-| [framework-arduinorenesas-portenta](https://registry.platformio.org/tools/platformio/framework-arduinorenesas-portenta) | Arduino Wiring-based Framework for Renesas MCUs (Portenta core) |
-| [framework-arduinorenesas-uno](https://registry.platformio.org/tools/platformio/framework-arduinorenesas-uno) | Arduino Wiring-based Framework for Renesas MCUs (UNOR4 core) |
-| [framework-cmsis-renesas](https://registry.platformio.org/tools/platformio/framework-cmsis-renesas) | Renesas FSP CMSIS module for Renesas RA MCU family |
-| [framework-renesas-fsp](https://registry.platformio.org/tools/platformio/framework-renesas-fsp) | The Renesas Flexible Software Package (FSP) is an enhanced software package designed to provide easy-to-use, scalable, high-quality software for embedded system designs using Renesas RA family of Arm Microcontrollers. |
-| [tool-bossac](https://registry.platformio.org/tools/platformio/tool-bossac) | Basic Open Source SAM-BA Application (BOSSA) |
-| [tool-dfuutil-arduino](https://registry.platformio.org/tools/platformio/tool-dfuutil-arduino) | Device Firmware Upgrade Utilities |
-| [tool-jlink](https://registry.platformio.org/tools/platformio/tool-jlink) | Software and Documentation Pack for SEGGER J-Link debug probes |
-| [tool-openocd](https://registry.platformio.org/tools/platformio/tool-openocd) | Open On-Chip Debugger. Free and Open On-Chip Debugging, In-System Programming and Boundary-Scan Testing |
-| [toolchain-gccarmnoneeabi](https://registry.platformio.org/tools/platformio/toolchain-gccarmnoneeabi) | GNU toolchain for Arm Cortex-M and Cortex-R processors |
+| [framework-arduinorenesas-portenta](https://registry.piolabs.com/tools/platformio/framework-arduinorenesas-portenta) | Arduino Wiring-based Framework for Renesas MCUs (Portenta core) |
+| [framework-arduinorenesas-uno](https://registry.piolabs.com/tools/platformio/framework-arduinorenesas-uno) | Arduino Wiring-based Framework for Renesas MCUs (UNOR4 core) |
+| [framework-cmsis-renesas](https://registry.piolabs.com/tools/platformio/framework-cmsis-renesas) | Renesas FSP CMSIS module for Renesas RA MCU family |
+| [framework-renesas-fsp](https://registry.piolabs.com/tools/platformio/framework-renesas-fsp) | The Renesas Flexible Software Package (FSP) is an enhanced software package designed to provide easy-to-use, scalable, high-quality software for embedded system designs using Renesas RA family of Arm Microcontrollers. |
+| [tool-bossac](https://registry.piolabs.com/tools/platformio/tool-bossac) | Basic Open Source SAM-BA Application (BOSSA) |
+| [tool-dfuutil-arduino](https://registry.piolabs.com/tools/platformio/tool-dfuutil-arduino) | Device Firmware Upgrade Utilities |
+| [tool-jlink](https://registry.piolabs.com/tools/platformio/tool-jlink) | Software and Documentation Pack for SEGGER J-Link debug probes |
+| [tool-openocd](https://registry.piolabs.com/tools/platformio/tool-openocd) | Open On-Chip Debugger. Free and Open On-Chip Debugging, In-System Programming and Boundary-Scan Testing |
+| [toolchain-gccarmnoneeabi](https://registry.piolabs.com/tools/platformio/toolchain-gccarmnoneeabi) | GNU toolchain for Arm Cortex-M and Cortex-R processors |
 
 :::warning
 

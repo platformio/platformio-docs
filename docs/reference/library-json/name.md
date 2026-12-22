@@ -6,5 +6,5 @@
 
 The name of the library. Choose a short, descriptive name; together with the
 owner, it identifies the library in the
-[PlatformIO Registry](https://registry.platformio.org). Simple names such as
+[PlatformIO Registry](https://registry.piolabs.com). Simple names such as
 `HelloWorld` or `hello-world` work best with tools and command lines.

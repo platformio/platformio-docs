@@ -14,7 +14,7 @@ Registry
 
 <dd>
 
-[https://registry.platformio.org/libraries/throwtheswitch/Unity](https://registry.platformio.org/libraries/throwtheswitch/Unity)
+[https://registry.piolabs.com/libraries/throwtheswitch/Unity](https://registry.piolabs.com/libraries/throwtheswitch/Unity)
 
 </dd>
 

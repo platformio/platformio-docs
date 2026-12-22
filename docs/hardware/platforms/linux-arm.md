@@ -6,7 +6,7 @@ description: "The Linux ARM development platform for PlatformIO: configuration, 
 
 # Linux ARM
 
-**Registry:** [https://registry.platformio.org/platforms/platformio/linux_arm](https://registry.platformio.org/platforms/platformio/linux_arm)  
+**Registry:** [https://registry.piolabs.com/platforms/platformio/linux_arm](https://registry.piolabs.com/platforms/platformio/linux_arm)  
 **Configuration:** [platform](../../reference/platformio-ini/env/platform.md) = `platformio/linux_arm`
 
 Linux ARM is a Unix-like and mostly POSIX-compliant computer operating system (OS) assembled under the model of free and open-source software development and distribution. Using host OS (Mac OS X, Linux ARM) you can build native application for Linux ARM platform.
@@ -48,8 +48,8 @@ platform = https://github.com/platformio/platform-linux_arm.git
 
 | Name | Description |
 |---|---|
-| [framework-wiringpi](https://registry.platformio.org/tools/platformio/framework-wiringpi) | WiringPi is a PIN based GPIO access library written in C for the BCM2835, BCM2836 and BCM2837 SoC devices used in all Raspberry Pi |
-| [toolchain-gccarmlinuxgnueabi](https://registry.platformio.org/tools/platformio/toolchain-gccarmlinuxgnueabi) | GCC Toolchain for Linux ARM GNU EABI |
+| [framework-wiringpi](https://registry.piolabs.com/tools/platformio/framework-wiringpi) | WiringPi is a PIN based GPIO access library written in C for the BCM2835, BCM2836 and BCM2837 SoC devices used in all Raspberry Pi |
+| [toolchain-gccarmlinuxgnueabi](https://registry.piolabs.com/tools/platformio/toolchain-gccarmlinuxgnueabi) | GCC Toolchain for Linux ARM GNU EABI |
 
 ## Frameworks
 

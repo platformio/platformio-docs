@@ -6,7 +6,7 @@ description: "The Silicon Labs EFM32 development platform for PlatformIO: config
 
 # Silicon Labs EFM32
 
-**Registry:** [https://registry.platformio.org/platforms/platformio/siliconlabsefm32](https://registry.platformio.org/platforms/platformio/siliconlabsefm32)  
+**Registry:** [https://registry.piolabs.com/platforms/platformio/siliconlabsefm32](https://registry.piolabs.com/platforms/platformio/siliconlabsefm32)  
 **Configuration:** [platform](../../reference/platformio-ini/env/platform.md) = `platformio/siliconlabsefm32`
 
 Silicon Labs EFM32 Gecko 32-bit microcontroller (MCU) family includes devices that offer flash memory configurations up to 256 kB, 32 kB of RAM and CPU speeds up to 48 MHz. Based on the powerful ARM Cortex-M core, the Gecko family features innovative low energy techniques, short wake-up time from energy saving modes and a wide selection of peripherals, making it ideal for battery operated applications and other systems requiring high performance and low-energy consumption.
@@ -80,14 +80,14 @@ board = ...
 
 | Name | Description |
 |---|---|
-| [framework-mbed](https://registry.platformio.org/tools/platformio/framework-mbed) | Arm Mbed OS is a platform operating system designed for the internet of things |
-| [framework-zephyr](https://registry.platformio.org/tools/platformio/framework-zephyr) | Zephyr is a new generation, scalable, optimized, secure RTOS for multiple hardware architectures |
-| [tool-cmake](https://registry.platformio.org/tools/platformio/tool-cmake) | CMake is an open-source, cross-platform family of tools designed to build, test and package software |
-| [tool-dtc](https://registry.platformio.org/tools/platformio/tool-dtc) | Device tree compiler |
-| [tool-gperf](https://registry.platformio.org/tools/platformio/tool-gperf) | GNU gperf is a perfect hash function generator |
-| [tool-jlink](https://registry.platformio.org/tools/platformio/tool-jlink) | Software and Documentation Pack for SEGGER J-Link debug probes |
-| [tool-ninja](https://registry.platformio.org/tools/platformio/tool-ninja) | Ninja is a small build system with a focus on speed |
-| [toolchain-gccarmnoneeabi](https://registry.platformio.org/tools/platformio/toolchain-gccarmnoneeabi) | GNU toolchain for Arm Cortex-M and Cortex-R processors |
+| [framework-mbed](https://registry.piolabs.com/tools/platformio/framework-mbed) | Arm Mbed OS is a platform operating system designed for the internet of things |
+| [framework-zephyr](https://registry.piolabs.com/tools/platformio/framework-zephyr) | Zephyr is a new generation, scalable, optimized, secure RTOS for multiple hardware architectures |
+| [tool-cmake](https://registry.piolabs.com/tools/platformio/tool-cmake) | CMake is an open-source, cross-platform family of tools designed to build, test and package software |
+| [tool-dtc](https://registry.piolabs.com/tools/platformio/tool-dtc) | Device tree compiler |
+| [tool-gperf](https://registry.piolabs.com/tools/platformio/tool-gperf) | GNU gperf is a perfect hash function generator |
+| [tool-jlink](https://registry.piolabs.com/tools/platformio/tool-jlink) | Software and Documentation Pack for SEGGER J-Link debug probes |
+| [tool-ninja](https://registry.piolabs.com/tools/platformio/tool-ninja) | Ninja is a small build system with a focus on speed |
+| [toolchain-gccarmnoneeabi](https://registry.piolabs.com/tools/platformio/toolchain-gccarmnoneeabi) | GNU toolchain for Arm Cortex-M and Cortex-R processors |
 
 :::warning
 

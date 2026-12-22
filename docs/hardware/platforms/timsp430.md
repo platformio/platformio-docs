@@ -6,7 +6,7 @@ description: "The TI MSP430 development platform for PlatformIO: configuration, 
 
 # TI MSP430
 
-**Registry:** [https://registry.platformio.org/platforms/platformio/timsp430](https://registry.platformio.org/platforms/platformio/timsp430)  
+**Registry:** [https://registry.piolabs.com/platforms/platformio/timsp430](https://registry.piolabs.com/platforms/platformio/timsp430)  
 **Configuration:** [platform](../../reference/platformio-ini/env/platform.md) = `platformio/timsp430`
 
 MSP430 microcontrollers (MCUs) from Texas Instruments (TI) are 16-bit, RISC-based, mixed-signal processors designed for ultra-low power. These MCUs offer the lowest power consumption and the perfect mix of integrated peripherals for thousands of applications.
@@ -86,10 +86,10 @@ board = ...
 
 | Name | Description |
 |---|---|
-| [framework-energiamsp430](https://registry.platformio.org/tools/platformio/framework-energiamsp430) | Energia Wiring-based Framework for Texas Instruments MSP430 microcontrollers |
-| [tool-dslite](https://registry.platformio.org/tools/platformio/tool-dslite) | Uniflash Standalone Flash Tool for TI Microcontrollers, Sitara Processors & SimpleLink devices |
-| [tool-mspdebug](https://registry.platformio.org/tools/platformio/tool-mspdebug) | MSPDebug is a free debugger for use with MSP430 MCUs |
-| [toolchain-timsp430](https://registry.platformio.org/tools/platformio/toolchain-timsp430) | A port of the GNU C Compiler (GCC) and GNU Binutils (as, ld) for the embedded processor MSP430 |
+| [framework-energiamsp430](https://registry.piolabs.com/tools/platformio/framework-energiamsp430) | Energia Wiring-based Framework for Texas Instruments MSP430 microcontrollers |
+| [tool-dslite](https://registry.piolabs.com/tools/platformio/tool-dslite) | Uniflash Standalone Flash Tool for TI Microcontrollers, Sitara Processors & SimpleLink devices |
+| [tool-mspdebug](https://registry.piolabs.com/tools/platformio/tool-mspdebug) | MSPDebug is a free debugger for use with MSP430 MCUs |
+| [toolchain-timsp430](https://registry.piolabs.com/tools/platformio/toolchain-timsp430) | A port of the GNU C Compiler (GCC) and GNU Binutils (as, ld) for the embedded processor MSP430 |
 
 :::warning
 

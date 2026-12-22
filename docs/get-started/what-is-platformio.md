@@ -38,7 +38,7 @@ same way on every machine.
 | [PlatformIO Core (CLI)](../core/index.md) | The command-line tool (`pio`) and build system. Everything else is built on it. |
 | [PlatformIO IDE](../ide/index.md) | The extension for Visual Studio Code that adds a toolbar, project wizard, debugger and terminal on top of PlatformIO Core. |
 | [PlatformIO Home](../ide/platformio-home.md) | A browser-based UI for projects, libraries, platforms, boards and devices. |
-| [PlatformIO Registry](https://registry.platformio.org) | The package registry for development platforms, toolchains and libraries. |
+| [PlatformIO Registry](https://registry.piolabs.com) | The package registry for development platforms, toolchains and libraries. |
 
 PlatformIO Core is free, open source and permissively licensed (Apache 2.0).
 

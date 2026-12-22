@@ -10,7 +10,7 @@ SimAVR does not work on Windows for the Unit Testing due to [issue #489](https:/
 
 ## Configuration {#configuration}
 
-Integration of the SimAVR simulator requires adding the [platformio/tool-simavr](https://registry.platformio.org/tools/platformio/tool-simavr) package to the [platform_packages](../../reference/platformio-ini/env/platform-packages.md) option in your [`platformio.ini`](../../reference/platformio-ini/index.md), setting [test_speed](../../reference/platformio-ini/env/test-speed.md) to the `9600`, and overriding  [test_testing_command](../../reference/platformio-ini/env/test-testing-command.md).
+Integration of the SimAVR simulator requires adding the [platformio/tool-simavr](https://registry.piolabs.com/tools/platformio/tool-simavr) package to the [platform_packages](../../reference/platformio-ini/env/platform-packages.md) option in your [`platformio.ini`](../../reference/platformio-ini/index.md), setting [test_speed](../../reference/platformio-ini/env/test-speed.md) to the `9600`, and overriding  [test_testing_command](../../reference/platformio-ini/env/test-testing-command.md).
 
 See the example of `platformio.ini` for the [Arduino Uno](/hardware/boards/atmelavr/uno) board from [Atmel AVR](/hardware/platforms/atmelavr):
 

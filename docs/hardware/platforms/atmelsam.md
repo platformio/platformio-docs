@@ -6,7 +6,7 @@ description: "The Atmel SAM development platform for PlatformIO: configuration, 
 
 # Atmel SAM
 
-**Registry:** [https://registry.platformio.org/platforms/platformio/atmelsam](https://registry.platformio.org/platforms/platformio/atmelsam)  
+**Registry:** [https://registry.piolabs.com/platforms/platformio/atmelsam](https://registry.piolabs.com/platforms/platformio/atmelsam)  
 **Configuration:** [platform](../../reference/platformio-ini/env/platform.md) = `platformio/atmelsam`
 
 Atmel | SMART offers Flash- based ARM products based on the ARM Cortex-M0+, Cortex-M3 and Cortex-M4 architectures, ranging from 8KB to 2MB of Flash including a rich peripheral and feature mix.
@@ -164,27 +164,27 @@ board = ...
 
 | Name | Description |
 |---|---|
-| [framework-arduino-sam](https://registry.platformio.org/tools/platformio/framework-arduino-sam) | The official Arduino Wiring-based Framework for ATSAM3 microcontrollers |
-| [framework-arduino-samd](https://registry.platformio.org/tools/platformio/framework-arduino-samd) | The official Arduino Wiring-based Framework for Microchip SAM D microcontrollers |
-| [framework-arduino-samd-adafruit](https://registry.platformio.org/tools/platformio/framework-arduino-samd-adafruit) | Arduino Wiring-based Framework for Microchip SAM D microcontrollers (Adafruit SAMD Core) |
-| [framework-arduino-samd-moteino](https://registry.platformio.org/tools/platformio/framework-arduino-samd-moteino) | Arduino Wiring-based Framework for Microchip SAM D microcontrollers (Moteino SAMD Core) |
-| [framework-arduino-samd-reprap](https://registry.platformio.org/tools/platformio/framework-arduino-samd-reprap) | Arduino Wiring-based Framework for Microchip SAM D microcontrollers (RepRap SAMD Core) |
-| [framework-arduino-samd-seeed](https://registry.platformio.org/tools/platformio/framework-arduino-samd-seeed) | Arduino Wiring-based Framework for Microchip SAM D microcontrollers (Seeed SAMD Core) |
-| [framework-arduino-samd-sodaq](https://registry.platformio.org/tools/platformio/framework-arduino-samd-sodaq) | Arduino Wiring-based Framework for Microchip SAM D microcontrollers (SODAQ SAMD Core) |
-| [framework-arduino-samd-sparkfun](https://registry.platformio.org/tools/platformio/framework-arduino-samd-sparkfun) | Arduino Wiring-based Framework for Microchip SAM D microcontrollers (SparkFun SAMD Core) |
-| [framework-arduino-samd-tuino0](https://registry.platformio.org/tools/platformio/framework-arduino-samd-tuino0) | Arduino Wiring-based Framework for Microchip SAM D microcontrollers (Tuino0 SAMD Core) |
-| [framework-cmsis](https://registry.platformio.org/tools/platformio/framework-cmsis) | Vendor-independent hardware abstraction layer for the Cortex-M processor series |
-| [framework-cmsis-atmel](https://registry.platformio.org/tools/platformio/framework-cmsis-atmel) | Atmel Smart ARM devices CMSIS module |
-| [framework-zephyr](https://registry.platformio.org/tools/platformio/framework-zephyr) | Zephyr is a new generation, scalable, optimized, secure RTOS for multiple hardware architectures |
-| [tool-avrdude](https://registry.platformio.org/tools/platformio/tool-avrdude) | AVRDUDE is a utility to download/upload/manipulate the ROM and EEPROM contents of AVR microcontrollers |
-| [tool-bossac](https://registry.platformio.org/tools/platformio/tool-bossac) | Basic Open Source SAM-BA Application (BOSSA) |
-| [tool-cmake](https://registry.platformio.org/tools/platformio/tool-cmake) | CMake is an open-source, cross-platform family of tools designed to build, test and package software |
-| [tool-dtc](https://registry.platformio.org/tools/platformio/tool-dtc) | Device tree compiler |
-| [tool-gperf](https://registry.platformio.org/tools/platformio/tool-gperf) | GNU gperf is a perfect hash function generator |
-| [tool-jlink](https://registry.platformio.org/tools/platformio/tool-jlink) | Software and Documentation Pack for SEGGER J-Link debug probes |
-| [tool-ninja](https://registry.platformio.org/tools/platformio/tool-ninja) | Ninja is a small build system with a focus on speed |
-| [tool-openocd](https://registry.platformio.org/tools/platformio/tool-openocd) | Open On-Chip Debugger. Free and Open On-Chip Debugging, In-System Programming and Boundary-Scan Testing |
-| [toolchain-gccarmnoneeabi](https://registry.platformio.org/tools/platformio/toolchain-gccarmnoneeabi) | GNU toolchain for Arm Cortex-M and Cortex-R processors |
+| [framework-arduino-sam](https://registry.piolabs.com/tools/platformio/framework-arduino-sam) | The official Arduino Wiring-based Framework for ATSAM3 microcontrollers |
+| [framework-arduino-samd](https://registry.piolabs.com/tools/platformio/framework-arduino-samd) | The official Arduino Wiring-based Framework for Microchip SAM D microcontrollers |
+| [framework-arduino-samd-adafruit](https://registry.piolabs.com/tools/platformio/framework-arduino-samd-adafruit) | Arduino Wiring-based Framework for Microchip SAM D microcontrollers (Adafruit SAMD Core) |
+| [framework-arduino-samd-moteino](https://registry.piolabs.com/tools/platformio/framework-arduino-samd-moteino) | Arduino Wiring-based Framework for Microchip SAM D microcontrollers (Moteino SAMD Core) |
+| [framework-arduino-samd-reprap](https://registry.piolabs.com/tools/platformio/framework-arduino-samd-reprap) | Arduino Wiring-based Framework for Microchip SAM D microcontrollers (RepRap SAMD Core) |
+| [framework-arduino-samd-seeed](https://registry.piolabs.com/tools/platformio/framework-arduino-samd-seeed) | Arduino Wiring-based Framework for Microchip SAM D microcontrollers (Seeed SAMD Core) |
+| [framework-arduino-samd-sodaq](https://registry.piolabs.com/tools/platformio/framework-arduino-samd-sodaq) | Arduino Wiring-based Framework for Microchip SAM D microcontrollers (SODAQ SAMD Core) |
+| [framework-arduino-samd-sparkfun](https://registry.piolabs.com/tools/platformio/framework-arduino-samd-sparkfun) | Arduino Wiring-based Framework for Microchip SAM D microcontrollers (SparkFun SAMD Core) |
+| [framework-arduino-samd-tuino0](https://registry.piolabs.com/tools/platformio/framework-arduino-samd-tuino0) | Arduino Wiring-based Framework for Microchip SAM D microcontrollers (Tuino0 SAMD Core) |
+| [framework-cmsis](https://registry.piolabs.com/tools/platformio/framework-cmsis) | Vendor-independent hardware abstraction layer for the Cortex-M processor series |
+| [framework-cmsis-atmel](https://registry.piolabs.com/tools/platformio/framework-cmsis-atmel) | Atmel Smart ARM devices CMSIS module |
+| [framework-zephyr](https://registry.piolabs.com/tools/platformio/framework-zephyr) | Zephyr is a new generation, scalable, optimized, secure RTOS for multiple hardware architectures |
+| [tool-avrdude](https://registry.piolabs.com/tools/platformio/tool-avrdude) | AVRDUDE is a utility to download/upload/manipulate the ROM and EEPROM contents of AVR microcontrollers |
+| [tool-bossac](https://registry.piolabs.com/tools/platformio/tool-bossac) | Basic Open Source SAM-BA Application (BOSSA) |
+| [tool-cmake](https://registry.piolabs.com/tools/platformio/tool-cmake) | CMake is an open-source, cross-platform family of tools designed to build, test and package software |
+| [tool-dtc](https://registry.piolabs.com/tools/platformio/tool-dtc) | Device tree compiler |
+| [tool-gperf](https://registry.piolabs.com/tools/platformio/tool-gperf) | GNU gperf is a perfect hash function generator |
+| [tool-jlink](https://registry.piolabs.com/tools/platformio/tool-jlink) | Software and Documentation Pack for SEGGER J-Link debug probes |
+| [tool-ninja](https://registry.piolabs.com/tools/platformio/tool-ninja) | Ninja is a small build system with a focus on speed |
+| [tool-openocd](https://registry.piolabs.com/tools/platformio/tool-openocd) | Open On-Chip Debugger. Free and Open On-Chip Debugging, In-System Programming and Boundary-Scan Testing |
+| [toolchain-gccarmnoneeabi](https://registry.piolabs.com/tools/platformio/toolchain-gccarmnoneeabi) | GNU toolchain for Arm Cortex-M and Cortex-R processors |
 
 :::warning
 

@@ -6,7 +6,7 @@ description: "The Shakti development platform for PlatformIO: configuration, fra
 
 # Shakti
 
-**Registry:** [https://registry.platformio.org/platforms/platformio/shakti](https://registry.platformio.org/platforms/platformio/shakti)  
+**Registry:** [https://registry.piolabs.com/platforms/platformio/shakti](https://registry.piolabs.com/platforms/platformio/shakti)  
 **Configuration:** [platform](../../reference/platformio-ini/env/platform.md) = `platformio/shakti`
 
 Shakti is an open-source initiative by the RISE group at IIT-Madras, which is not only building open source, production grade processors, but also associated components like interconnect fabrics, verification tools, storage controllers, peripheral IPs and SOC tools.
@@ -79,11 +79,11 @@ board = ...
 
 | Name | Description |
 |---|---|
-| [framework-shakti-sdk](https://registry.platformio.org/tools/platformio/framework-shakti-sdk) | A software development kit for developing applications on Shakti class of processors |
-| [tool-jlink](https://registry.platformio.org/tools/platformio/tool-jlink) | Software and Documentation Pack for SEGGER J-Link debug probes |
-| [tool-openocd-riscv](https://registry.platformio.org/tools/platformio/tool-openocd-riscv) | Fork of Open On-Chip Debugger that has RISC-V support |
-| [tool-qemu-riscv](https://registry.platformio.org/tools/platformio/tool-qemu-riscv) | QEMU is a generic and open source machine emulator and virtualizer |
-| [toolchain-riscv](https://registry.platformio.org/tools/platformio/toolchain-riscv) | GNU toolchain for RISC-V, including GCC |
+| [framework-shakti-sdk](https://registry.piolabs.com/tools/platformio/framework-shakti-sdk) | A software development kit for developing applications on Shakti class of processors |
+| [tool-jlink](https://registry.piolabs.com/tools/platformio/tool-jlink) | Software and Documentation Pack for SEGGER J-Link debug probes |
+| [tool-openocd-riscv](https://registry.piolabs.com/tools/platformio/tool-openocd-riscv) | Fork of Open On-Chip Debugger that has RISC-V support |
+| [tool-qemu-riscv](https://registry.piolabs.com/tools/platformio/tool-qemu-riscv) | QEMU is a generic and open source machine emulator and virtualizer |
+| [toolchain-riscv](https://registry.piolabs.com/tools/platformio/toolchain-riscv) | GNU toolchain for RISC-V, including GCC |
 
 :::warning
 

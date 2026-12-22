@@ -6,7 +6,7 @@ description: "The NXP i.MX RT development platform for PlatformIO: configuration
 
 # NXP i.MX RT
 
-**Registry:** [https://registry.platformio.org/platforms/platformio/nxpimxrt](https://registry.platformio.org/platforms/platformio/nxpimxrt)  
+**Registry:** [https://registry.piolabs.com/platforms/platformio/nxpimxrt](https://registry.piolabs.com/platforms/platformio/nxpimxrt)  
 **Configuration:** [platform](../../reference/platformio-ini/env/platform.md) = `platformio/nxpimxrt`
 
 The i.MX RT series of crossover processors features the Arm Cortex-M core, real-time functionality and MCU usability at a cost-effective price.
@@ -81,16 +81,16 @@ board = ...
 
 | Name | Description |
 |---|---|
-| [framework-mbed](https://registry.platformio.org/tools/platformio/framework-mbed) | Arm Mbed OS is a platform operating system designed for the internet of things |
-| [framework-zephyr](https://registry.platformio.org/tools/platformio/framework-zephyr) | Zephyr is a new generation, scalable, optimized, secure RTOS for multiple hardware architectures |
-| [tool-cmake](https://registry.platformio.org/tools/platformio/tool-cmake) | CMake is an open-source, cross-platform family of tools designed to build, test and package software |
-| [tool-dtc](https://registry.platformio.org/tools/platformio/tool-dtc) | Device tree compiler |
-| [tool-gperf](https://registry.platformio.org/tools/platformio/tool-gperf) | GNU gperf is a perfect hash function generator |
-| [tool-jlink](https://registry.platformio.org/tools/platformio/tool-jlink) | Software and Documentation Pack for SEGGER J-Link debug probes |
-| [tool-ninja](https://registry.platformio.org/tools/platformio/tool-ninja) | Ninja is a small build system with a focus on speed |
-| [tool-openocd](https://registry.platformio.org/tools/platformio/tool-openocd) | Open On-Chip Debugger. Free and Open On-Chip Debugging, In-System Programming and Boundary-Scan Testing |
-| [tool-pyocd](https://registry.platformio.org/tools/platformio/tool-pyocd) | Open source python library for programming and debugging ARM Cortex-M microcontrollers using CMSIS-DAP |
-| [toolchain-gccarmnoneeabi](https://registry.platformio.org/tools/platformio/toolchain-gccarmnoneeabi) | GNU toolchain for Arm Cortex-M and Cortex-R processors |
+| [framework-mbed](https://registry.piolabs.com/tools/platformio/framework-mbed) | Arm Mbed OS is a platform operating system designed for the internet of things |
+| [framework-zephyr](https://registry.piolabs.com/tools/platformio/framework-zephyr) | Zephyr is a new generation, scalable, optimized, secure RTOS for multiple hardware architectures |
+| [tool-cmake](https://registry.piolabs.com/tools/platformio/tool-cmake) | CMake is an open-source, cross-platform family of tools designed to build, test and package software |
+| [tool-dtc](https://registry.piolabs.com/tools/platformio/tool-dtc) | Device tree compiler |
+| [tool-gperf](https://registry.piolabs.com/tools/platformio/tool-gperf) | GNU gperf is a perfect hash function generator |
+| [tool-jlink](https://registry.piolabs.com/tools/platformio/tool-jlink) | Software and Documentation Pack for SEGGER J-Link debug probes |
+| [tool-ninja](https://registry.piolabs.com/tools/platformio/tool-ninja) | Ninja is a small build system with a focus on speed |
+| [tool-openocd](https://registry.piolabs.com/tools/platformio/tool-openocd) | Open On-Chip Debugger. Free and Open On-Chip Debugging, In-System Programming and Boundary-Scan Testing |
+| [tool-pyocd](https://registry.piolabs.com/tools/platformio/tool-pyocd) | Open source python library for programming and debugging ARM Cortex-M microcontrollers using CMSIS-DAP |
+| [toolchain-gccarmnoneeabi](https://registry.piolabs.com/tools/platformio/toolchain-gccarmnoneeabi) | GNU toolchain for Arm Cortex-M and Cortex-R processors |
 
 :::warning
 

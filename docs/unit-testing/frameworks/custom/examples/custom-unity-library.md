@@ -6,7 +6,7 @@ The example below allows you to use PlatformIO's [Unity](../../unity.md) Test Ru
 
 ## Project example {#project-example}
 
-We have a project based on Arduino Mbed-core that ships with a custom prebuilt "libunity.a". Let's leverage from the existing [Unity](../../unity.md) Test Runner and disable the default [throwtheswitch/Unity](https://registry.platformio.org/libraries/throwtheswitch/Unity) package.
+We have a project based on Arduino Mbed-core that ships with a custom prebuilt "libunity.a". Let's leverage from the existing [Unity](../../unity.md) Test Runner and disable the default [throwtheswitch/Unity](https://registry.piolabs.com/libraries/throwtheswitch/Unity) package.
 
 ### Structure {#structure}
 

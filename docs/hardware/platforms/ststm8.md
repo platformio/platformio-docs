@@ -6,7 +6,7 @@ description: "The ST STM8 development platform for PlatformIO: configuration, fr
 
 # ST STM8
 
-**Registry:** [https://registry.platformio.org/platforms/platformio/ststm8](https://registry.platformio.org/platforms/platformio/ststm8)  
+**Registry:** [https://registry.piolabs.com/platforms/platformio/ststm8](https://registry.piolabs.com/platforms/platformio/ststm8)  
 **Configuration:** [platform](../../reference/platformio-ini/env/platform.md) = `platformio/ststm8`
 
 The STM8 is an 8-bit microcontroller family by STMicroelectronics an extended variant of the ST7 microcontroller architecture. STM8 microcontrollers are particularly low cost for a full-featured 8-bit microcontroller.
@@ -93,13 +93,13 @@ board = ...
 
 | Name | Description |
 |---|---|
-| [framework-arduinoststm8](https://registry.platformio.org/tools/platformio/framework-arduinoststm8) | An Arduino-like programming API for the STM8 microcontrollers |
-| [framework-ststm8spl](https://registry.platformio.org/tools/platformio/framework-ststm8spl) | Standard peripheral library for ST STM8S/A microcontrollers |
-| [tool-openocd](https://registry.platformio.org/tools/platformio/tool-openocd) | Open On-Chip Debugger. Free and Open On-Chip Debugging, In-System Programming and Boundary-Scan Testing |
-| [tool-stm8binutils](https://registry.platformio.org/tools/platformio/tool-stm8binutils) | STM8 toolchain with GDB debugger |
-| [tool-stm8flash](https://registry.platformio.org/tools/platformio/tool-stm8flash) | stm8flash is an application for programing stm8 devices with SWIM/stlinkv(1,2). |
-| [tool-stm8gal](https://registry.platformio.org/tools/platformio/tool-stm8gal) | stm8gal is an application for programming or reading out STM8 memory using the built-in ROM bootloader (BSL) via UART or SPI interface |
-| [toolchain-sdcc](https://registry.platformio.org/tools/platformio/toolchain-sdcc) | Small Device C compiler suite |
+| [framework-arduinoststm8](https://registry.piolabs.com/tools/platformio/framework-arduinoststm8) | An Arduino-like programming API for the STM8 microcontrollers |
+| [framework-ststm8spl](https://registry.piolabs.com/tools/platformio/framework-ststm8spl) | Standard peripheral library for ST STM8S/A microcontrollers |
+| [tool-openocd](https://registry.piolabs.com/tools/platformio/tool-openocd) | Open On-Chip Debugger. Free and Open On-Chip Debugging, In-System Programming and Boundary-Scan Testing |
+| [tool-stm8binutils](https://registry.piolabs.com/tools/platformio/tool-stm8binutils) | STM8 toolchain with GDB debugger |
+| [tool-stm8flash](https://registry.piolabs.com/tools/platformio/tool-stm8flash) | stm8flash is an application for programing stm8 devices with SWIM/stlinkv(1,2). |
+| [tool-stm8gal](https://registry.piolabs.com/tools/platformio/tool-stm8gal) | stm8gal is an application for programming or reading out STM8 memory using the built-in ROM bootloader (BSL) via UART or SPI interface |
+| [toolchain-sdcc](https://registry.piolabs.com/tools/platformio/toolchain-sdcc) | Small Device C compiler suite |
 
 :::warning
 

@@ -11,7 +11,7 @@ A list of dependent libraries that will be automatically installed.
 
 Allowed requirements for dependent library:
 
-- `owner` | Type: `String` – an owner name (username) from the [PlatformIO Registry](https://registry.platformio.org)
+- `owner` | Type: `String` – an owner name (username) from the [PlatformIO Registry](https://registry.piolabs.com)
 - `name` | Type: `String` – library name
 - `version` | Type: `String` – [Version Requirements](../cli/pio-pkg/install.md#cmd-pkg-install-requirements) or [Package Specifications](../cli/pio-pkg/install.md#cmd-pkg-install-specifications)
 - `frameworks` | Type: `String` or `Array` – project compatible [Frameworks](../../hardware/frameworks/index.md)

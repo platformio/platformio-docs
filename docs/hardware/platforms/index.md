@@ -20,7 +20,7 @@ hosts such as the Raspberry Pi.
 For an architecture that is not listed, you can create a
 [custom development platform](../../core/custom-platforms-and-boards/creating-platform.md).
 All published platforms, including community ones, are in the
-[PlatformIO Registry](https://registry.platformio.org/search?t=platform).
+[PlatformIO Registry](https://registry.piolabs.com/search?t=platform).
 
 ## Embedded {#embedded}
 

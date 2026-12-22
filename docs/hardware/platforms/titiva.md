@@ -6,7 +6,7 @@ description: "The TI TIVA development platform for PlatformIO: configuration, fr
 
 # TI TIVA
 
-**Registry:** [https://registry.platformio.org/platforms/platformio/titiva](https://registry.platformio.org/platforms/platformio/titiva)  
+**Registry:** [https://registry.piolabs.com/platforms/platformio/titiva](https://registry.piolabs.com/platforms/platformio/titiva)  
 **Configuration:** [platform](../../reference/platformio-ini/env/platform.md) = `platformio/titiva`
 
 Texas Instruments TM4C12x MCUs offer the industrys most popular ARM Cortex-M4 core with scalable memory and package options, unparalleled connectivity peripherals, advanced application functions, industry-leading analog integration, and extensive software solutions.
@@ -78,10 +78,10 @@ board = ...
 
 | Name | Description |
 |---|---|
-| [framework-energiativa](https://registry.platformio.org/tools/platformio/framework-energiativa) | Energia Wiring-based Framework for Texas Instruments TIVA C Series |
-| [framework-libopencm3](https://registry.platformio.org/tools/platformio/framework-libopencm3) | The libopencm3 project aims to create an open-source firmware library for various ARM Cortex-M microcontrollers. |
-| [tool-openocd](https://registry.platformio.org/tools/platformio/tool-openocd) | Open On-Chip Debugger. Free and Open On-Chip Debugging, In-System Programming and Boundary-Scan Testing |
-| [toolchain-gccarmnoneeabi](https://registry.platformio.org/tools/platformio/toolchain-gccarmnoneeabi) | GNU toolchain for Arm Cortex-M and Cortex-R processors |
+| [framework-energiativa](https://registry.piolabs.com/tools/platformio/framework-energiativa) | Energia Wiring-based Framework for Texas Instruments TIVA C Series |
+| [framework-libopencm3](https://registry.piolabs.com/tools/platformio/framework-libopencm3) | The libopencm3 project aims to create an open-source firmware library for various ARM Cortex-M microcontrollers. |
+| [tool-openocd](https://registry.piolabs.com/tools/platformio/tool-openocd) | Open On-Chip Debugger. Free and Open On-Chip Debugging, In-System Programming and Boundary-Scan Testing |
+| [toolchain-gccarmnoneeabi](https://registry.piolabs.com/tools/platformio/toolchain-gccarmnoneeabi) | GNU toolchain for Arm Cortex-M and Cortex-R processors |
 
 :::warning
 

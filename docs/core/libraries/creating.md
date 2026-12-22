@@ -38,5 +38,5 @@ publishing and unpublishing.
 
 ## Examples {#examples}
 
-Browse the libraries in the [PlatformIO Registry](https://registry.platformio.org/search?t=library)
+Browse the libraries in the [PlatformIO Registry](https://registry.piolabs.com/search?t=library)
 to see how others structure them.

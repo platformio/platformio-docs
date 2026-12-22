@@ -4,7 +4,7 @@ description: "The PlatformIO Registry stores libraries, development platforms an
 
 # PlatformIO Registry
 
-The [PlatformIO Registry](https://registry.platformio.org) is the package
+The [PlatformIO Registry](https://registry.piolabs.com) is the package
 registry of PlatformIO. It stores the packages that PlatformIO installs for a
 project: libraries, development platforms and tools such as toolchains,
 debug servers and simulators.

@@ -11,7 +11,7 @@ a library in one project cannot break another.
 
 ## Find libraries {#library-registry}
 
-Search the [PlatformIO Registry](https://registry.platformio.org), the library
+Search the [PlatformIO Registry](https://registry.piolabs.com), the library
 manager in [PlatformIO Home](../../ide/platformio-home.md), or use
 [`pio pkg search`](../../reference/cli/pio-pkg/search.md):
 
