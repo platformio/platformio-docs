@@ -86,6 +86,7 @@
 
 .navbar__brand {
   flex-shrink: 0;
+  margin-right: 0.25rem;
 }
 
 /* Narrow desktop: tighter item spacing keeps the logo, the theme switch and
@@ -94,10 +95,6 @@
   .navbar {
     --ifm-navbar-item-padding-horizontal: 0.45rem;
   }
-}
-
-.navbar__logo {
-  height: 1.75rem;
 }
 
 .navbar__link--active {
