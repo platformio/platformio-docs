@@ -5,7 +5,7 @@ description: "Write a package manifest, pack and publish a package to the Platfo
 # Publish packages
 
 Publish a library, a development platform or a tool to the
-[PlatformIO Registry](https://registry.platformio.org) so that others can
+[PlatformIO Registry](https://registry.piolabs.com) so that others can
 install it by name. You need a [PlatformIO Account](../account/index.md).
 
 ## Manifest {#manifest}

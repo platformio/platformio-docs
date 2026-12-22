@@ -225,7 +225,7 @@ The tests below check the Arduino `String` class:
 ## Control the LED over Bluetooth LE {#adding-bluetooth-le-features}
 
 1. Bluetooth LE on the nRF52 needs a SoftDevice (Nordic's Bluetooth stack)
-   and the [BLEPeripheral](https://registry.platformio.org/libraries/sandeepmistry/BLEPeripheral)
+   and the [BLEPeripheral](https://registry.piolabs.com/libraries/sandeepmistry/BLEPeripheral)
    library. Select the S132 SoftDevice with
    [`build_flags`](../../../reference/platformio-ini/env/build-flags.md) and
    add the library with

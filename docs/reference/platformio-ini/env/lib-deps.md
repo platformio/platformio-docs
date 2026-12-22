@@ -18,7 +18,7 @@ Specify project dependencies using [Package Specifications](../../cli/pio-pkg/in
 
 If you have multiple build environments that depend on the same libraries, you can use [Section \[env\]](./index.md) or [Interpolation of Values](../interpolation.md) to use the common configuration.
 
-Check the [PlatformIO Registry](https://registry.platformio.org) for the available libraries and the installation instructions.
+Check the [PlatformIO Registry](https://registry.piolabs.com) for the available libraries and the installation instructions.
 
 ## Example
 

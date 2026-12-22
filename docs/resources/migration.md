@@ -29,7 +29,7 @@ Please read [PlatformIO 6.0 Release Notes](./changelog.mdx#release-notes-6) befo
 3. Ensure that project dependencies are declared using the [platform](../reference/platformio-ini/env/platform.md), [platform_packages](../reference/platformio-ini/env/platform-packages.md), and [lib_deps](../reference/platformio-ini/env/lib-deps.md) options in ["platformio.ini" (Project Configuration File)](../reference/platformio-ini/index.md):
 
    1. meet the updated [Package Specifications](../reference/cli/pio-pkg/install.md#cmd-pkg-install-specifications)
-   2. use recommended Semantic [Version Requirements](../reference/cli/pio-pkg/install.md#cmd-pkg-install-requirements) (check [PlatformIO Registry](https://registry.platformio.org) for the available package versions)
+   2. use recommended Semantic [Version Requirements](../reference/cli/pio-pkg/install.md#cmd-pkg-install-requirements) (check [PlatformIO Registry](https://registry.piolabs.com) for the available package versions)
 
    **Bad practice** (not recommended)
 
@@ -106,7 +106,7 @@ The notable addition is the [pio pkg outdated](../reference/cli/pio-pkg/outdated
 
 #### Run package command {#run-package-command}
 
-[PlatformIO Registry](https://registry.platformio.org) contains a rich set of popular toolchains and other useful tools. The [pio pkg exec](../reference/cli/pio-pkg/exec.md) command allows you to run an arbitrary command from the specified package. If you specify package requirements using the [`pio pkg exec --package`](../reference/cli/pio-pkg/exec.md#cmdoption-pio-pkg-exec-p) option, PlatformIO will ensure that the package is installed before running any command.
+[PlatformIO Registry](https://registry.piolabs.com) contains a rich set of popular toolchains and other useful tools. The [pio pkg exec](../reference/cli/pio-pkg/exec.md) command allows you to run an arbitrary command from the specified package. If you specify package requirements using the [`pio pkg exec --package`](../reference/cli/pio-pkg/exec.md#cmdoption-pio-pkg-exec-p) option, PlatformIO will ensure that the package is installed before running any command.
 
 Practical use cases include running debugging servers, uploaders or special tools from a toolchain. A few examples of how to leverage the new [pio pkg exec](../reference/cli/pio-pkg/exec.md) command:
 
@@ -189,7 +189,7 @@ test_testing_command =
 
 Thanks to your feedback, we finally removed automatic updates of global libraries and development platforms. Please use [pio pkg outdated](../reference/cli/pio-pkg/outdated.md) to check for outdated project packages and list version information for all dependencies.
 
-The [pio pkg update](../reference/cli/pio-pkg/update.md) is intended to update the project dependencies, custom packages from the [PlatformIO Registry](https://registry.platformio.org), or external sources.
+The [pio pkg update](../reference/cli/pio-pkg/update.md) is intended to update the project dependencies, custom packages from the [PlatformIO Registry](https://registry.piolabs.com), or external sources.
 
 ### Command Line Interface {#command-line-interface}
 

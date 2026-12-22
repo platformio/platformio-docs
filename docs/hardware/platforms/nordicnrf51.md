@@ -6,7 +6,7 @@ description: "The Nordic nRF51 development platform for PlatformIO: configuratio
 
 # Nordic nRF51
 
-**Registry:** [https://registry.platformio.org/platforms/platformio/nordicnrf51](https://registry.platformio.org/platforms/platformio/nordicnrf51)  
+**Registry:** [https://registry.piolabs.com/platforms/platformio/nordicnrf51](https://registry.piolabs.com/platforms/platformio/nordicnrf51)  
 **Configuration:** [platform](../../reference/platformio-ini/env/platform.md) = `platformio/nordicnrf51`
 
 The Nordic nRF51 Series is a family of highly flexible, multi-protocol, system-on-chip (SoC) devices for ultra-low power wireless applications. nRF51 Series devices support a range of protocol stacks including Bluetooth Smart (previously called Bluetooth low energy), ANT and proprietary 2.4GHz protocols such as Gazell.
@@ -96,17 +96,17 @@ board = ...
 
 | Name | Description |
 |---|---|
-| [framework-arduinonordicnrf5](https://registry.platformio.org/tools/platformio/framework-arduinonordicnrf5) | Arduino Wiring-based Framework for Nordic Semiconductor nRF5 based boards |
-| [framework-zephyr](https://registry.platformio.org/tools/platformio/framework-zephyr) | Zephyr is a new generation, scalable, optimized, secure RTOS for multiple hardware architectures |
-| [tool-cmake](https://registry.platformio.org/tools/platformio/tool-cmake) | CMake is an open-source, cross-platform family of tools designed to build, test and package software |
-| [tool-dtc](https://registry.platformio.org/tools/platformio/tool-dtc) | Device tree compiler |
-| [tool-gperf](https://registry.platformio.org/tools/platformio/tool-gperf) | GNU gperf is a perfect hash function generator |
-| [tool-jlink](https://registry.platformio.org/tools/platformio/tool-jlink) | Software and Documentation Pack for SEGGER J-Link debug probes |
-| [tool-ninja](https://registry.platformio.org/tools/platformio/tool-ninja) | Ninja is a small build system with a focus on speed |
-| [tool-nrfjprog](https://registry.platformio.org/tools/platformio/tool-nrfjprog) | nRFx command line tools |
-| [tool-openocd](https://registry.platformio.org/tools/platformio/tool-openocd) | Open On-Chip Debugger. Free and Open On-Chip Debugging, In-System Programming and Boundary-Scan Testing |
-| [tool-sreccat](https://registry.platformio.org/tools/platformio/tool-sreccat) | Collection of powerful tools for manipulating EPROM load files |
-| [toolchain-gccarmnoneeabi](https://registry.platformio.org/tools/platformio/toolchain-gccarmnoneeabi) | GNU toolchain for Arm Cortex-M and Cortex-R processors |
+| [framework-arduinonordicnrf5](https://registry.piolabs.com/tools/platformio/framework-arduinonordicnrf5) | Arduino Wiring-based Framework for Nordic Semiconductor nRF5 based boards |
+| [framework-zephyr](https://registry.piolabs.com/tools/platformio/framework-zephyr) | Zephyr is a new generation, scalable, optimized, secure RTOS for multiple hardware architectures |
+| [tool-cmake](https://registry.piolabs.com/tools/platformio/tool-cmake) | CMake is an open-source, cross-platform family of tools designed to build, test and package software |
+| [tool-dtc](https://registry.piolabs.com/tools/platformio/tool-dtc) | Device tree compiler |
+| [tool-gperf](https://registry.piolabs.com/tools/platformio/tool-gperf) | GNU gperf is a perfect hash function generator |
+| [tool-jlink](https://registry.piolabs.com/tools/platformio/tool-jlink) | Software and Documentation Pack for SEGGER J-Link debug probes |
+| [tool-ninja](https://registry.piolabs.com/tools/platformio/tool-ninja) | Ninja is a small build system with a focus on speed |
+| [tool-nrfjprog](https://registry.piolabs.com/tools/platformio/tool-nrfjprog) | nRFx command line tools |
+| [tool-openocd](https://registry.piolabs.com/tools/platformio/tool-openocd) | Open On-Chip Debugger. Free and Open On-Chip Debugging, In-System Programming and Boundary-Scan Testing |
+| [tool-sreccat](https://registry.piolabs.com/tools/platformio/tool-sreccat) | Collection of powerful tools for manipulating EPROM load files |
+| [toolchain-gccarmnoneeabi](https://registry.piolabs.com/tools/platformio/toolchain-gccarmnoneeabi) | GNU toolchain for Arm Cortex-M and Cortex-R processors |
 
 :::warning
 

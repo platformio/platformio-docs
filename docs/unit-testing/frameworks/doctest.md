@@ -14,7 +14,7 @@ Registry
 
 <dd>
 
-[https://registry.platformio.org/libraries/doctest/doctest](https://registry.platformio.org/libraries/doctest/doctest)
+[https://registry.piolabs.com/libraries/doctest/doctest](https://registry.piolabs.com/libraries/doctest/doctest)
 
 </dd>
 

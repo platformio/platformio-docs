@@ -24,7 +24,7 @@ DOCS_ROOT_DIR = os.path.dirname(
 )
 CONTENT_DIR = os.path.join(DOCS_ROOT_DIR, "docs")
 
-REGISTRY_URL = "https://registry.platformio.org"
+REGISTRY_URL = "https://registry.piolabs.com"
 DOCS_SITE_URL = "https://docs.piolabs.com"
 EDIT_URL = (
     "https://github.com/platformio/platformio-docs/tree/develop/scripts/docspregen"

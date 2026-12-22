@@ -6,7 +6,7 @@ description: "The Microchip PIC32 development platform for PlatformIO: configura
 
 # Microchip PIC32
 
-**Registry:** [https://registry.platformio.org/platforms/platformio/microchippic32](https://registry.platformio.org/platforms/platformio/microchippic32)  
+**Registry:** [https://registry.piolabs.com/platforms/platformio/microchippic32](https://registry.piolabs.com/platforms/platformio/microchippic32)  
 **Configuration:** [platform](../../reference/platformio-ini/env/platform.md) = `platformio/microchippic32`
 
 Microchip's 32-bit portfolio with the MIPS microAptiv or M4K core offer high performance microcontrollers, and all the tools needed to develop your embedded projects. PIC32 MCUs gives your application the processing power, memory and peripherals your design needs!
@@ -51,9 +51,9 @@ board = ...
 
 | Name | Description |
 |---|---|
-| [framework-arduinomicrochippic32](https://registry.platformio.org/tools/platformio/framework-arduinomicrochippic32) | Arduino Wiring-based Framework for Microchip PIC32 microcontrollers |
-| [tool-pic32prog](https://registry.platformio.org/tools/platformio/tool-pic32prog) | Flash programming utility for Microchip PIC32 microcontrollers |
-| [toolchain-microchippic32](https://registry.platformio.org/tools/platformio/toolchain-microchippic32) | GCC Toolchain for Microchip PIC32 |
+| [framework-arduinomicrochippic32](https://registry.piolabs.com/tools/platformio/framework-arduinomicrochippic32) | Arduino Wiring-based Framework for Microchip PIC32 microcontrollers |
+| [tool-pic32prog](https://registry.piolabs.com/tools/platformio/tool-pic32prog) | Flash programming utility for Microchip PIC32 microcontrollers |
+| [toolchain-microchippic32](https://registry.piolabs.com/tools/platformio/toolchain-microchippic32) | GCC Toolchain for Microchip PIC32 |
 
 :::warning
 

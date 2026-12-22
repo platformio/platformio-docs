@@ -6,7 +6,7 @@ description: "The Intel MCS-51 (8051) development platform for PlatformIO: confi
 
 # Intel MCS-51 (8051)
 
-**Registry:** [https://registry.platformio.org/platforms/platformio/intel_mcs51](https://registry.platformio.org/platforms/platformio/intel_mcs51)  
+**Registry:** [https://registry.piolabs.com/platforms/platformio/intel_mcs51](https://registry.piolabs.com/platforms/platformio/intel_mcs51)  
 **Configuration:** [platform](../../reference/platformio-ini/env/platform.md) = `platformio/intel_mcs51`
 
 The Intel MCS-51 (commonly termed 8051) is an internally Harvard architecture, complex instruction set computer (CISC) instruction set, single chip microcontroller (uC) series developed by Intel in 1980 for use in embedded systems.
@@ -55,9 +55,9 @@ board = ...
 
 | Name | Description |
 |---|---|
-| [tool-stcgal](https://registry.platformio.org/tools/platformio/tool-stcgal) | Open Source STC MCU ISP flash tool |
-| [tool-vnproch55x](https://registry.platformio.org/tools/platformio/tool-vnproch55x) | CH55X Programming software |
-| [toolchain-sdcc](https://registry.platformio.org/tools/platformio/toolchain-sdcc) | Small Device C compiler suite |
+| [tool-stcgal](https://registry.piolabs.com/tools/platformio/tool-stcgal) | Open Source STC MCU ISP flash tool |
+| [tool-vnproch55x](https://registry.piolabs.com/tools/platformio/tool-vnproch55x) | CH55X Programming software |
+| [toolchain-sdcc](https://registry.piolabs.com/tools/platformio/toolchain-sdcc) | Small Device C compiler suite |
 
 :::warning
 

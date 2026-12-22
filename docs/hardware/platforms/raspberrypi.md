@@ -6,7 +6,7 @@ description: "The Raspberry Pi RP2040 development platform for PlatformIO: confi
 
 # Raspberry Pi RP2040
 
-**Registry:** [https://registry.platformio.org/platforms/platformio/raspberrypi](https://registry.platformio.org/platforms/platformio/raspberrypi)  
+**Registry:** [https://registry.piolabs.com/platforms/platformio/raspberrypi](https://registry.piolabs.com/platforms/platformio/raspberrypi)  
 **Configuration:** [platform](../../reference/platformio-ini/env/platform.md) = `platformio/raspberrypi`
 
 RP2040 is a low-cost, high-performance microcontroller device with a large on-chip memory, symmetric dual-core processor complex, and rich peripheral.
@@ -74,11 +74,11 @@ board = ...
 
 | Name | Description |
 |---|---|
-| [framework-arduino-mbed](https://registry.platformio.org/tools/platformio/framework-arduino-mbed) | Arduino framework supporting mbed-enabled boards |
-| [tool-jlink](https://registry.platformio.org/tools/platformio/tool-jlink) | Software and Documentation Pack for SEGGER J-Link debug probes |
-| [tool-openocd-raspberrypi](https://registry.platformio.org/tools/platformio/tool-openocd-raspberrypi) | Open On-Chip Debugger for Raspberry Pi MCUs |
-| [tool-rp2040tools](https://registry.platformio.org/tools/platformio/tool-rp2040tools) | Tools for interacting with a RP2040 device in BOOTSEL mode or with a RP2040 binary |
-| [toolchain-gccarmnoneeabi](https://registry.platformio.org/tools/platformio/toolchain-gccarmnoneeabi) | GNU toolchain for Arm Cortex-M and Cortex-R processors |
+| [framework-arduino-mbed](https://registry.piolabs.com/tools/platformio/framework-arduino-mbed) | Arduino framework supporting mbed-enabled boards |
+| [tool-jlink](https://registry.piolabs.com/tools/platformio/tool-jlink) | Software and Documentation Pack for SEGGER J-Link debug probes |
+| [tool-openocd-raspberrypi](https://registry.piolabs.com/tools/platformio/tool-openocd-raspberrypi) | Open On-Chip Debugger for Raspberry Pi MCUs |
+| [tool-rp2040tools](https://registry.piolabs.com/tools/platformio/tool-rp2040tools) | Tools for interacting with a RP2040 device in BOOTSEL mode or with a RP2040 binary |
+| [toolchain-gccarmnoneeabi](https://registry.piolabs.com/tools/platformio/toolchain-gccarmnoneeabi) | GNU toolchain for Arm Cortex-M and Cortex-R processors |
 
 :::warning
 

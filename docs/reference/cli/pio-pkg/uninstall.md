@@ -12,7 +12,7 @@ pio pkg uninstall [OPTIONS]
 
 ## Description {#description}
 
-Uninstall the project dependencies or custom packages from the [PlatformIO Registry](https://registry.platformio.org) or external sources.
+Uninstall the project dependencies or custom packages from the [PlatformIO Registry](https://registry.piolabs.com) or external sources.
 
 If no custom packages (`--library`, `--platform`, or `--tool`) are specified, the command will uninstall the following project dependencies based on [`platformio.ini`](../../platformio-ini/index.md):
 

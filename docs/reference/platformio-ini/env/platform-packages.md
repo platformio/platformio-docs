@@ -9,7 +9,7 @@ description: "Custom packages and specifications (platformio.ini option platform
 
 Configure custom packages per a build environment. You can also override default packages by [Development Platforms](../../../hardware/platforms/index.md) using the same name. See [Package Specifications](../../cli/pio-pkg/install.md#cmd-pkg-install-specifications) for details.
 
-Check the [PlatformIO Registry](https://registry.platformio.org) for the available toolchains, frameworks, SDKs, etc.
+Check the [PlatformIO Registry](https://registry.piolabs.com) for the available toolchains, frameworks, SDKs, etc.
 
 ## Examples
 

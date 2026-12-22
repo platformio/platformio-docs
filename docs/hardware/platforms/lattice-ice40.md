@@ -6,7 +6,7 @@ description: "The Lattice iCE40 development platform for PlatformIO: configurati
 
 # Lattice iCE40
 
-**Registry:** [https://registry.platformio.org/platforms/platformio/lattice_ice40](https://registry.platformio.org/platforms/platformio/lattice_ice40)  
+**Registry:** [https://registry.piolabs.com/platforms/platformio/lattice_ice40](https://registry.piolabs.com/platforms/platformio/lattice_ice40)  
 **Configuration:** [platform](../../reference/platformio-ini/env/platform.md) = `platformio/lattice_ice40`
 
 The iCE40 family of ultra-low power, non-volatile FPGAs has five devices with densities ranging from 384 to 7680 Look-Up Tables (LUTs). In addition to LUT-based,low-cost programmable logic, these devices feature Embedded Block RAM (EBR), Non-volatile Configuration Memory (NVCM) and Phase Locked Loops (PLLs). These features allow the devices to be used in low-cost, high-volume consumer and system applications.
@@ -51,8 +51,8 @@ board = ...
 
 | Name | Description |
 |---|---|
-| [toolchain-icestorm](https://registry.platformio.org/tools/platformio/toolchain-icestorm) | Tools for analyzing and creating bitstream files for FPGA IceStorm |
-| [toolchain-iverilog](https://registry.platformio.org/tools/platformio/toolchain-iverilog) | Verilog simulation and synthesis tool |
+| [toolchain-icestorm](https://registry.piolabs.com/tools/platformio/toolchain-icestorm) | Tools for analyzing and creating bitstream files for FPGA IceStorm |
+| [toolchain-iverilog](https://registry.piolabs.com/tools/platformio/toolchain-iverilog) | Verilog simulation and synthesis tool |
 
 :::warning
 

@@ -4,7 +4,7 @@ description: "Search the PlatformIO Registry, install packages, declare them in 
 
 # Find and install packages
 
-Search the [PlatformIO Registry](https://registry.platformio.org) for a package,
+Search the [PlatformIO Registry](https://registry.piolabs.com) for a package,
 then install it or declare it in `platformio.ini`.
 
 ## Search {#search}
@@ -25,7 +25,7 @@ The [tier](./index.md#tiers) shows who maintains a package: `tier:official`
 packages are maintained by PlatformIO Labs, `tier:verified` packages by
 third-party technology partners.
 
-You can also search in the [registry](https://registry.platformio.org) and in
+You can also search in the [registry](https://registry.piolabs.com) and in
 [PlatformIO Home](../ide/platformio-home.md).
 
 ## Install {#install}

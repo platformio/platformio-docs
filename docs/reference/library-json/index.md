@@ -7,7 +7,7 @@ description: Reference of library.json, the manifest of a PlatformIO library - m
 `library.json` is the manifest of a library package. Put it in the root folder
 of the library to describe it and to control how PlatformIO uses it:
 
-- metadata for the [PlatformIO Registry](https://registry.platformio.org):
+- metadata for the [PlatformIO Registry](https://registry.piolabs.com):
   name, version, description, authors, license and links;
 - compatibility: the frameworks and development platforms the library works
   with;

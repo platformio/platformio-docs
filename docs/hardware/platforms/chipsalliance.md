@@ -6,7 +6,7 @@ description: "The CHIPS Alliance development platform for PlatformIO: configurat
 
 # CHIPS Alliance
 
-**Registry:** [https://registry.platformio.org/platforms/platformio/chipsalliance](https://registry.platformio.org/platforms/platformio/chipsalliance)  
+**Registry:** [https://registry.piolabs.com/platforms/platformio/chipsalliance](https://registry.piolabs.com/platforms/platformio/chipsalliance)  
 **Configuration:** [platform](../../reference/platformio-ini/env/platform.md) = `platformio/chipsalliance`
 
 The CHIPS Alliance develops high-quality, open source hardware designs relevant to silicon devices and FPGAs.
@@ -75,11 +75,11 @@ board = ...
 
 | Name | Description |
 |---|---|
-| [framework-wd-riscv-sdk](https://registry.platformio.org/tools/platformio/framework-wd-riscv-sdk) | The WD Firmware package contains Firmware applications and Processor Support Package (PSP) for various cores, alongside demos which support all features. |
-| [tool-openocd-riscv-chipsalliance](https://registry.platformio.org/tools/platformio/tool-openocd-riscv-chipsalliance) | Fork of Open On-Chip Debugger that has RISC-V support and enabled VPI JTAG |
-| [tool-verilator-swervolf](https://registry.platformio.org/tools/platformio/tool-verilator-swervolf) | Verilator is an open-source SystemVerilog simulator and lint system |
-| [tool-whisper](https://registry.platformio.org/tools/platformio/tool-whisper) | Whisper is a RISCV instruction set simulator (ISS) developed for the verification of the Swerv micro-controller. It allows the user to run RISC-V code without RISC-V hardware |
-| [toolchain-riscv](https://registry.platformio.org/tools/platformio/toolchain-riscv) | GNU toolchain for RISC-V, including GCC |
+| [framework-wd-riscv-sdk](https://registry.piolabs.com/tools/platformio/framework-wd-riscv-sdk) | The WD Firmware package contains Firmware applications and Processor Support Package (PSP) for various cores, alongside demos which support all features. |
+| [tool-openocd-riscv-chipsalliance](https://registry.piolabs.com/tools/platformio/tool-openocd-riscv-chipsalliance) | Fork of Open On-Chip Debugger that has RISC-V support and enabled VPI JTAG |
+| [tool-verilator-swervolf](https://registry.piolabs.com/tools/platformio/tool-verilator-swervolf) | Verilator is an open-source SystemVerilog simulator and lint system |
+| [tool-whisper](https://registry.piolabs.com/tools/platformio/tool-whisper) | Whisper is a RISCV instruction set simulator (ISS) developed for the verification of the Swerv micro-controller. It allows the user to run RISC-V code without RISC-V hardware |
+| [toolchain-riscv](https://registry.piolabs.com/tools/platformio/toolchain-riscv) | GNU toolchain for RISC-V, including GCC |
 
 :::warning
 

@@ -12,7 +12,7 @@ pio pkg install [OPTIONS]
 
 ## Description {#description}
 
-Install the project dependencies or custom packages from the [PlatformIO Registry](https://registry.platformio.org) or external sources.
+Install the project dependencies or custom packages from the [PlatformIO Registry](https://registry.piolabs.com) or external sources.
 
 If no custom packages (`--library`, `--platform`, or `--tool`) are specified, the command will install the following project dependencies based on [`platformio.ini`](../../platformio-ini/index.md):
 
@@ -161,7 +161,7 @@ A specialized program, toolchain, or source of auxiliary files (framework, SDK) 
 
 </dl>
 
-Browse over 10,000 packages in the [PlatformIO Registry](https://registry.platformio.org).
+Browse over 10,000 packages in the [PlatformIO Registry](https://registry.piolabs.com).
 
 <a id="cmd-pkg-install-specifications"></a>
 
@@ -178,14 +178,14 @@ A `package` is:
 1. A folder containing manifest file ([library.json](../../library-json/index.md), `platform.json` or `package.json`)
 2. TAR or ZIP archive containing (a)
 3. A URL that resolves to (b)
-4. An `<owner>/<name>@<version requirements>` that is published on the [PlatformIO Registry](https://registry.platformio.org)
+4. An `<owner>/<name>@<version requirements>` that is published on the [PlatformIO Registry](https://registry.piolabs.com)
 5. A \<git/hg/svn remote url> that resolves to (a).
 
 ### Registry: Latest Version {#registry-latest-version}
 
 **Specification:** `<owner>/<name>`
 
-Install the latest package version from the [PlatformIO Registry](https://registry.platformio.org).
+Install the latest package version from the [PlatformIO Registry](https://registry.piolabs.com).
 
 :::tip
 
@@ -195,13 +195,13 @@ We highly recommend pinning a package to a [Registry: Specific Version](#cmd-pkg
 
 **Examples**
 
-1. Install [ArduinoJson](https://registry.platformio.org/libraries/bblanchon/ArduinoJson) and [Embedded Template](https://registry.platformio.org/libraries/etlcpp/Embedded%20Template%20Library) libraries, and add them to the project dependencies ([lib_deps](../../platformio-ini/env/lib-deps.md)):
+1. Install [ArduinoJson](https://registry.piolabs.com/libraries/bblanchon/ArduinoJson) and [Embedded Template](https://registry.piolabs.com/libraries/etlcpp/Embedded%20Template%20Library) libraries, and add them to the project dependencies ([lib_deps](../../platformio-ini/env/lib-deps.md)):
 
    ```bash
    pio pkg install --library "bblanchon/ArduinoJson" --library "etlcpp/Embedded Template Library"
    ```
 
-2. Declare [ArduinoJson](https://registry.platformio.org/libraries/bblanchon/ArduinoJson) and [Embedded Template](https://registry.platformio.org/libraries/etlcpp/Embedded%20Template%20Library) libraries as the project dependencies using [lib_deps](../../platformio-ini/env/lib-deps.md) configuration option:
+2. Declare [ArduinoJson](https://registry.piolabs.com/libraries/bblanchon/ArduinoJson) and [Embedded Template](https://registry.piolabs.com/libraries/etlcpp/Embedded%20Template%20Library) libraries as the project dependencies using [lib_deps](../../platformio-ini/env/lib-deps.md) configuration option:
 
    ```ini
    [env:myenv]
@@ -210,7 +210,7 @@ We highly recommend pinning a package to a [Registry: Specific Version](#cmd-pkg
        etlcpp/Embedded Template Library
    ```
 
-3. Install [SEGGER J-Link Software](https://registry.platformio.org/tools/platformio/tool-jlink) for debug probes:
+3. Install [SEGGER J-Link Software](https://registry.piolabs.com/tools/platformio/tool-jlink) for debug probes:
 
    ```bash
    pio pkg install --tool "platformio/tool-jlink"
@@ -222,7 +222,7 @@ We highly recommend pinning a package to a [Registry: Specific Version](#cmd-pkg
 
 **Specification:** `<owner>/<name>@<version>`
 
-Install the specified version of a package from the [PlatformIO Registry](https://registry.platformio.org). This will fail if the version has not been published to the registry.
+Install the specified version of a package from the [PlatformIO Registry](https://registry.piolabs.com). This will fail if the version has not been published to the registry.
 
 **Example**
 
@@ -234,7 +234,7 @@ bblanchon/ArduinoJson@6.9.12
 
 **Specification:** `<owner>/<name>@<version requirements>`
 
-Install the latest version of a package from the [PlatformIO Registry](https://registry.platformio.org) matching the specified version requirements. See [Version Requirements](#cmd-pkg-install-requirements) for details.
+Install the latest version of a package from the [PlatformIO Registry](https://registry.piolabs.com) matching the specified version requirements. See [Version Requirements](#cmd-pkg-install-requirements) for details.
 
 **Example**
 
@@ -422,11 +422,11 @@ The version requirements can take any of the following forms (see [Semver cheats
 - `>0.1.0,!=0.2.0,<0.3.0` - any version greater than `0.1.0`, not equal to `0.2.0` and less than `0.3.0`
 - `1.2.3` - an exact version number. Use only this exact version.
 
-To list available package versions and installation instructions, please visit the [PlatformIO Registry](https://registry.platformio.org).
+To list available package versions and installation instructions, please visit the [PlatformIO Registry](https://registry.piolabs.com).
 
 **Example:**
 
-Depend on the [platformio/espressif32](https://registry.platformio.org/platforms/platformio/espressif32) development platform with the next requirements:
+Depend on the [platformio/espressif32](https://registry.piolabs.com/platforms/platformio/espressif32) development platform with the next requirements:
 
 - version is `>=3.5.0`
 - version is `<4.0.0`

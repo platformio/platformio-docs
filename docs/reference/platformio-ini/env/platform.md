@@ -9,11 +9,11 @@ description: "A name or specification of development platform (platformio.ini op
 
 Specify a development platform that provides integration of vendor-specific boards (development kits, MCUs), high-level frameworks, and SDKs. See [Package Specifications](../../cli/pio-pkg/install.md#cmd-pkg-install-specifications) for details.
 
-[PlatformIO Registry](https://registry.platformio.org) allows you to explore supported development platforms, boards, frameworks, and toolchains.
+[PlatformIO Registry](https://registry.piolabs.com) allows you to explore supported development platforms, boards, frameworks, and toolchains.
 
 For the advanced platform configuration, please check the [Development Platforms](../../../hardware/platforms/index.md) documentation.
 
-Example of using a [Espressif 32 development platform](https://registry.platformio.org/platforms/platformio/espressif32):
+Example of using a [Espressif 32 development platform](https://registry.piolabs.com/platforms/platformio/espressif32):
 
 ```ini
 [env:recommended_specification]

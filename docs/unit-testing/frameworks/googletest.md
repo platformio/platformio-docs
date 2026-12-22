@@ -14,7 +14,7 @@ Registry
 
 <dd>
 
-[https://registry.platformio.org/libraries/google/googletest](https://registry.platformio.org/libraries/google/googletest)
+[https://registry.piolabs.com/libraries/google/googletest](https://registry.piolabs.com/libraries/google/googletest)
 
 </dd>
 

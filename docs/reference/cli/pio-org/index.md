@@ -5,7 +5,7 @@ description: Manage organizations and their owners in PlatformIO.
 # pio org
 
 Manage organizations and their owners. Organizations own packages in the
-[PlatformIO Registry](https://registry.platformio.org) and group users into
+[PlatformIO Registry](https://registry.piolabs.com) and group users into
 teams. To manage teams, use [`pio team`](../pio-team/index.md).
 
 ## Commands {#commands}

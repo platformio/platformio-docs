@@ -6,7 +6,7 @@ description: "The SiFive development platform for PlatformIO: configuration, fra
 
 # SiFive
 
-**Registry:** [https://registry.platformio.org/platforms/platformio/sifive](https://registry.platformio.org/platforms/platformio/sifive)  
+**Registry:** [https://registry.piolabs.com/platforms/platformio/sifive](https://registry.piolabs.com/platforms/platformio/sifive)  
 **Configuration:** [platform](../../reference/platformio-ini/env/platform.md) = `platformio/sifive`
 
 SiFive brings the power of open source and software automation to the semiconductor industry, making it possible to develop new hardware faster and more affordably than ever before.
@@ -91,17 +91,17 @@ board = ...
 
 | Name | Description |
 |---|---|
-| [framework-freedom-e-sdk](https://registry.platformio.org/tools/platformio/framework-freedom-e-sdk) | Open Source Software for Developing on the SiFive Freedom E Platform |
-| [framework-zephyr](https://registry.platformio.org/tools/platformio/framework-zephyr) | Zephyr is a new generation, scalable, optimized, secure RTOS for multiple hardware architectures |
-| [tool-cmake](https://registry.platformio.org/tools/platformio/tool-cmake) | CMake is an open-source, cross-platform family of tools designed to build, test and package software |
-| [tool-dtc](https://registry.platformio.org/tools/platformio/tool-dtc) | Device tree compiler |
-| [tool-gperf](https://registry.platformio.org/tools/platformio/tool-gperf) | GNU gperf is a perfect hash function generator |
-| [tool-jlink](https://registry.platformio.org/tools/platformio/tool-jlink) | Software and Documentation Pack for SEGGER J-Link debug probes |
-| [tool-ninja](https://registry.platformio.org/tools/platformio/tool-ninja) | Ninja is a small build system with a focus on speed |
-| [tool-openocd-riscv](https://registry.platformio.org/tools/platformio/tool-openocd-riscv) | Fork of Open On-Chip Debugger that has RISC-V support |
-| [tool-qemu-riscv](https://registry.platformio.org/tools/platformio/tool-qemu-riscv) | QEMU is a generic and open source machine emulator and virtualizer |
-| [tool-renode](https://registry.platformio.org/tools/platformio/tool-renode) | Renode is a development framework which accelerates IoT and embedded systems development by letting you simulate physical hardware systems |
-| [toolchain-riscv](https://registry.platformio.org/tools/platformio/toolchain-riscv) | GNU toolchain for RISC-V, including GCC |
+| [framework-freedom-e-sdk](https://registry.piolabs.com/tools/platformio/framework-freedom-e-sdk) | Open Source Software for Developing on the SiFive Freedom E Platform |
+| [framework-zephyr](https://registry.piolabs.com/tools/platformio/framework-zephyr) | Zephyr is a new generation, scalable, optimized, secure RTOS for multiple hardware architectures |
+| [tool-cmake](https://registry.piolabs.com/tools/platformio/tool-cmake) | CMake is an open-source, cross-platform family of tools designed to build, test and package software |
+| [tool-dtc](https://registry.piolabs.com/tools/platformio/tool-dtc) | Device tree compiler |
+| [tool-gperf](https://registry.piolabs.com/tools/platformio/tool-gperf) | GNU gperf is a perfect hash function generator |
+| [tool-jlink](https://registry.piolabs.com/tools/platformio/tool-jlink) | Software and Documentation Pack for SEGGER J-Link debug probes |
+| [tool-ninja](https://registry.piolabs.com/tools/platformio/tool-ninja) | Ninja is a small build system with a focus on speed |
+| [tool-openocd-riscv](https://registry.piolabs.com/tools/platformio/tool-openocd-riscv) | Fork of Open On-Chip Debugger that has RISC-V support |
+| [tool-qemu-riscv](https://registry.piolabs.com/tools/platformio/tool-qemu-riscv) | QEMU is a generic and open source machine emulator and virtualizer |
+| [tool-renode](https://registry.piolabs.com/tools/platformio/tool-renode) | Renode is a development framework which accelerates IoT and embedded systems development by letting you simulate physical hardware systems |
+| [toolchain-riscv](https://registry.piolabs.com/tools/platformio/toolchain-riscv) | GNU toolchain for RISC-V, including GCC |
 
 :::warning
 

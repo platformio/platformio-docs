@@ -6,7 +6,7 @@ description: "The Intel ARC32 development platform for PlatformIO: configuration
 
 # Intel ARC32
 
-**Registry:** [https://registry.platformio.org/platforms/platformio/intel_arc32](https://registry.platformio.org/platforms/platformio/intel_arc32)  
+**Registry:** [https://registry.piolabs.com/platforms/platformio/intel_arc32](https://registry.piolabs.com/platforms/platformio/intel_arc32)  
 **Configuration:** [platform](../../reference/platformio-ini/env/platform.md) = `platformio/intel_arc32`
 
 ARC embedded processors are a family of 32-bit CPUs that are widely used in SoC devices for storage, home, mobile, automotive, and Internet of Things applications.
@@ -52,9 +52,9 @@ board = ...
 
 | Name | Description |
 |---|---|
-| [framework-arduinointel](https://registry.platformio.org/tools/platformio/framework-arduinointel) | Arduino Wiring-based Framework Intel ARC32 processor |
-| [tool-arduino101load](https://registry.platformio.org/tools/platformio/tool-arduino101load) | Genuino101 uploader tool |
-| [toolchain-intelarc32](https://registry.platformio.org/tools/platformio/toolchain-intelarc32) | GCC for Intel ARC processor |
+| [framework-arduinointel](https://registry.piolabs.com/tools/platformio/framework-arduinointel) | Arduino Wiring-based Framework Intel ARC32 processor |
+| [tool-arduino101load](https://registry.piolabs.com/tools/platformio/tool-arduino101load) | Genuino101 uploader tool |
+| [toolchain-intelarc32](https://registry.piolabs.com/tools/platformio/toolchain-intelarc32) | GCC for Intel ARC processor |
 
 :::warning
 
