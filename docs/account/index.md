@@ -13,7 +13,7 @@ A PlatformIO Account identifies you to PlatformIO services. Use it to:
   private packages, in the [PlatformIO Registry](../registry/index.md).
 - Manage [organizations and teams](./organizations.md).
 - Get [higher download limits](../registry/usage-and-limits.md#higher-limits)
-  than anonymous callers.
+  than callers without an account.
 - Create [API tokens](./tokens.md) for CI.
 - Post in the [Community forum](https://community.platformio.org/).
 
