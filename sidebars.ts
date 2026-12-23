@@ -136,6 +136,11 @@ const sidebars: SidebarsConfig = {
       items: [
         'core/projects/build-configurations',
         'core/projects/examples',
+        section('Configuration recipes', 'core/projects/recipes', docs('core/projects/recipes', [
+          'build-matrix', 'reproducible-builds', 'local-settings', 'board-settings',
+          'host-and-board-tests', 'code-and-library-flags', 'library-development',
+          'firmware-version', 'several-devices',
+        ])),
       ],
     },
     section('Libraries', 'core/libraries', [

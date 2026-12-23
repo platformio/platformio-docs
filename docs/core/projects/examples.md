@@ -5,7 +5,8 @@ description: Practical platformio.ini patterns - several boards, release and deb
 # platformio.ini examples
 
 Common patterns for [`platformio.ini`](../../reference/platformio-ini/index.md).
-For complete projects, see the
+For setups that combine several options, step by step, see the
+[configuration recipes](./recipes/index.md). For complete projects, see the
 [PlatformIO examples](https://github.com/platformio/platformio-examples) and
 the [tutorials](../../get-started/tutorials/index.md).
 
