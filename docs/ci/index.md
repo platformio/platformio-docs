@@ -29,9 +29,6 @@ project's `.pio` folder between runs.
 | [GitHub Actions](./github-actions.md) | |
 | [GitLab CI/CD](./gitlab.md) | |
 | [CircleCI](./circleci.md) | |
-| [Travis CI](./travis.md) | |
-| [AppVeyor](./appveyor.md) | |
-| [Drone](./drone.md) | |
 
 Any other CI service works the same way: install Python and PlatformIO Core,
 and run the commands above.
