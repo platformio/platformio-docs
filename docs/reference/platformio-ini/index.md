@@ -49,7 +49,8 @@ errors.
 
 ## Example {#example}
 
-More examples: [platformio.ini examples](../../core/projects/examples.md)
+More examples: [platformio.ini examples](../../core/projects/examples.md),
+[configuration recipes](../../core/projects/recipes/index.md)
 and the [tutorials](../../get-started/tutorials/index.md).
 
 ```ini
