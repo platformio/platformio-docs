@@ -1,26 +1,46 @@
 ---
-description: "PlatformIO Build System uses this folder for project environments to store compiled object files, static libraries, firmwares, and other cached information (platformio.ini option build_dir)."
+description: "The folder where PlatformIO keeps the object files, libraries and firmware that it builds, one subfolder per environment (platformio.ini option build_dir)."
 ---
 
 # `build_dir`
-
-:::warning
-
-**DO NOT EDIT FILES IN THIS FOLDER**. PlatformIO will overwrite your changes on the next build. **THIS IS A CACHE DIRECTORY**.
-
-:::
 
 - **Type:** Path
 - **Multiple values:** No
 - **Default:** `${platformio.workspace_dir}/build`
 - **Environment variable:** [`PLATFORMIO_BUILD_DIR`](../../environment-variables.md#envvar-PLATFORMIO_BUILD_DIR), overrides the value in `platformio.ini`
 
-*PlatformIO Build System* uses this folder for project environments to store compiled object files, static libraries, firmwares and other cached information. It allows PlatformIO to build source code extremely fast!
+The folder where [`pio run`](../../cli/pio-run.md) writes what it builds: the
+object files, the static libraries and the firmware, in one subfolder per
+environment, such as `.pio/build/uno/firmware.hex`.
 
-*You can delete this folder without any risk!* If you modify [`platformio.ini`](../index.md), then PlatformIO will remove this folder automatically. It will be created on the next build operation.
+The folder is a cache: PlatformIO deletes it and builds from scratch when
+`platformio.ini` changes, when the set of source and header files of the
+project changes, or after an update of PlatformIO Core. You can delete it at
+any time. `pio run -t clean` deletes the build files of an environment.
 
-:::note
+:::warning
 
-If you have any problems with building your project environments which are defined in [`platformio.ini`](../index.md), then **TRY TO DELETE** this folder. In this situation you will remove all cached files without any risk. Also, you can use "clean" target for [`pio run --target`](../../cli/pio-run.md#cmdoption-pio-run-t) command.
+Don't keep your own files in `build_dir`: PlatformIO overwrites or deletes
+them.
 
 :::
+
+## Example
+
+Keep the build files out of a folder that a cloud drive or the file indexer
+of the IDE watches:
+
+```ini
+[platformio]
+build_dir = /tmp/pio-build/blink
+
+[env:uno]
+platform = atmelavr
+board = uno
+framework = arduino
+```
+
+The firmware is then `/tmp/pio-build/blink/uno/firmware.hex`. Give each
+project its own folder: two projects with the same `build_dir` delete each
+other's files. To move all the files that PlatformIO writes into a project,
+the libraries too, set [`workspace_dir`](./workspace-dir.md) instead.

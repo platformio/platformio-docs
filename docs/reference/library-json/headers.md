@@ -1,5 +1,5 @@
 ---
-description: "A list of header files that can be included in a project source files using #include <...> directive."
+description: "The header files that a project includes to use a library, in library.json."
 ---
 
 # `headers`

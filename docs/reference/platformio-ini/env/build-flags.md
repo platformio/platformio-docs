@@ -1,5 +1,5 @@
 ---
-description: "Custom build flags/options for preprocessing, compilation, assembly, and linking processes (platformio.ini option build_flags)."
+description: "Flags for the preprocessor, compiler and linker that apply to the whole build of an environment: project, libraries and framework (platformio.ini option build_flags)."
 ---
 
 # `build_flags`

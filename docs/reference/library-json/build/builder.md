@@ -1,5 +1,5 @@
 ---
-description: "Override default PlatformIOLibBuilder with another builder."
+description: "The builder that compiles a library, such as ArduinoLibBuilder for a library in the Arduino layout, in library.json."
 ---
 
 # `builder`

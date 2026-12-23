@@ -1,5 +1,5 @@
 ---
-description: "A custom testing command that runs test cases and returns results to the standard output (platformio.ini option test_testing_command)."
+description: "A command that runs the test program, such as a simulator, and prints its output for the test runner (platformio.ini option test_testing_command)."
 ---
 
 # `test_testing_command`

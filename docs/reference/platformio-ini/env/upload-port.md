@@ -1,5 +1,5 @@
 ---
-description: "An upload port which `uploader` tool uses for a firmware flashing (platformio.ini option upload_port)."
+description: "The serial port, drive, IP address or pattern that the upload tool uploads the firmware to (platformio.ini option upload_port)."
 ---
 
 # `upload_port`

@@ -1,5 +1,5 @@
 ---
-description: "Control how Library Dependency Finder (LDF) should analyze dependencies (`#include` directives) (platformio.ini option lib_ldf_mode)."
+description: "How the Library Dependency Finder follows #include directives to find the libraries of a build (platformio.ini option lib_ldf_mode)."
 ---
 
 # `lib_ldf_mode`

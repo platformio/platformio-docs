@@ -1,5 +1,5 @@
 ---
-description: "Initial commands to be passed to a back-end debugger (platformio.ini option debug_init_cmds)."
+description: "The GDB commands that connect to the target device and set up a debug session, replacing those of the debug tool (platformio.ini option debug_init_cmds)."
 ---
 
 # `debug_init_cmds`
@@ -14,9 +14,10 @@ PlatformIO dynamically configures back-end debugger depending on a debug environ
 For example, the custom initial commands for GDB:
 
 ```ini
-[env:debug]
-platform = ...
-board = ...
+[env:nucleo_f401re]
+platform = ststm32
+board = nucleo_f401re
+framework = stm32cube
 debug_init_cmds =
   target extended-remote $DEBUG_PORT
   $INIT_BREAK

@@ -1,5 +1,5 @@
 ---
-description: "A version of a current library source code."
+description: "The version of a library, in semantic versioning format, in library.json."
 ---
 
 # `version`

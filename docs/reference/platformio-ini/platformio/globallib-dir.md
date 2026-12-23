@@ -1,5 +1,5 @@
 ---
-description: "A library folder/storage where PlatformIO Library Dependency Finder (LDF) looks for global libraries (platformio.ini option globallib_dir)."
+description: "The folder of global libraries that the Library Dependency Finder of every project searches; deprecated (platformio.ini option globallib_dir)."
 ---
 
 # `globallib_dir`
@@ -11,8 +11,35 @@ description: "A library folder/storage where PlatformIO Library Dependency Finde
 
 :::warning
 
-This option is **DEPRECATED**. We do not recommend using global libraries for new projects. Use a declarative approach for the safety-critical embedded development and declare project dependencies using the [lib_deps](../env/lib-deps.md) option.
+Global libraries are deprecated. A project that depends on them builds only
+on a machine where someone installed the same libraries. Declare the
+libraries of each project with [`lib_deps`](../env/lib-deps.md) instead.
 
 :::
 
-Global library storage for PlatfrmIO projects and [Library Management](../../../core/libraries/index.md) where [Library Dependency Finder (LDF)](../../../core/libraries/ldf.md) looks for dependencies.
+The folder of global libraries: libraries that the
+[Library Dependency Finder (LDF)](../../../core/libraries/ldf.md) of every
+project searches, after [`lib_dir`](./lib-dir.md) and the libraries of
+[`lib_deps`](../env/lib-deps.md), and before the libraries of the
+frameworks. `pio pkg install --global --library <spec>` installs libraries
+here.
+
+## Example
+
+Move the global libraries of a machine to a shared folder:
+
+```bash
+export PLATFORMIO_GLOBALLIB_DIR=/opt/platformio/lib
+```
+
+In `platformio.ini`, for one project:
+
+```ini
+[platformio]
+globallib_dir = /opt/platformio/lib
+
+[env:uno]
+platform = atmelavr
+board = uno
+framework = arduino
+```

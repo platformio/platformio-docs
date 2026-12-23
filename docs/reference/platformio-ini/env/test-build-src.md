@@ -1,5 +1,5 @@
 ---
-description: "Build main source code in pair with a test code (platformio.ini option test_build_src)."
+description: "Build the project's source code from src together with the tests (platformio.ini option test_build_src)."
 ---
 
 # `test_build_src`
@@ -14,7 +14,7 @@ Setting `test_build_src` to `yes` will force [Unit Testing](../../../unit-testin
 ## Example
 
 ```ini
-[env:myenv]
-platform = ...
+[env:native]
+platform = native
 test_build_src = yes
 ```

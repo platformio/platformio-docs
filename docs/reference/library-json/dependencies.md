@@ -1,5 +1,5 @@
 ---
-description: "A list of dependent libraries that will be automatically installed."
+description: "The libraries that a library depends on, which PlatformIO installs with it, in library.json."
 ---
 
 # `dependencies`

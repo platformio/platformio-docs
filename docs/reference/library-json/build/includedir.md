@@ -1,5 +1,5 @@
 ---
-description: "The base path to be searched for header files."
+description: "The folder of a library's public headers, include by default, in library.json."
 ---
 
 # `includeDir`

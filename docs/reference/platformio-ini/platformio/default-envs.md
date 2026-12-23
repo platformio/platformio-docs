@@ -1,5 +1,5 @@
 ---
-description: "Configure a list with environments which PlatformIO should process by default (platformio.ini option default_envs)."
+description: "The environments that PlatformIO processes when a command gets no --environment (platformio.ini option default_envs)."
 ---
 
 # `default_envs`

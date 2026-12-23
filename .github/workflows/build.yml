@@ -57,6 +57,10 @@ jobs:
       - name: Typecheck
         run: npm run typecheck
 
+      # Every option page needs a front matter description and an example
+      - name: Check option pages
+        run: node scripts/check-option-pages.mjs
+
       # Fails on broken links, anchors and Markdown links
       - name: Build
         run: npm run build

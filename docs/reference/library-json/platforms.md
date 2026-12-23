@@ -1,5 +1,5 @@
 ---
-description: "A list with compatible development platforms."
+description: "The development platforms that a library works with, in library.json."
 ---
 
 # `platforms`

@@ -1,11 +1,12 @@
 ---
-description: Override the flash memory interface mode of a board in platformio.ini.
+description: "The interface mode of the external flash memory, such as qio or dio, that a board definition gives the build (platformio.ini option board_build.flash_mode)."
 ---
 
 # `board_build.flash_mode`
 
 - **Type:** String
 - **Multiple values:** No
+- **Default:** the board's `build.flash_mode`
 - **Deprecated name:** `board_flash_mode` (still accepted, with a warning)
 
 Override the interface mode of the board's external flash memory, for example

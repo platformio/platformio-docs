@@ -1,5 +1,5 @@
 ---
-description: "An initial breakpoint that makes program stop whenever a certain point in the program is reached (platformio.ini option debug_init_break)."
+description: "The breakpoint at which a debug session stops first, tbreak main by default (platformio.ini option debug_init_break)."
 ---
 
 # `debug_init_break`
@@ -23,20 +23,21 @@ If you need more **Project Initial Breakpoints**, place them in [debug_extra_cmd
 
 ## Examples
 
+Stop once at the first call of `loop()` of an Arduino sketch:
+
 ```ini
-[env:debug]
-platform = ...
-board = ...
-
-; Examples 1: disable initial breakpoint
-debug_init_break =
-
-; Examples 2: temporary stop at ``void loop()`` function
+[env:nucleo_f401re]
+platform = ststm32
+board = nucleo_f401re
+framework = arduino
 debug_init_break = tbreak loop
-
-; Examples 3: stop in main.cpp at line 13
-debug_init_break = break main.cpp:13
-
-; Examples 4: temporary stop at ``void Reset_Handler(void)``
-debug_init_break = tbreak Reset_Handler
 ```
+
+Other values:
+
+- `debug_init_break =` (empty): no initial breakpoint; the program runs until
+  you pause it or it hits a breakpoint of yours.
+- `debug_init_break = break main.cpp:13`: stop at line 13 of `main.cpp`, each
+  time the program gets there.
+- `debug_init_break = tbreak Reset_Handler`: stop once at the reset handler,
+  before the startup code and `main()`.

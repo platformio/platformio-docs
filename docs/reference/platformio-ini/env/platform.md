@@ -1,5 +1,5 @@
 ---
-description: "A name or specification of development platform (platformio.ini option platform)."
+description: "The development platform of an environment, with an optional version or source (platformio.ini option platform)."
 ---
 
 # `platform`

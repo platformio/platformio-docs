@@ -1,5 +1,5 @@
 ---
-description: "An extra commands to be passed to a back-end debugger (platformio.ini option debug_extra_cmds)."
+description: "GDB commands that run after the debug session is set up, besides the commands of the debug tool (platformio.ini option debug_extra_cmds)."
 ---
 
 # `debug_extra_cmds`
@@ -10,12 +10,13 @@ description: "An extra commands to be passed to a back-end debugger (platformio.
 Extra commands that will be passed to back-end debugger after [debug_init_cmds](./debug-init-cmds.md). For example, add custom breakpoint and load `.gdbinit` from a project directory for GDB:
 
 ```ini
-[env:debug]
-platform = ...
-board = ...
+[env:nucleo_f401re]
+platform = ststm32
+board = nucleo_f401re
+framework = stm32cube
 debug_extra_cmds =
-  break main.cpp:13
-  break foo.cpp:100
+  break main.c:42
+  break stm32f4xx_it.c:100
   source .gdbinit
 ```
 

@@ -1,5 +1,5 @@
 ---
-description: "A path to a project workspace directory where PlatformIO keeps by default compiled objects, static libraries, firmwares, and external library dependencies (platformio.ini option workspace_dir)."
+description: "The folder where PlatformIO keeps the build files and installed libraries of a project, .pio by default (platformio.ini option workspace_dir)."
 ---
 
 # `workspace_dir`
@@ -9,9 +9,27 @@ description: "A path to a project workspace directory where PlatformIO keeps by 
 - **Default:** `${PROJECT_DIR}/.pio`
 - **Environment variable:** [`PLATFORMIO_WORKSPACE_DIR`](../../environment-variables.md#envvar-PLATFORMIO_WORKSPACE_DIR), overrides the value in `platformio.ini`
 
-The path to a project workspace directory where PlatformIO keeps by default compiled objects, static libraries, firmwares, and external library dependencies. It is used by these options:
+The folder where PlatformIO keeps what it creates for a project: the build
+files in [`build_dir`](./build-dir.md) and the libraries of
+[`lib_deps`](../env/lib-deps.md) in [`libdeps_dir`](./libdeps-dir.md). Both
+default to subfolders of `workspace_dir`. You can delete the folder at any
+time; PlatformIO creates it again on the next build. Leave it out of version
+control: add `.pio` to `.gitignore`.
 
-- [build_dir](./build-dir.md)
-- [libdeps_dir](./libdeps-dir.md).
+## Example
 
-The default value is `.pio` and means that folder is located in the root of project.
+Keep the workspace out of a project folder that a cloud drive synchronizes:
+
+```ini
+[platformio]
+workspace_dir = /tmp/pio-workspaces/weather-station
+
+[env:esp32dev]
+platform = espressif32
+board = esp32dev
+framework = arduino
+```
+
+The build files are then in `/tmp/pio-workspaces/weather-station/build`, the
+libraries in `/tmp/pio-workspaces/weather-station/libdeps`. Give each project
+its own folder.

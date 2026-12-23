@@ -1,5 +1,5 @@
 ---
-description: "A list of check tools used for analysis (platformio.ini option check_tool)."
+description: "The static analysis tools that pio check runs: cppcheck, clangtidy (platformio.ini option check_tool)."
 ---
 
 # `check_tool`
@@ -15,8 +15,9 @@ See available tools in [Check tools](../../../static-analysis/tools/index.md).
 ## Example
 
 ```ini
-[env:myenv]
-platform = ...
-board = ...
+[env:uno]
+platform = atmelavr
+board = uno
+framework = arduino
 check_tool = cppcheck, clangtidy
 ```

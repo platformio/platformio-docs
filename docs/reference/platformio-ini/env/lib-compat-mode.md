@@ -1,5 +1,5 @@
 ---
-description: "Configure a strictness (compatibility mode by frameworks, development platforms) of Library Dependency Finder (LDF) (platformio.ini option lib_compat_mode)."
+description: "How strictly the Library Dependency Finder checks that a library fits the platform and framework of an environment (platformio.ini option lib_compat_mode)."
 ---
 
 # `lib_compat_mode`
