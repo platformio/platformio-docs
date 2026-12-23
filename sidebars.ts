@@ -230,9 +230,6 @@ const sidebars: SidebarsConfig = {
     'ci/github-actions',
     'ci/gitlab',
     'ci/circleci',
-    'ci/travis',
-    'ci/appveyor',
-    'ci/drone',
   ],
 
   reference: [
