@@ -6,6 +6,19 @@ hide_table_of_contents: true
 displayed_sidebar: getStarted
 ---
 
+import {
+  BookOpen,
+  Bug,
+  CodeXml,
+  Cpu,
+  FlaskConical,
+  Package,
+  Rocket,
+  ScanSearch,
+  Terminal,
+  Users,
+  Workflow,
+} from 'lucide-react';
 import {Card, Cards} from '@site/src/components/Cards';
 import HomeSearch from '@site/src/components/HomeSearch';
 
@@ -18,37 +31,37 @@ or pick a starting point below.
 <HomeSearch />
 
 <Cards>
-  <Card title="Get started" to="/get-started">
+  <Card title="Get started" to="/get-started" icon={Rocket}>
     Install PlatformIO, create your first project, and follow step-by-step tutorials.
   </Card>
-  <Card title="PlatformIO IDE" to="/ide">
+  <Card title="PlatformIO IDE" to="/ide" icon={CodeXml}>
     Develop, build, upload, and debug in Visual Studio Code.
   </Card>
-  <Card title="PlatformIO Core" to="/core">
+  <Card title="PlatformIO Core" to="/core" icon={Terminal}>
     Install the `pio` CLI, configure projects, manage libraries, and extend the build.
   </Card>
-  <Card title="PlatformIO Registry" to="/registry">
+  <Card title="PlatformIO Registry" to="/registry" icon={Package}>
     Find, publish, and share libraries, platforms, and tools.
   </Card>
-  <Card title="PlatformIO Account" to="/account">
+  <Card title="PlatformIO Account" to="/account" icon={Users}>
     Sign in, manage organizations and teams, and create API tokens.
   </Card>
-  <Card title="Debugging" to="/debugging">
+  <Card title="Debugging" to="/debugging" icon={Bug}>
     Debug embedded firmware with supported boards and debug probes.
   </Card>
-  <Card title="Unit testing" to="/unit-testing">
+  <Card title="Unit testing" to="/unit-testing" icon={FlaskConical}>
     Run tests on the device, in a simulator, or on your computer.
   </Card>
-  <Card title="Static code analysis" to="/static-analysis">
+  <Card title="Static code analysis" to="/static-analysis" icon={ScanSearch}>
     Find defects with Cppcheck and Clang-Tidy.
   </Card>
-  <Card title="CI/CD" to="/ci">
+  <Card title="CI/CD" to="/ci" icon={Workflow}>
     Build and test projects in GitHub Actions, GitLab, and other CI services.
   </Card>
-  <Card title="Hardware" to="/hardware">
+  <Card title="Hardware" to="/hardware" icon={Cpu}>
     Supported development platforms, frameworks, and boards.
   </Card>
-  <Card title="Reference" to="/reference">
+  <Card title="Reference" to="/reference" icon={BookOpen}>
     The `pio` CLI, `platformio.ini` options, environment variables, `library.json`, and the scripting API.
   </Card>
 </Cards>
