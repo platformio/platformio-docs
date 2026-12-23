@@ -1,5 +1,5 @@
 ---
-description: "If you would like to change the default PlatformIO's Test Runner for the Doctest, please implement your Custom Testing Framework runner extending DoctestTestRunner class."
+description: "If you would like to change the default PlatformIO's Test Runner for the Doctest, implement your Custom Testing Framework runner extending DoctestTestRunner class."
 ---
 
 # Doctest
@@ -107,7 +107,7 @@ int main(int argc, char **argv)
 }
 ```
 
-Now, you can run tests using the [pio test](../../reference/cli/pio-test.md) command. If you need a full output from the Doctest, please use [`pio test --verbose`](../../reference/cli/pio-test.md#cmdoption-pio-test-v) option.
+Now, you can run tests using the [pio test](../../reference/cli/pio-test.md) command. If you need a full output from the Doctest, use [`pio test --verbose`](../../reference/cli/pio-test.md#cmdoption-pio-test-v) option.
 
 **Useful links**
 
@@ -198,4 +198,4 @@ Stop executing test cases after the first error and include  successful assertio
 
 ## Test Runner {#test-runner}
 
-If you would like to change the default PlatformIO's Test Runner for the Doctest, please implement your [Custom Testing Framework](./custom/index.md) runner extending [DoctestTestRunner](https://github.com/platformio/platformio-core/blob/develop/platformio/test/runners/doctest.py) class. See [Custom Testing Framework](./custom/index.md) for examples.
+If you would like to change the default PlatformIO's Test Runner for the Doctest, implement your [Custom Testing Framework](./custom/index.md) runner extending [DoctestTestRunner](https://github.com/platformio/platformio-core/blob/develop/platformio/test/runners/doctest.py) class. See [Custom Testing Framework](./custom/index.md) for examples.

@@ -69,7 +69,7 @@ Install specified library using [Package Specifications](#cmd-pkg-install-specif
 **Examples**
 
 ```bash
-pio pkg install -l "bblanchon/ArduinoJson@^6.19.2" -l "milesburton/DallasTemperature@^3.9.1"
+pio pkg install -l "bblanchon/ArduinoJson@^7.4.3" -l "milesburton/DallasTemperature@^4.1.0"
 pio pkg install --library https://github.com/Makuna/NeoPixelBus.git
 ```
 
@@ -227,7 +227,7 @@ Install the specified version of a package from the [PlatformIO Registry](https:
 **Example**
 
 ```bash
-bblanchon/ArduinoJson@6.9.12
+bblanchon/ArduinoJson@7.4.3
 ```
 
 ### Registry: Version Requirements {#registry-version-requirements}
@@ -239,7 +239,7 @@ Install the latest version of a package from the [PlatformIO Registry](https://r
 **Example**
 
 ```bash
-bblanchon/ArduinoJson@>=6,!=6.13.0
+bblanchon/ArduinoJson@>=7,!=7.1.0
 ```
 
 ### Repository (git, hg, svn) {#repository-git-hg-svn}
@@ -388,14 +388,14 @@ You can override a package folder name in the Package Manager storage using the 
 **Examples**
 
 ```bash
-# TAR archive
-https://github.com/bblanchon/ArduinoJson/archive/refs/heads/6.x.tar.gz
+# TAR archive of a tag
+https://github.com/bblanchon/ArduinoJson/archive/refs/tags/v7.4.3.tar.gz
 
-# ZIP archive
-https://github.com/bblanchon/ArduinoJson/archive/refs/heads/6.x.zip
+# ZIP archive of a tag
+https://github.com/bblanchon/ArduinoJson/archive/refs/tags/v7.4.3.zip
 
 # Custom package folder name "JSON" in the storage
-JSON=https://github.com/bblanchon/ArduinoJson/archive/refs/heads/6.x.tar.gz
+JSON=https://github.com/bblanchon/ArduinoJson/archive/refs/tags/v7.4.3.tar.gz
 ```
 
 <a id="cmd-pkg-install-requirements"></a>
@@ -422,7 +422,7 @@ The version requirements can take any of the following forms (see [Semver cheats
 - `>0.1.0,!=0.2.0,<0.3.0` - any version greater than `0.1.0`, not equal to `0.2.0` and less than `0.3.0`
 - `1.2.3` - an exact version number. Use only this exact version.
 
-To list available package versions and installation instructions, please visit the [PlatformIO Registry](https://registry.piolabs.com).
+To list available package versions and installation instructions, visit the [PlatformIO Registry](https://registry.piolabs.com).
 
 **Example:**
 

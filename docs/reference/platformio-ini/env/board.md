@@ -1,5 +1,5 @@
 ---
-description: "A board ID (platformio.ini option board)."
+description: "The board ID of an environment (platformio.ini option board)."
 ---
 
 # `board`
@@ -7,11 +7,28 @@ description: "A board ID (platformio.ini option board)."
 - **Type:** String
 - **Multiple values:** No
 
-*PlatformIO* has pre-configured settings for the most popular boards:
+The ID of the board to build for. The board definition gives PlatformIO the
+microcontroller, its clock, flash and RAM sizes, the supported frameworks, and
+the default upload and debug settings, so most projects need no other
+hardware options.
 
-- build configuration
-- upload configuration
-- debugging configuration
-- connectivity information, etc.
+Find a board ID in the [Boards](/hardware/boards) catalog or with
+[`pio boards`](../../cli/pio-boards.md):
 
-You can find a valid  `board` ID in the [Boards](/hardware/boards) catalog or with the [pio boards](../../cli/pio-boards.md) command.
+```bash
+pio boards esp32
+```
+
+## Example
+
+```ini
+[env:nucleo_f401re]
+platform = ststm32
+board = nucleo_f401re
+framework = stm32cube
+```
+
+To change one setting of a board definition, such as its flash size or clock,
+use the `board_*` options in [Platform options](./platform-options.md). For a
+custom PCB, write your own board definition: see
+[Custom boards](../../../core/custom-platforms-and-boards/creating-board.md).

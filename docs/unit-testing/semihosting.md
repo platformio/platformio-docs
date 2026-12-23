@@ -18,7 +18,7 @@ Secondly, you need to override the [test_testing_command](../reference/platformi
 
 In this example, we run a simple `test_dummy` test on the [ST Nucleo L152RE](/hardware/boards/ststm32/nucleo-l152re) board from the [ST STM32](/hardware/platforms/ststm32) development platform.
 
-The configuration is done in `enable_semihosting.py` extra script using [Advanced Scripting](../core/scripting/index.md). The example uses [Unity](./frameworks/unity.md) testing framework and the [Custom unity_config.h](./frameworks/unity.md#unit-testing-frameworks-unity-custom-config).
+The configuration is done in `enable_semihosting.py` [extra script](../core/scripting/index.md). The example uses [Unity](./frameworks/unity.md) testing framework and the [Custom unity_config.h](./frameworks/unity.md#unit-testing-frameworks-unity-custom-config).
 
 See the [source code and complete PlatformIO project](https://github.com/platformio/platformio-examples/tree/develop/unit-testing/semihosting).
 

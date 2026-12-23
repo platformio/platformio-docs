@@ -6,7 +6,7 @@ description: "PlatformIO Build System uses this folder for project environments 
 
 :::warning
 
-**PLEASE DO NOT EDIT FILES IN THIS FOLDER**. PlatformIO will overwrite your changes on the next build. **THIS IS A CACHE DIRECTORY**.
+**DO NOT EDIT FILES IN THIS FOLDER**. PlatformIO will overwrite your changes on the next build. **THIS IS A CACHE DIRECTORY**.
 
 :::
 

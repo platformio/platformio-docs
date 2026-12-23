@@ -1,5 +1,5 @@
 ---
-description: "A custom list of targets for PlatformIO Build System (platformio.ini option targets)."
+description: "Project targets that pio run processes when you give no --target (platformio.ini option targets)."
 ---
 
 # `targets`
@@ -7,29 +7,42 @@ description: "A custom list of targets for PlatformIO Build System (platformio.i
 - **Type:** String
 - **Multiple values:** Yes
 
-A list of targets which will be processed by the [pio run](../../cli/pio-run.md) command by default. You can enter more than one target, if separated by comma+space **", "**.
+The [project targets](../../cli/pio-run.md#cmdoption-pio-run-list-targets)
+that [`pio run`](../../cli/pio-run.md) processes for this environment when the
+command has no `--target` option. Targets run in the order you list them.
+Separate them with `, ` (a comma and a space) or put one per line.
 
-See [`pio run --list-targets`](../../cli/pio-run.md#cmdoption-pio-run-list-targets) documentation for the other targets.
+With no `targets`, `pio run` only builds the firmware. A
+[`pio run --target`](../../cli/pio-run.md#cmdoption-pio-run-t) option on the
+command line replaces this list.
 
-## Examples
+Run `pio run --list-targets -e <env>` to see the targets of an environment;
+they depend on its development platform.
 
-1. Build a project using [Release Configuration](../../../core/projects/build-configurations.md), upload the firmware, and start [Serial Monitor](../../cli/pio-device/monitor.md) automatically:
+## Example
 
-   ```ini
-   [env:upload_and_monitor]
-   targets = upload, monitor
-   ```
+Build, upload and open the [serial monitor](../../cli/pio-device/monitor.md)
+with a plain `pio run`:
 
-2. Build a project using [Debug Configuration](../../../core/projects/build-configurations.md).
-
-**Tip!** You can use these targets like an option to [`pio run --target`](../../cli/pio-run.md#cmdoption-pio-run-t) command. For example:
-
-```bash
-# clean project
-pio run -t clean
-
-# dump current build environment
-pio run --target envdump
+```ini
+[env:uno]
+platform = atmelavr
+board = uno
+framework = arduino
+targets = upload, monitor
 ```
 
-When no targets are defined, *PlatformIO* will build only sources by default.
+The same targets for one run, without the option:
+
+```bash
+pio run -e uno -t upload -t monitor
+```
+
+:::tip
+
+A target that changes a device, such as `upload` or `uploadfs`, then runs on
+every `pio run`, also in CI. Keep such a list in an environment you use at
+your desk, or in a [local configuration file](../platformio/extra-configs.md)
+that stays out of Git.
+
+:::

@@ -11,4 +11,4 @@ description: "A location where PlatformIO Core stores caching information (reque
 
 [PlatformIO Core (CLI)](../../../core/index.md) uses this folder to store caching information (requests to PlatformIO Registry, downloaded packages and other service information).
 
-To reset a cache, please run [`pio system prune --cache`](../../cli/pio-system/prune.md#cmdoption-pio-system-prune-cache) command.
+To reset a cache, run [`pio system prune --cache`](../../cli/pio-system/prune.md#cmdoption-pio-system-prune-cache) command.

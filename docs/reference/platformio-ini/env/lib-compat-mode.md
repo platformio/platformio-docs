@@ -14,7 +14,7 @@ Read [Library Dependency Finder (LDF)](../../../core/libraries/ldf.md) guide fir
 - **Multiple values:** No
 - **Default:** `soft`
 
-Library compatibility mode allows one to control strictness of Library Dependency Finder. See [Compatibility Mode](../../../core/libraries/ldf.md#ldf-compat-mode) for details and available options.
+Library compatibility mode controls the strictness of Library Dependency Finder. See [Compatibility Mode](../../../core/libraries/ldf.md#ldf-compat-mode) for details and available options.
 
 By default, this value is set to `lib_compat_mode = soft` and means that LDF will check only for framework compatibility.
 

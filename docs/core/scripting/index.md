@@ -50,7 +50,7 @@ their own with a Python interpreter. Scripting requires Python knowledge.
 | [Custom options in `platformio.ini`](./examples/platformio-ini-custom-options.md) | Read your own options from `platformio.ini` |
 | [Split C/C++ build flags](./examples/split-build-flags.md) | Different flags for C and C++ files |
 | [Extra linker flags without `-Wl,`](./examples/extra-linker-flags.md) | Pass flags to the linker directly |
-| [Upload to a cloud service (OTA)](./examples/upload-to-cloud.md) | Replace the upload step |
+| [Upload firmware over HTTP (OTA)](./examples/upload-over-http.md) | Replace the upload step with your own command |
 | [Custom firmware name](./examples/custom-program-name.md) | Change the name of the built program |
 | [Asking for input](./examples/asking-for-input.md) | Prompt the user during the build |
 | [Override package files](./examples/override-package-files.md) | Patch files of a framework or toolchain |

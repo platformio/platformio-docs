@@ -11,6 +11,6 @@ A protocol that "uploader" tool uses to talk to a board. Check [Boards](/hardwar
 
 :::note
 
-`upload_protocol = custom` allows one to use a custom `upload_command` - see below.
+`upload_protocol = custom` makes PlatformIO run your own [`upload_command`](./upload-command.md).
 
 :::

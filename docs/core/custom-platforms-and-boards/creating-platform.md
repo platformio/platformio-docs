@@ -1,10 +1,10 @@
 ---
-description: "If the published development platform has an issue and you would like to remove it from the PlatformIO Trusted Registry, please use pio pkg unpublish command."
+description: "If the published development platform has an issue and you would like to remove it from the PlatformIO Trusted Registry, use pio pkg unpublish command."
 ---
 
 # Custom development platforms
 
-*PlatformIO* can build the same binary code under different host systems via the single command [pio run](../../reference/cli/pio-run.md) without any dependent software or requirements.
+PlatformIO can build the same binary code under different host systems via the single command [pio run](../../reference/cli/pio-run.md) without any dependent software or requirements.
 
 A *manifest* describes how to produce binaries for a particular platform under one or multiple host systems by a set of build scripts, toolchains, the settings for the most popular embedded boards, etc.
 
@@ -19,7 +19,7 @@ This guide explains how to write manifests, to support building for new developm
 
 ## Examples {#examples}
 
-Please take a look at the source code of existing [PlatformIO Development Platforms](https://github.com/topics/platformio-platform).
+Take a look at the source code of existing [PlatformIO Development Platforms](https://github.com/topics/platformio-platform).
 
 <a id="platform-creating-packages"></a>
 
@@ -186,4 +186,4 @@ Now, you can use `myplatform` as value for the [platform](../../reference/platfo
 
 You can publish a development platform to the **PlatformIO Trusted Registry** using [pio pkg publish](../../reference/cli/pio-pkg/publish.md) command. Other developers will be able to install it. Every time when you modify a source code of a development platform you will need to increment the "version" field in "platform.json" manifest and re-publish again.
 
-If the published development platform has an issue and you would like to remove it from the PlatformIO Trusted Registry, please use [pio pkg unpublish](../../reference/cli/pio-pkg/unpublish.md) command.
+If the published development platform has an issue and you would like to remove it from the PlatformIO Trusted Registry, use [pio pkg unpublish](../../reference/cli/pio-pkg/unpublish.md) command.

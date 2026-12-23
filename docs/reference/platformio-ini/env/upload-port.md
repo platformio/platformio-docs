@@ -16,9 +16,9 @@ This option is used by "uploader" tool when sending firmware to board via `uploa
 - `/media/disk` - physical path to media disk/flash drive ([Mbed](/hardware/frameworks/mbed) enabled boards)
 - `D:` - physical path to media disk/flash drive (Windows OS).
 
-If `upload_port` isn't specified, then *PlatformIO* will try to detect it automatically.
+With no `upload_port`, PlatformIO detects the port.
 
-To print all available serial ports please use [pio device list](../../cli/pio-device/list.md) command.
+To list the serial ports, run [pio device list](../../cli/pio-device/list.md).
 
 Note that you can use patterns:
 

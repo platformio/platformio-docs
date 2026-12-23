@@ -16,9 +16,23 @@ The default value is the user's home directory:
 - Unix `~/.platformio`
 - Windows `%HOMEPATH%\.platformio`
 
-## Example
+## Examples
 
 ```ini
 [platformio]
-core_dir = /path/to/custom/pio-core/storage
+core_dir = /opt/platformio
 ```
+
+Most often you set it for a whole machine instead, with the
+[`PLATFORMIO_CORE_DIR`](../../environment-variables.md#envvar-PLATFORMIO_CORE_DIR)
+environment variable. On a CI runner, for example, point it to a folder that
+the runner keeps between jobs, so that toolchains and frameworks are
+downloaded once:
+
+```bash
+export PLATFORMIO_CORE_DIR=/var/cache/platformio
+pio run
+```
+
+Every project that runs with the same `core_dir` shares its installed
+platforms and packages.

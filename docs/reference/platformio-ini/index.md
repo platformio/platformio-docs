@@ -56,67 +56,45 @@ and the [tutorials](../../get-started/tutorials/index.md).
 [platformio]
 default_envs = nodemcuv2
 
-; custom common options
-[common]
+; Options shared by every [env:NAME] below
+[env]
+framework = arduino
 build_flags =
     -D VERSION=1.2.3
-    -D DEBUG=1
-lib_deps_builtin =
-    SPI
-    Wire
-lib_deps_external =
-    bblanchon/ArduinoJson @ ~5.6,!=5.4
-    https://github.com/gioblu/PJON.git#v2.0
-    IRremoteESP8266=https://github.com/markszabo/IRremoteESP8266/archive/master.zip
+lib_deps =
+    bblanchon/ArduinoJson @ ^7.4.3
+    knolleary/PubSubClient @ ^2.8
+test_ignore = test_desktop
 
 [env:nodemcuv2]
-platform = espressif8266
-framework = arduino
+platform = espressif8266 @ ^4.2.1
 board = nodemcuv2
-
-; Build options
 build_flags =
-    ${common.build_flags}
-    -DSSID_NAME=HELLO
-    -DSSID_PASWORD=WORLD
-
-; Library options
+    ${env.build_flags}
+    '-D WIFI_SSID="${sysenv.WIFI_SSID}"'
+    '-D WIFI_PASS="${sysenv.WIFI_PASS}"'
 lib_deps =
-    ${common.lib_deps_builtin}
-    ${common.lib_deps_external}
-    https://github.com/me-no-dev/ESPAsyncTCP.git
-    knolleary/PubSubClient@^2.8
-    paulstoffregen/OneWire
-
-; Serial Monitor options
+    ${env.lib_deps}
+    esp32async/ESPAsyncTCP @ ^2.0.0
 monitor_speed = 115200
-monitor_filters = hexlify
-
-; Unit Testing options
-test_ignore = test_desktop
+monitor_filters = esp8266_exception_decoder
 
 [env:bluepill_f103c8]
-platform = ststm32
-framework = arduino
+platform = ststm32 @ ^20.1.0
 board = bluepill_f103c8
-
-; Library options
-lib_deps = ${common.lib_deps_external}
-
-; Debug options
-debug_tool = custom
-debug_server =
-    ${platformio.packages_dir}/tool-jlink/JLinkGDBServer
-    -singlerun
-    -if
-    SWD
-    -select
-    USB
-    -port
-    2331
-    -device
-    STM32F103C8
-
-; Unit Testing options
-test_ignore = test_desktop
+upload_protocol = jlink
+debug_tool = jlink
 ```
+
+What it does:
+
+- `pio run` builds only `nodemcuv2`, the [default environment](./platformio/default-envs.md);
+  `pio run -e bluepill_f103c8` builds the other one.
+- Both environments get `framework`, `lib_deps` and `test_ignore` from
+  [`[env]`](./env/index.md#common-env). `nodemcuv2` sets its own `build_flags`
+  and `lib_deps`, so it includes the shared values with `${env.build_flags}`
+  and `${env.lib_deps}`: a value set in an environment replaces the shared one.
+- The Wi-Fi credentials come from system environment variables, so they stay
+  out of the file; see [Keep secrets out of `platformio.ini`](./interpolation.md#keep-secrets-out).
+- Platforms and libraries are pinned to a major version, so the project builds
+  the same way on every machine.

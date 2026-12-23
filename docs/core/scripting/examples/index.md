@@ -9,7 +9,7 @@ The best examples are [PlatformIO development platforms](https://github.com/topi
 - [Custom options in `platformio.ini`](./platformio-ini-custom-options.md)
 - [Split C/C++ build flags](./split-build-flags.md)
 - [Extra linker flags without `-Wl,` prefix](./extra-linker-flags.md)
-- [Upload to Cloud (OTA)](./upload-to-cloud.md)
+- [Upload firmware over HTTP (OTA)](./upload-over-http.md)
 - [Custom firmware/program name](./custom-program-name.md)
 - [Asking for input (prompts)](./asking-for-input.md)
 - [Override package files](./override-package-files.md)

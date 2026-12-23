@@ -22,10 +22,10 @@ Allowed requirements for dependent library:
 ```javascript
 "dependencies":
 {
-    "bblanchon/ArduinoJson": "^6.16.1",
-    "me-no-dev/AsyncTCP": "*",
+    "bblanchon/ArduinoJson": "^7.4.3",
+    "esp32async/AsyncTCP": "^3.6.1",
     "external-repo": "https://github.com/user/package.git#1.2.3",
-    "external-zip": "https://github.com/me-no-dev/AsyncTCP/archive/master.zip"
+    "external-zip": "https://github.com/ESP32Async/AsyncTCP/archive/refs/tags/v3.6.1.zip"
 }
 ```
 
@@ -37,12 +37,12 @@ More advanced usage:
     {
         "owner": "bblanchon",
         "name": "ArduinoJson",
-        "version": "^6.16.1"
+        "version": "^7.4.3"
     },
     {
-        "owner": "me-no-dev",
+        "owner": "esp32async",
         "name": "AsyncTCP",
-        "version": "*",
+        "version": "^3.6.1",
         "platforms": ["espressif32"]
     },
     {
@@ -51,7 +51,7 @@ More advanced usage:
     },
     {
         "name": "external-zip",
-        "version": "https://github.com/me-no-dev/AsyncTCP/archive/master.zip"
+        "version": "https://github.com/ESP32Async/AsyncTCP/archive/refs/tags/v3.6.1.zip"
     }
 ]
 ```

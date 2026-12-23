@@ -31,12 +31,12 @@ lib_deps =
   ; owner-based declaration
   knolleary/PubSubClient
 
-  ; SemVer specification
-  bblanchon/ArduinoJson @ ~5.6,!=5.4
+  ; version requirement: any 7.x from 7.4.3 on
+  bblanchon/ArduinoJson @ ^7.4.3
 
-  ; external Git resource
-  https://github.com/gioblu/PJON.git#v2.0
+  ; Git repository at a tag
+  https://github.com/knolleary/pubsubclient.git#v2.8
 
-  ; custom name
-  IRremoteESP8266=https://github.com/markszabo/IRremoteESP8266/archive/master.zip
+  ; archive of a tag, installed under a custom name
+  IRremote=https://github.com/crankyoldgit/IRremoteESP8266/archive/refs/tags/v2.9.0.zip
 ```

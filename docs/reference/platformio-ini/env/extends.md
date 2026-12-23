@@ -7,9 +7,20 @@ description: "Inherit configuration from other sections or build environments (p
 - **Type:** String
 - **Multiple values:** Yes
 
-This option allows one to inherit configuration from other sections or build environments in [`platformio.ini`](../index.md). Multiple items are allowed, split them with `,` or with a new line.
+Copies the options of other sections into this one. List the sections
+separated by `, ` or one per line; they can be environments (`env:release`) or
+your own sections (`[common]`). A section you extend can extend others itself.
 
-If you need to extend only a few options from some section, please take a look at [Interpolation of Values](../interpolation.md).
+When the same option is set in several places, PlatformIO takes the first one
+it finds, in this order:
+
+1. The section itself.
+2. The sections in `extends`, the last listed first.
+3. The shared [`[env]`](./index.md#common-env) section.
+
+The value found replaces the others; values are not joined. To combine values,
+such as two lists of `lib_deps`, use [interpolation](../interpolation.md)
+instead. Run `pio project config` to see the result.
 
 ## Example
 
@@ -18,12 +29,12 @@ If you need to extend only a few options from some section, please take a look a
 lib_ldf_mode = chain+
 lib_compat_mode = strict
 
-[espressi32_base]
-platform = platformio/espressif32
+[esp32_base]
+platform = platformio/espressif32 @ ^9.0.0
 framework = arduino
 
 [env:release]
-extends = espressi32_base, strict_ldf
+extends = esp32_base, strict_ldf
 board = esp32dev
 build_flags = -D RELEASE
 
@@ -33,36 +44,33 @@ build_type = debug
 build_flags = -D DEBUG
 ```
 
-:::warning
+`env:debug` gets every option of `env:release`, `esp32_base` and `strict_ldf`;
+only `build_flags` is its own.
 
-Note that the `extends` option doesn't merge values from multiple sections or environments. If multiple items specified in the extends field then only values from the latter one will be used in the final configuration. For example:
+## Same option in several sections {#same-option}
 
 ```ini
-[base]
+[env]
 platform = teensy
 framework = arduino
-board = teensy31
+board = teensy41
 
-[lib_deps1]
+[mqtt]
 lib_deps =
-    monstrenyatko/ArduinoMqtt @ ^1.5.1
-    bblanchon/ArduinoJson @ ^6.18.3
     knolleary/PubSubClient @ ^2.8
+    bblanchon/ArduinoJson @ ^7.4.3
 
-[lib_deps2]
+[logging]
 lib_deps =
-    sstaub/Ticker @ ^4.3.0
     thijse/ArduinoLog @ ^1.1.1
-    adafruit/RTClib @ ^1.14.0
 
-[env:final]
-extends = base, lib_deps1, lib_deps2
-; The values from `lib_deps2` will override the values from lib_deps1, so
-; the final `lib_deps` option will be equivalent to the following:
-; lib_deps =
-;    sstaub/Ticker @ ^4.3.0
-;    thijse/ArduinoLog @ ^1.1.1
-;    adafruit/RTClib @ ^1.14.0
+[env:only_logging]
+; lib_deps comes from [logging] only: the last listed section wins
+extends = mqtt, logging
+
+[env:both]
+; join the two lists with interpolation
+lib_deps =
+    ${mqtt.lib_deps}
+    ${logging.lib_deps}
 ```
-
-:::

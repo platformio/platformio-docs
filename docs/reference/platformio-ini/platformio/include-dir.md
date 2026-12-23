@@ -11,4 +11,4 @@ description: "A default location for project header files. PlatformIO Build Syst
 
 The path to project's default header files. PlatformIO uses it for the [pio run](../../cli/pio-run.md) command. The default value is `include` meaning an `include` directory located under the root directory of the project. This path will be added to `CPPPATH` of the build environment.
 
-If you need to add extra include directories to `CPPPATH` scope, please use [build_flags](../env/build-flags.md) with `-I /path/to/extra/dir` option.
+If you need to add extra include directories to `CPPPATH` scope, use [build_flags](../env/build-flags.md) with `-I /path/to/extra/dir` option.

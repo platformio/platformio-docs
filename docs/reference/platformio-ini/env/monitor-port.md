@@ -9,7 +9,7 @@ description: "A port, a number or a device name (platformio.ini option monitor_p
 
 Port, a number or a device name, or valid [URL Handlers](https://pyserial.readthedocs.io/en/latest/url_handlers.html).
 
-To print all available serial ports please use [pio device list](../../cli/pio-device/list.md) command.
+To list the serial ports, run [pio device list](../../cli/pio-device/list.md).
 
 Note that you can use patterns for serial ports:
 

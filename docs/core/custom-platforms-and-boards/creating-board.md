@@ -1,10 +1,10 @@
 ---
-description: "Please take a look at the source code of PlatformIO Development Platforms and navigate to boards folder of the repository."
+description: "Take a look at the source code of PlatformIO Development Platforms and navigate to boards folder of the repository."
 ---
 
 # Custom embedded boards
 
-*PlatformIO* has pre-built settings for many popular embedded boards. The list of these boards is available in the [Boards](../../hardware/boards/index.md) catalog or through the CLI command [pio boards](../../reference/cli/pio-boards.md).
+PlatformIO has pre-built settings for many popular embedded boards. The list of these boards is available in the [Boards](../../hardware/boards/index.md) catalog or through the CLI command [pio boards](../../reference/cli/pio-boards.md).
 
 Custom boards can also be defined from scratch or by overriding settings of existing boards. All data is declared using the [JSON syntax](http://en.wikipedia.org/wiki/JSON) via [associative array](http://en.wikipedia.org/wiki/Associative_array) name/value pairs.
 
@@ -58,10 +58,10 @@ Now, you can use `myboard` for the [board](../../reference/platformio-ini/env/bo
 
 :::note
 
-You can have custom boards per project. In this case, please put your board's JSON files to [boards_dir](../../reference/platformio-ini/platformio/boards-dir.md).
+You can have custom boards per project. In this case, put your board's JSON files to [boards_dir](../../reference/platformio-ini/platformio/boards-dir.md).
 
 :::
 
 ## Examples {#examples}
 
-Please take a look at the source code of [PlatformIO Development Platforms](https://github.com/platformio?query=platform-) and navigate to `boards` folder of the repository.
+Take a look at the source code of [PlatformIO Development Platforms](https://github.com/platformio?query=platform-) and navigate to `boards` folder of the repository.

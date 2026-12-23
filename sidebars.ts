@@ -155,7 +155,7 @@ const sidebars: SidebarsConfig = {
         'core/scripting/examples/override-package-files',
         'core/scripting/examples/platformio-ini-custom-options',
         'core/scripting/examples/split-build-flags',
-        'core/scripting/examples/upload-to-cloud',
+        'core/scripting/examples/upload-over-http',
       ]),
     ]),
     section('Custom platforms & boards', 'core/custom-platforms-and-boards', [

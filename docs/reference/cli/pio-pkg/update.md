@@ -71,7 +71,7 @@ Update specified library. Repeat the option for several packages.
 **Examples**
 
 ```bash
-pio pkg update -l "bblanchon/ArduinoJson@^6.19.2" -l "milesburton/DallasTemperature@^3.9.1"
+pio pkg update -l "bblanchon/ArduinoJson@^7.4.3" -l "milesburton/DallasTemperature@^4.1.0"
 pio pkg update --library https://github.com/Makuna/NeoPixelBus.git
 ```
 

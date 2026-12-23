@@ -1,5 +1,5 @@
 ---
-description: "In order to use the CERT addon, simply specify it as an additional flag in check_flags section:."
+description: "To use the CERT addon, add it to check_flags:"
 ---
 
 # Cppcheck
@@ -172,7 +172,7 @@ The full list of implemented `MISRA` checks can be found on [the official webpag
 
 `SEI CERT` coding standard provides rules for secure coding in the C programming language. The goal of these rules and recommendations is to develop safe, reliable, and secure systems, for example by eliminating undefined behaviors that can lead to undefined program behaviors and exploitable vulnerabilities.
 
-In order to use the `CERT` addon, simply specify it as an additional flag in [check_flags](../../reference/platformio-ini/env/check-flags.md) section:
+To use the `CERT` addon, add it to [check_flags](../../reference/platformio-ini/env/check-flags.md) section:
 
 ```ini
 [env:myenv]

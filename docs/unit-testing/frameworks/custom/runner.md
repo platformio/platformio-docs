@@ -6,7 +6,7 @@ description: "See more custom test runner Examples."
 
 Setting the [test_framework](../../../reference/platformio-ini/env/test-framework.md) option to the `custom` will instruct PlatformIO to look for a `test_custom_runner.py` file located in the current (running) test folder. If the file is not found, PlatformIO will check the parent folders in a tree until reaches the [test_dir](../../../reference/platformio-ini/platformio/test-dir.md).
 
-If you plan to use a custom test framework for ALL tests, please put the `test_custom_runner.py` file at the root of [test_dir](../../../reference/platformio-ini/platformio/test-dir.md). Otherwise, use [Test Hierarchy](../../structure/hierarchy.md) and put it to the test folder or to the group of tests that depend on it.
+If you plan to use a custom test framework for ALL tests, put the `test_custom_runner.py` file at the root of [test_dir](../../../reference/platformio-ini/platformio/test-dir.md). Otherwise, use [Test Hierarchy](../../structure/hierarchy.md) and put it to the test folder or to the group of tests that depend on it.
 
 The `test_custom_runner.py` is a Python-based script. It must contain the [CustomTestRunner](./api.md#unit-testing-frameworks-custom-api-test-runner) class. See a base example of `test_custom_runner.py`:
 

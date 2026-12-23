@@ -83,15 +83,13 @@ reproducible and a library update cannot break your project unexpectedly.
 ```ini
 [env:myenv]
 lib_deps =
-  ; Depend on the latest 6.x stable version of ArduinoJson.
-  ; The minimum required version is 6.19.4.
-  ; New functionality (backward-compatible) and bug-fixed are allowed
-  bblanchon/ArduinoJson @ ^6.19.4
+  ; The latest 7.x version of ArduinoJson, at least 7.4.3:
+  ; new backward-compatible features and bug fixes are allowed
+  bblanchon/ArduinoJson @ ^7.4.3
 
-  ; Depend on the exact 1.1.1 version
-  ; No new functionality (backward-compatible) or bug fixes.
+  ; Exactly version 3.6.1: no new features or bug fixes.
   ; Recommended for safety-critical projects
-  me-no-dev/AsyncTCP @ 1.1.1
+  esp32async/AsyncTCP @ 3.6.1
 
   ; Depend on the particular tag (v2.13) of a Git repository
   https://github.com/username/HelloWorld.git#v2.13
@@ -106,9 +104,9 @@ lib_deps =
   ; Lead to the conflicts when there are multiple libraries with the same name
   OneWire
 
-  ; Depend on ANY/Latest version of the development platform
+  ; Depend on any version, the latest one included,
   ; allowing breaking changes
-  me-no-dev/AsyncTCP
+  esp32async/AsyncTCP
 
   ; Depend on the development branch of the Git repository,
   ; allow breaking changes, and untested commits
