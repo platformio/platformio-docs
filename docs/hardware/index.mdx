@@ -3,6 +3,7 @@ title: Hardware
 hide_table_of_contents: true
 ---
 
+import {Blocks, Cable, CircuitBoard, Layers} from 'lucide-react';
 import {Card, Cards} from '@site/src/components/Cards';
 
 # Hardware
@@ -10,16 +11,16 @@ import {Card, Cards} from '@site/src/components/Cards';
 Everything PlatformIO can build for, upload to, and debug.
 
 <Cards>
-  <Card title="Platforms" to="/hardware/platforms">
+  <Card title="Platforms" to="/hardware/platforms" icon={Layers}>
     Development platforms: toolchains, build scripts, and upload tools per architecture.
   </Card>
-  <Card title="Frameworks" to="/hardware/frameworks">
+  <Card title="Frameworks" to="/hardware/frameworks" icon={Blocks}>
     Arduino, ESP-IDF, Zephyr, STM32Cube, and other supported frameworks.
   </Card>
-  <Card title="Boards" to="/hardware/boards">
+  <Card title="Boards" to="/hardware/boards" icon={CircuitBoard}>
     Configuration and debugging details for every supported board.
   </Card>
-  <Card title="Debug probes" to="/debugging/probes">
+  <Card title="Debug probes" to="/debugging/probes" icon={Cable}>
     J-Link, ST-LINK, CMSIS-DAP, ESP-Prog, and other debug probes.
   </Card>
 </Cards>
