@@ -1,5 +1,5 @@
 ---
-description: "A list of project library dependencies which should be installed automatically before a build process (platformio.ini option lib_deps)."
+description: "The libraries that an environment depends on, which PlatformIO installs before the build (platformio.ini option lib_deps)."
 ---
 
 # `lib_deps`

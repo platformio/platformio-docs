@@ -1,5 +1,5 @@
 ---
-description: "List of defect severity types for analysis (platformio.ini option check_severity)."
+description: "The severities of defects that pio check reports: low, medium, high (platformio.ini option check_severity)."
 ---
 
 # `check_severity`
@@ -15,8 +15,9 @@ Another option for filtering source files is [`pio check --severity`](../../cli/
 ## Example
 
 ```ini
-[env:detect_only_medium_or_high_defects]
-platform = ...
-board = ...
+[env:uno]
+platform = atmelavr
+board = uno
+framework = arduino
 check_severity = medium, high
 ```

@@ -1,5 +1,5 @@
 ---
-description: "Process tests where the name matches specified patterns (platformio.ini option test_filter)."
+description: "Run only the tests whose names match the patterns (platformio.ini option test_filter)."
 ---
 
 # `test_filter`

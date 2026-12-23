@@ -1,5 +1,5 @@
 ---
-description: "A storage for the custom/private project libraries (platformio.ini option lib_dir)."
+description: "The project folder of private libraries, which the Library Dependency Finder searches first (platformio.ini option lib_dir)."
 ---
 
 # `lib_dir`

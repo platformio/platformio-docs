@@ -1,5 +1,5 @@
 ---
-description: "A debug adapter speed (JTAG speed) (platformio.ini option debug_speed)."
+description: "The clock speed of the JTAG or SWD interface of the debug probe (platformio.ini option debug_speed)."
 ---
 
 # `debug_speed`
@@ -17,16 +17,15 @@ Note that this option takes effect only if [Development Platforms](../../../hard
 
 ## Examples
 
+A fixed speed of 500 kHz, for a long or noisy SWD cable:
+
 ```ini
-[env:custom_debug_speed_examples]
-...
-
-; fixed speed in kHz
+[env:nucleo_f401re]
+platform = ststm32
+board = nucleo_f401re
+framework = stm32cube
 debug_speed = 500
-
-; automatic speed (only J-Link)
-debug_speed = auto
-
-; adaptive clocking instead of fixed JTAG speed (only J-Link)
-debug_speed = adaptive
 ```
+
+J-Link also takes `debug_speed = auto` (the fastest speed that works) and
+`debug_speed = adaptive` (adaptive clocking, for targets that support it).

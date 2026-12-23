@@ -35,3 +35,15 @@ Run the unit tests:
 ```bash
 uv run --directory scripts pytest
 ```
+
+## check-option-pages.mjs
+
+Checks the option pages of `platformio.ini` (`[env]` and `[platformio]`) and
+`library.json`: each needs a `description` in its front matter and at least
+one fenced code block, the example. The group overview pages (`index.md`,
+`*-options.md`) are skipped. The `build` workflow runs it; run it locally
+before you push:
+
+```bash
+node scripts/check-option-pages.mjs
+```

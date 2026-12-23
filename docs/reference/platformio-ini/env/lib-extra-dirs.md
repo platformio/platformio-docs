@@ -1,5 +1,5 @@
 ---
-description: "A list of extra directories/storages where Library Dependency Finder (LDF) will look for dependencies (platformio.ini option lib_extra_dirs)."
+description: "Extra folders of libraries that the Library Dependency Finder searches (platformio.ini option lib_extra_dirs)."
 ---
 
 # `lib_extra_dirs`

@@ -1,5 +1,5 @@
 ---
-description: "Export only files that matched declared patterns."
+description: "Put only the files and folders that match into the package of a library, in library.json."
 ---
 
 # `include`

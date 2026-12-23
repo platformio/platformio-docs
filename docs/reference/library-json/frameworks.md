@@ -1,5 +1,5 @@
 ---
-description: "A list with compatible frameworks."
+description: "The frameworks that a library works with, in library.json."
 ---
 
 # `frameworks`

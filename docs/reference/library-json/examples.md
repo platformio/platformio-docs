@@ -1,5 +1,5 @@
 ---
-description: "A list of example patterns."
+description: "The example projects of a library, as glob patterns, in library.json."
 ---
 
 # `examples`

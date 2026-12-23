@@ -1,5 +1,5 @@
 ---
-description: "Configure a list of target files or directories for checking (platformio.ini option check_src_filters)."
+description: "The files and folders that pio check analyzes (platformio.ini option check_src_filters)."
 ---
 
 # `check_src_filters`
@@ -20,9 +20,10 @@ By default, `check_src_filters` is predefined to include ALL files from the [src
 ## Example
 
 ```ini
-[env:check_src_filters]
-platform = ...
-board = ...
+[env:uno]
+platform = atmelavr
+board = uno
+framework = arduino
 check_src_filters =
   -<src/*>
   +<src/spi/spi.cpp>

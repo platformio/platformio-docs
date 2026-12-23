@@ -1,5 +1,5 @@
 ---
-description: "Create an archive (`*.a`, static library) from the object files and link it into a firmware (program) (platformio.ini option lib_archive)."
+description: "Whether PlatformIO packs each library into a static archive before linking, or links its object files directly (platformio.ini option lib_archive)."
 ---
 
 # `lib_archive`

@@ -1,5 +1,5 @@
 ---
-description: "Execute custom scripts during the special Package Management CLI life cycle events."
+description: "Commands that PlatformIO runs after it installs a library or before it uninstalls it, in library.json."
 ---
 
 # `scripts`

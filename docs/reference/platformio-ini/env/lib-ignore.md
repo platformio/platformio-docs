@@ -1,5 +1,5 @@
 ---
-description: "A list of library names which should be ignored by Library Dependency Finder (LDF) (platformio.ini option lib_ignore)."
+description: "Libraries that the Library Dependency Finder leaves out of the build, even when the code includes them (platformio.ini option lib_ignore)."
 ---
 
 # `lib_ignore`
@@ -47,12 +47,14 @@ Dependency Graph
 `platformio.ini`
 
 ```ini
-[env:myenv]
-; Single line
-lib_ignore = AsyncMqttClient, DNSServer
-
-; Multi-line
+[env:nodemcuv2]
+platform = espressif8266
+board = nodemcuv2
+framework = arduino
 lib_ignore =
   AsyncMqttClient
   ESP Async WebServer
 ```
+
+On one line, separate the names with commas:
+`lib_ignore = AsyncMqttClient, DNSServer`.

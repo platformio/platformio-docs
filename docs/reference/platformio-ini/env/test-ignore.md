@@ -1,5 +1,5 @@
 ---
-description: "Ignore tests where the name matches specified patterns (platformio.ini option test_ignore)."
+description: "Skip the tests whose names match the patterns (platformio.ini option test_ignore)."
 ---
 
 # `test_ignore`

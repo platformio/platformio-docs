@@ -1,5 +1,5 @@
 ---
-description: "An extra flags for `uploader` tool (platformio.ini option upload_flags)."
+description: "Extra command-line options for the upload tool (platformio.ini option upload_flags)."
 ---
 
 # `upload_flags`

@@ -1,5 +1,5 @@
 ---
-description: "Inherit configuration from other sections or build environments (platformio.ini option extends)."
+description: "Inherit the options of other sections or environments (platformio.ini option extends)."
 ---
 
 # `extends`

@@ -1,5 +1,5 @@
 ---
-description: "A default location where PlatformIO Build System looks for the project C/C++ source files (platformio.ini option src_dir)."
+description: "The folder of the project's source files, src by default (platformio.ini option src_dir)."
 ---
 
 # `src_dir`
