@@ -10,7 +10,7 @@ There is `env.AddBuildMiddleware(callback, pattern)` helper which instructs Plat
 
 If a `pattern` is omitted, the `callback` will be called for each File System Node which is added for the build process.
 
-You can add an unlimited number of build middlewares. They will be called in order of registration. Please note, if a middleware ignores a node (returns `None`), the next middlewares in a chain will be ignored automatically.
+You can add an unlimited number of build middlewares. They will be called in order of registration. If a middleware ignores a node (returns `None`), the next middlewares in a chain will be ignored automatically.
 
 A middleware can be only added to a `PRE` kind of [Launch Types](./launch-types.md).
 

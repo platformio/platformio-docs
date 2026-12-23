@@ -49,7 +49,7 @@ Segger J-Link probe and ST Nucleo F446RE board in pair with J-Link GDB Server:
 
 :::note
 
-You can use configuration below in pair with other boards, not only with ST Nucleo F446RE. In this case, please replace `STM32F446RE` with your own device name in `debug_server` option.
+You can use configuration below in pair with other boards, not only with ST Nucleo F446RE. In this case, replace `STM32F446RE` with your own device name in `debug_server` option.
 
 See full list with [J-Link Supported Devices](https://www.segger.com/downloads/supported_devices_jlink.php?utm_source=platformio&utm_medium=docs).
 
@@ -96,7 +96,7 @@ debug_init_cmds =
 
 ### J-Link as debugger and uploader {#j-link-as-debugger-and-uploader}
 
-Segger J-Link probe as debugger and uploader for a custom board. If you plan to use with other board, please change device `MK20DX256xxx7` to a valid identifier. See supported J-Link devices at [J-LINK](./jlink.md).
+Segger J-Link probe as debugger and uploader for a custom board. If you plan to use with other board, change device `MK20DX256xxx7` to a valid identifier. See supported J-Link devices at [J-LINK](./jlink.md).
 
 - Install [J-Link GDB Server](https://www.segger.com/products/debug-probes/j-link/tools/j-link-gdb-server/about-j-link-gdb-server/?utm_source=platformio&utm_medium=docs)
 
@@ -199,7 +199,7 @@ debug_server =
 
 Using pyOCD for CMSIS-DAP based boards
 
-Firstly, please install [pyOCD](https://github.com/mbedmicro/pyOCD) and check that `pyocd-gdbserver --version` command works.
+Firstly, install [pyOCD](https://github.com/mbedmicro/pyOCD) and check that `pyocd-gdbserver --version` command works.
 
 ```ini
 [env:debug]

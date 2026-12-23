@@ -16,7 +16,7 @@ We highly recommend using the latest PlatformIO Core. See [pio upgrade](../refer
 
 :::
 
-Please read [PlatformIO 6.0 Release Notes](./changelog.mdx#release-notes-6) before.
+Read [PlatformIO 6.0 Release Notes](./changelog.mdx#release-notes-6) before.
 
 ## Migration Steps {#migration-steps}
 
@@ -24,7 +24,7 @@ Please read [PlatformIO 6.0 Release Notes](./changelog.mdx#release-notes-6) befo
 
 1. Replace deprecated `$ pio lib`, `$ pio platform`, and `$ pio update` commands with the unified [Package Management CLI](../reference/cli/pio-pkg/index.md)
 
-2. Avoid using global libraries previously installed using the `$ pio lib --global` command. Ensure that the [globallib_dir](../reference/platformio-ini/platformio/globallib-dir.md) folder is empty. Please use a declarative approach for the safety-critical embedded development and declare project dependencies using the [lib_deps](../reference/platformio-ini/env/lib-deps.md) option
+2. Avoid using global libraries previously installed using the `$ pio lib --global` command. Ensure that the [globallib_dir](../reference/platformio-ini/platformio/globallib-dir.md) folder is empty. Use a declarative approach for the safety-critical embedded development and declare project dependencies using the [lib_deps](../reference/platformio-ini/env/lib-deps.md) option
 
 3. Ensure that project dependencies are declared using the [platform](../reference/platformio-ini/env/platform.md), [platform_packages](../reference/platformio-ini/env/platform-packages.md), and [lib_deps](../reference/platformio-ini/env/lib-deps.md) options in ["platformio.ini" (Project Configuration File)](../reference/platformio-ini/index.md):
 
@@ -44,9 +44,9 @@ Please read [PlatformIO 6.0 Release Notes](./changelog.mdx#release-notes-6) befo
      ; Lead to the conflicts when there are multiple libraries with the same name
      OneWire
 
-     ; Depend on ANY/Latest version of the development platform
+     ; Depend on any version, the latest one included,
      ; allowing breaking changes
-     me-no-dev/AsyncTCP
+     esp32async/AsyncTCP
 
      ; Depend on the development branch of the Git repository,
      ; allow breaking changes, and untested commits
@@ -64,27 +64,25 @@ Please read [PlatformIO 6.0 Release Notes](./changelog.mdx#release-notes-6) befo
    platform = platformio/espressif32 @ ^4
 
    lib_deps =
-     ; Depend on the latest 6.x stable version of ArduinoJson.
-     ; The minimum required version is 6.19.4.
-     ; New functionality (backward-compatible) and bug-fixed are allowed
-     bblanchon/ArduinoJson @ ^6.19.4
+     ; The latest 7.x version of ArduinoJson, at least 7.4.3:
+     ; new backward-compatible features and bug fixes are allowed
+     bblanchon/ArduinoJson @ ^7.4.3
 
-     ; Depend on the exact 1.1.1 version
-     ; No new functionality (backward-compatible) or bug fixes.
+     ; Exactly version 3.6.1: no new features or bug fixes.
      ; Recommended for safety-critical projects
-     me-no-dev/AsyncTCP @ 1.1.1
+     esp32async/AsyncTCP @ 3.6.1
 
      ; Depend on the particular tag (v2.13) of a Git repository
      https://github.com/username/HelloWorld.git#v2.13
    ```
 
-4. If you use a custom testing transport via the "test_transport" option in ["platformio.ini" (Project Configuration File)](../reference/platformio-ini/index.md), please align your codebase with [Custom unity_config.h](../unit-testing/frameworks/unity.md#unit-testing-frameworks-unity-custom-config). The "test_transport" option has been removed.
+4. If you use a custom testing transport via the "test_transport" option in ["platformio.ini" (Project Configuration File)](../reference/platformio-ini/index.md), align your codebase with [Custom unity_config.h](../unit-testing/frameworks/unity.md#unit-testing-frameworks-unity-custom-config). The "test_transport" option has been removed.
 
-5. There is a known bug in PlatformIO Core 5.0 when Unit Testing didn't handle correctly grouped test suites. Please ensure that a test suite folder that contains test source files is prefixed with `test_`. See [Test Hierarchy](../unit-testing/structure/hierarchy.md) for details.
+5. There is a known bug in PlatformIO Core 5.0 when Unit Testing didn't handle correctly grouped test suites. Ensure that a test suite folder that contains test source files is prefixed with `test_`. See [Test Hierarchy](../unit-testing/structure/hierarchy.md) for details.
 
 ## What is new {#what-is-new}
 
-In this section, we are going to highlight the most important changes and features introduced in **PlatformIO Core 6.0**. Please visit [PlatformIO 6.0 Release Notes](./changelog.mdx#release-notes-6) for more detailed information.
+In this section, we are going to highlight the most important changes and features introduced in **PlatformIO Core 6.0**. Visit [PlatformIO 6.0 Release Notes](./changelog.mdx#release-notes-6) for more detailed information.
 
 ### Package Management {#package-management}
 
@@ -164,7 +162,7 @@ It's hard to imagine today a next-gen project development workflow that does not
 
 The combination of simulation tools and testing frameworks allow you to simulate hardware systems and run unit tests in virtual environments. Simulators can significantly accelerate project development, especially when used in pair with [Continuous Integration](../ci/index.md).
 
-Integration of any simulator tool to the PlatformIO [Unit Testing](../unit-testing/index.md) is very simple and does not require any extra software or code writing. Please take a look at the example below how easy it is to integrate the [Renode](../unit-testing/simulators/renode.md) simulation framework:
+Integration of any simulator tool to the PlatformIO [Unit Testing](../unit-testing/index.md) is very simple and does not require any extra software or code writing. Take a look at the example below how easy it is to integrate the [Renode](../unit-testing/simulators/renode.md) simulation framework:
 
 ```ini
 [env:hifive1-revb]
@@ -187,7 +185,7 @@ test_testing_command =
 
 ### Dropped automatic updates {#dropped-automatic-updates}
 
-Thanks to your feedback, we finally removed automatic updates of global libraries and development platforms. Please use [pio pkg outdated](../reference/cli/pio-pkg/outdated.md) to check for outdated project packages and list version information for all dependencies.
+Thanks to your feedback, we finally removed automatic updates of global libraries and development platforms. Use [pio pkg outdated](../reference/cli/pio-pkg/outdated.md) to check for outdated project packages and list version information for all dependencies.
 
 The [pio pkg update](../reference/cli/pio-pkg/update.md) is intended to update the project dependencies, custom packages from the [PlatformIO Registry](https://registry.piolabs.com), or external sources.
 

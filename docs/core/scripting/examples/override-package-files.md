@@ -1,5 +1,5 @@
 ---
-description: "If you need to make it more independent to the operating system, please replace the patch with a multi-platform python-patch script."
+description: "If you need to make it more independent to the operating system, replace the patch with a multi-platform python-patch script."
 ---
 
 # Override package files
@@ -73,4 +73,4 @@ if not isfile(join(FRAMEWORK_DIR, ".patching-done")):
 
 Note that this example will work on a system where a `patch` tool is available. For Windows OS, you can use `patch` and `diff` tools provided by [Git client utility](https://git-scm.com/) (located inside installation directory).
 
-If you need to make it more independent to the operating system, please replace the `patch` with a multi-platform [python-patch](https://github.com/techtonik/python-patch) script.
+If you need to make it more independent to the operating system, replace the `patch` with a multi-platform [python-patch](https://github.com/techtonik/python-patch) script.

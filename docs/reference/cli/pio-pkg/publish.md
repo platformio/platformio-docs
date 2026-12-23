@@ -20,7 +20,7 @@ Once a package is published with a given name and version, that specific name an
 
 If no arguments are supplied, then PlatformIO packs the current package folder.
 
-To list published packages, please use the [pio access list](../pio-access/list.md) command.
+To list published packages, use the [pio access list](../pio-access/list.md) command.
 
 ## Options {#options}
 

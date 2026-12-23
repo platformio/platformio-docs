@@ -20,7 +20,7 @@ For more details as for integration with the popular Continuous Integration Syst
 
 :::note
 
-pio ci command is useful for library developers. It allows one to build different examples without creating own project per them.
+`pio ci` is useful for library developers: it builds examples without a project for each of them.
 
 :::
 
@@ -53,7 +53,7 @@ pio ci --exclude=src/examples --exclude=src/foo/*.h [SRC]
 
 Build project with automatically pre-generated environments based on board settings.
 
-For more details please look into [`pio project init --board`](./pio-project/init.md#cmdoption-pio-project-init-b).
+For more details, see [`pio project init --board`](./pio-project/init.md#cmdoption-pio-project-init-b).
 
 ### `--build-dir` {#cmdoption-pio-ci-build-dir}
 
@@ -61,7 +61,7 @@ Path to directory where PlatformIO will initialise new project. By default it's 
 
 :::note
 
-This directory will be removed at the end of build process. If you want to keep it, please use [`pio ci --keep-build-dir`](#cmdoption-pio-ci-keep-build-dir).
+This directory will be removed at the end of build process. If you want to keep it, use [`pio ci --keep-build-dir`](#cmdoption-pio-ci-keep-build-dir).
 
 :::
 

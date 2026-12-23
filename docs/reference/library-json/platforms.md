@@ -24,6 +24,6 @@ If the library is compatible with the all platforms, then do not declare this fi
 
 :::note
 
-PlatformIO does not check platforms for compatibility in default mode. See [Compatibility Mode](../../core/libraries/ldf.md#ldf-compat-mode) for details. If you need a strict checking for compatible platforms for a library, please set [libCompatMode](./build/libcompatmode.md) to `strict`.
+PlatformIO does not check platforms for compatibility in default mode. See [Compatibility Mode](../../core/libraries/ldf.md#ldf-compat-mode) for details. If you need a strict checking for compatible platforms for a library, set [libCompatMode](./build/libcompatmode.md) to `strict`.
 
 :::

@@ -10,7 +10,7 @@ description: "Custom build flags/options for preprocessing, compilation, assembl
 
 These flags/options affect the preprocessing, compilation, assembly, and linking processes for C and C++ code. All compiler and linker flags can be used. Despite the name, `CPPDEFINES` (C PreProcessor) rows also apply to the C compiler.
 
-For more detailed information about available compiler flags/options, please visit [GCC Command Options](https://gcc.gnu.org/onlinedocs/gcc/Invoking-GCC.html) official documentation.
+For all compiler options, see [GCC Command Options](https://gcc.gnu.org/onlinedocs/gcc/Invoking-GCC.html).
 
 ## Scopes (SCons variables) {#scopes-scons-variables}
 
@@ -49,9 +49,9 @@ build_flags =
   -L/opt/lib
   -lfoo
 
-[env:ignore_incremental_builds]
-; We dynamically change the value of "LAST_BUILD_TIME" macro,
-; PlatformIO will not cache objects
+[env:build_time]
+; The value changes on every build, so every source file
+; is compiled again each time: avoid it in large projects
 build_flags = -DLAST_BUILD_TIME=$UNIX_TIME
 ```
 
@@ -107,7 +107,7 @@ int main(void) {
 }
 ```
 
-If you use [Advanced Scripting](../../../core/scripting/index.md), we recommend benefiting from the `env.StringifyMacro(value)` helper function. In this case, you don't need to apply any escaping, PlatformIO will do this for you:
+If you use an [extra script](../../../core/scripting/index.md), we recommend benefiting from the `env.StringifyMacro(value)` helper function. In this case, you don't need to apply any escaping, PlatformIO will do this for you:
 
 **platformio.ini**
 
@@ -130,55 +130,66 @@ env.Append(CPPDEFINES=[
 
 ## Dynamic build flags {#dynamic-build-flags}
 
-PlatformIO allows users to run an external command/script which outputs build flags into STDOUT by prepending the shell command with a `!` character. PlatformIO will automatically replace commands with their output when appending flags to build environments.
+A value that starts with `!` is a command: PlatformIO runs it before each build
+and uses what it prints to the standard output as build flags. Use it to put
+facts from outside the project, such as the Git revision, into the firmware.
 
-**You can use any shell or programming language.**
+The command runs through the shell of your operating system exactly as
+written. `platformio.ini` [interpolation](../interpolation.md) (`${...}`)
+works in it, but build variables such as `$PYTHONEXE` or `$PROJECT_DIR` are
+not expanded, and the command must exist on the `PATH` of every machine that
+builds the project.
 
-This external command will be called on each [pio run](../../cli/pio-run.md) command before building/uploading process.
+```ini
+[env:git_revision]
+; macOS and Linux: the short hash of the last commit as a C string
+build_flags = !echo "-D GIT_REV=\\\"$(git rev-parse --short HEAD)\\\""
+```
 
-Use cases:
+:::tip
 
-- Macro with the latest VCS revision/tag "on-the-fly"
-- Generate dynamic headers (`*.h`)
-- Process media content before generating SPIFFS image
-- Make some changes to source code or related libraries
-
-:::note
-
-If you need more advanced control and would like to apply changes to a PlatformIO Build System environment, see [Advanced Scripting](../../../core/scripting/index.md).
+To run Python code, use an [extra script](../../../core/scripting/index.md)
+instead of `!python ...`. PlatformIO runs extra scripts with its own Python,
+so they work on every operating system; a `python` command is missing on
+stock macOS and is often `py` on Windows.
 
 :::
 
-## Example
-
-```ini
-[env:generate_flags_with_external_command]
-build_flags = !cmd_or_path_to_script
-
-; Unix only, get output from internal command
-build_flags = !echo '-D COMMIT_HASH=\\"'$(git log -1 --format=%%h)'\\"'
-```
-
-**Use Case: Create a "PIO_SRC_REV" macro with the latest Git revision**
-
-This example includes a separate file named `git_rev_macro.py`, to be placed in the same directory as `platformio.ini`.
+### Example: the Git revision in the firmware {#example-git-revision}
 
 `platformio.ini`:
 
 ```ini
-[env:git_revision_macro]
-build_flags = !python git_rev_macro.py
+[env:myenv]
+extra_scripts = pre:version.py
 ```
 
-`git_rev_macro.py`:
+`version.py`, next to `platformio.ini`:
 
-```py
+```python
 import subprocess
 
-revision = (
-    subprocess.check_output(["git", "rev-parse", "HEAD"])
-    .strip()
-    .decode("utf-8")
+Import("env")
+
+
+def git(*args):
+    try:
+        return subprocess.check_output(["git", *args], text=True).strip()
+    except (OSError, subprocess.CalledProcessError):
+        return "unknown"
+
+
+env.Append(
+    CPPDEFINES=[
+        ("GIT_REV", env.StringifyMacro(git("describe", "--tags", "--always", "--dirty"))),
+    ]
 )
-print("'-DGIT_REV=\"%s\"'" % revision)
 ```
+
+`src/main.cpp`:
+
+```cpp
+printf("Firmware %s\n", GIT_REV);  // for example, "v1.2.3-4-gf3a1c2e"
+```
+
+The macro changes with each commit, so the files that use it are rebuilt then.

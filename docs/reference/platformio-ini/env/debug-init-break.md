@@ -17,7 +17,7 @@ An initial breakpoint that makes your program stop whenever a certain point in t
 
 Note that each debugging tool (adapter, probe) has limited number of hardware breakpoints.
 
-If you need more **Project Initial Breakpoints**, please place them in [debug_extra_cmds](./debug-extra-cmds.md).
+If you need more **Project Initial Breakpoints**, place them in [debug_extra_cmds](./debug-extra-cmds.md).
 
 :::
 

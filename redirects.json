@@ -36,6 +36,12 @@
     ]
   },
   {
+    "to": "/core/scripting/examples/upload-over-http",
+    "from": [
+      "/core/scripting/examples/upload-to-cloud"
+    ]
+  },
+  {
     "to": "/debugging",
     "from": [
       "/guides/debugging"

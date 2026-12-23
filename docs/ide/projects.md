@@ -55,7 +55,7 @@ See more options in the [official VSCode documentation](https://code.visualstudi
 
 ### Custom tasks {#custom-tasks}
 
-Please declare [Custom Targets](../core/scripting/custom-targets.md) and refresh Task Explorer:
+Declare [Custom Targets](../core/scripting/custom-targets.md) and refresh Task Explorer:
 
 ![](./img/platformio-ide-vscode-task-explorer-refresh.png)
 

@@ -9,7 +9,7 @@ description: "def post_program_action(source, target, env):     print('Program h
 
 :::info[See also]
 
-Read [Advanced Scripting](../../../core/scripting/index.md) and [Construction Environments](../../scripting-api/construction-environments.md) guides first.
+Read [Extending the build](../../../core/scripting/index.md) and [Construction Environments](../../scripting-api/construction-environments.md) guides first.
 
 :::
 

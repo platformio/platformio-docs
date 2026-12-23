@@ -37,7 +37,7 @@ debug_port = \\.\COM13
 debug_port = /dev/cu.usbmodemE2C0C4C6
 ```
 
-Black Magic Probe has 2 serial ports: UART and GDB. We will need "GDB" port. Use [PlatformIO Home](../../ide/platformio-home.md) > Devices or [PlatformIO Core (CLI)](../../core/index.md) and [pio device list](../../reference/cli/pio-device/list.md) command to list available ports. If you do not see "Black Magic Probe GDB" port, please try both. More [details](https://github.com/blacksphere/blackmagic/wiki/Useful-GDB-commands#connecting-gdb-to-the-black-magic-probe).
+Black Magic Probe has 2 serial ports: UART and GDB. We will need "GDB" port. Use [PlatformIO Home](../../ide/platformio-home.md) > Devices or [PlatformIO Core (CLI)](../../core/index.md) and [pio device list](../../reference/cli/pio-device/list.md) command to list available ports. If you do not see "Black Magic Probe GDB" port, try both. More [details](https://github.com/blacksphere/blackmagic/wiki/Useful-GDB-commands#connecting-gdb-to-the-black-magic-probe).
 
 To also upload firmware with this probe, set [`upload_protocol`](../../reference/platformio-ini/env/upload-protocol.md):
 

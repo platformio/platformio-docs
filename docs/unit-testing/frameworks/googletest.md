@@ -1,5 +1,5 @@
 ---
-description: "If you would like to change the default PlatformIO's Test Runner for the GoogleTest, please implement your Custom Testing Framework runner extending GooglestTestRunner class."
+description: "If you would like to change the default PlatformIO's Test Runner for the GoogleTest, implement your Custom Testing Framework runner extending GooglestTestRunner class."
 ---
 
 # GoogleTest
@@ -139,7 +139,7 @@ int main(int argc, char **argv)
 #endif
 ```
 
-Now, you can run tests using the [pio test](../../reference/cli/pio-test.md) command. If you need a full output from the GoogleTest, please use [`pio test --verbose`](../../reference/cli/pio-test.md#cmdoption-pio-test-v) option.
+Now, you can run tests using the [pio test](../../reference/cli/pio-test.md) command. If you need a full output from the GoogleTest, use [`pio test --verbose`](../../reference/cli/pio-test.md#cmdoption-pio-test-v) option.
 
 **Example**
 
@@ -195,4 +195,4 @@ Stop executing test cases after the first error and include  successful assertio
 
 ## Test Runner {#test-runner}
 
-If you would like to change the default PlatformIO's Test Runner for the GoogleTest, please implement your [Custom Testing Framework](./custom/index.md) runner extending [GooglestTestRunner](https://github.com/platformio/platformio-core/blob/develop/platformio/test/runners/googletest.py) class. See [Custom Testing Framework](./custom/index.md) for examples.
+If you would like to change the default PlatformIO's Test Runner for the GoogleTest, implement your [Custom Testing Framework](./custom/index.md) runner extending [GooglestTestRunner](https://github.com/platformio/platformio-core/blob/develop/platformio/test/runners/googletest.py) class. See [Custom Testing Framework](./custom/index.md) for examples.

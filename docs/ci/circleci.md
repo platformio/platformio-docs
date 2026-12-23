@@ -125,7 +125,7 @@ For the more details, see [available build flags/options](../reference/platformi
 
 PlatformIO allows you to configure multiple build environments for the single source code using [`platformio.ini`](../reference/platformio-ini/index.md).
 
-Instead of `--board`, please use the `--project-conf` option:
+Instead of `--board`, use the `--project-conf` option:
 
 ```yaml
 - run:

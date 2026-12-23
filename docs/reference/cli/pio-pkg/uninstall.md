@@ -71,7 +71,7 @@ Uninstall specified library using [Package Specifications](./install.md#cmd-pkg-
 **Examples**
 
 ```bash
-pio pkg uninstall -l "bblanchon/ArduinoJson@^6.19.2" -l "milesburton/DallasTemperature@^3.9.1"
+pio pkg uninstall -l "bblanchon/ArduinoJson@^7.4.3" -l "milesburton/DallasTemperature@^4.1.0"
 pio pkg uninstall --library https://github.com/Makuna/NeoPixelBus.git
 ```
 

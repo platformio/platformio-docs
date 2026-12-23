@@ -8,7 +8,7 @@ description: "Configure a list of target files or directories for checking (plat
 - **Multiple values:** Yes
 - **Deprecated name:** `check_patterns` (still accepted, with a warning)
 
-This option allows one to specify which files should be included or excluded from the check process. The filter supports two templates:
+Selects the files to check. The filter supports two templates:
 
 - `+<PATH>` include template
 - `-<PATH>` exclude template

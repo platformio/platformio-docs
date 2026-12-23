@@ -1,5 +1,5 @@
 ---
-description: "If you would like to change the default PlatformIO's Test Runner for the Unity, please implement your Custom Testing Framework runner extending UnityTestRunner class."
+description: "If you would like to change the default PlatformIO's Test Runner for the Unity, implement your Custom Testing Framework runner extending UnityTestRunner class."
 ---
 
 # Unity
@@ -78,7 +78,7 @@ Next, a test file will include a `setUp()` and `tearDown()` function. The **setU
 
 The majority of the file will be a series of test functions. Test functions follow the convention of starting with the word `test_` or `spec_`. You don't HAVE to name them this way, but it makes it clear what functions are tests for other developers. Test functions take no arguments and return nothing. All test accounting is handled internally in Unity.
 
-Finally, at the bottom of your test file, you will write a `main()` function (`setup() / loop()` for [Arduino](/hardware/frameworks/arduino), `app_main()` for [Espressif IoT Development Framework](/hardware/frameworks/espidf)). This function will call `UNITY_BEGIN()`, then `RUN_TEST` for each test, and finally `UNITY_END()`. This is what will actually trigger each of those test functions to run, so it is important that each function gets its own `RUN_TEST` call. Please remember to add each test to the main function.
+Finally, at the bottom of your test file, you will write a `main()` function (`setup() / loop()` for [Arduino](/hardware/frameworks/arduino), `app_main()` for [Espressif IoT Development Framework](/hardware/frameworks/espidf)). This function will call `UNITY_BEGIN()`, then `RUN_TEST` for each test, and finally `UNITY_END()`. This is what will actually trigger each of those test functions to run, so it is important that each function gets its own `RUN_TEST` call. Remember to add each test to the main function.
 
 When you're done, your test file will look something like this:
 
@@ -190,4 +190,4 @@ See [Custom Unity Library](./custom/examples/custom-unity-library.md) example.
 
 Thanks to the minimum system requirements of the Unity testing framework, you can use Unity for all [Test Types](../runner.md#unit-testing-runner-test-types), including for constrained embedded devices.
 
-If you would like to change the default PlatformIO's Test Runner for the Unity, please implement your [Custom Testing Framework](./custom/index.md) runner extending [UnityTestRunner](https://github.com/platformio/platformio-core/blob/develop/platformio/test/runners/unity.py) class. See [Custom Testing Framework](./custom/index.md) for the examples.
+If you would like to change the default PlatformIO's Test Runner for the Unity, implement your [Custom Testing Framework](./custom/index.md) runner extending [UnityTestRunner](https://github.com/platformio/platformio-core/blob/develop/platformio/test/runners/unity.py) class. See [Custom Testing Framework](./custom/index.md) for the examples.

@@ -60,7 +60,7 @@ Also, you can access to all pre-configured targets via `Menu: Tools > Builds Wit
 
 :::note
 
-Please verify that folder where is located `platformio` program is added to [PATH (wiki)](https://en.wikipedia.org/wiki/PATH_%28variable%29) environment variable.
+Verify that folder where is located `platformio` program is added to [PATH (wiki)](https://en.wikipedia.org/wiki/PATH_%28variable%29) environment variable.
 
 :::
 
@@ -96,7 +96,7 @@ After that, we can use the necessary commands from `Menu: Tools > Command Palett
 
 ##### Command Hotkeys {#command-hotkeys}
 
-Sublime Text allows one to bind own hotkey per command. Let's setup them for PlatformIO commands using shortcut `Menu: Preferences > Key-Bindings - User`:
+You can bind a hotkey to each command in Sublime Text. Let's setup them for PlatformIO commands using shortcut `Menu: Preferences > Key-Bindings - User`:
 
 ![](./img/ide-sublimetext-newproject-3.png)
 
