@@ -31,4 +31,4 @@ framework = stm32cube
 To change one setting of a board definition, such as its flash size or clock,
 use the `board_*` options in [Platform options](./platform-options.md). For a
 custom PCB, write your own board definition: see
-[Custom boards](../../../core/custom-platforms-and-boards/creating-board.md).
+[Create a board](../../../core/custom-platforms-and-boards/creating-board.md).

@@ -90,4 +90,4 @@ framework = arduino
 ```
 
 The board goes with the project in Git, so everyone builds for the same
-hardware. More on the format: [Custom boards](../../custom-platforms-and-boards/creating-board.md).
+hardware. More on the format: [Create a board](../../custom-platforms-and-boards/creating-board.md).
