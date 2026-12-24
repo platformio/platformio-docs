@@ -137,7 +137,7 @@ Agents read short Markdown files more easily than PDF files.
 
 When PlatformIO Core packs a platform, it leaves out `docs/` and all PDF files
 unless `platform.json` has an `export` field. See
-[files included in a package](../../reference/cli/pio-pkg/pack.md#files-included-in-package).
+[Choose the files of the package](./publish-and-share.md#knowledge).
 
 ## Build a small platform {#build-a-small-platform}
 
@@ -453,8 +453,6 @@ see [package specifications](../../reference/cli/pio-pkg/install.md#cmd-pkg-inst
 
 ## Publish the platform {#publishing}
 
-To publish the platform in the PlatformIO Registry, run
-[`pio pkg publish`](../../reference/cli/pio-pkg/publish.md) in its folder. For
-each new release, increase `version` in `platform.json` and publish again. To
-remove a release, use
-[`pio pkg unpublish`](../../reference/cli/pio-pkg/unpublish.md).
+To share the platform with your team or with everyone, see
+[Publish and share a platform](./publish-and-share.md). It describes Git
+repositories, private and public packages, and the files that go into a package.
