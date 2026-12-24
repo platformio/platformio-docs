@@ -86,7 +86,7 @@ script that builds it:
 
 Each JSON file in `boards/` describes one board. The file name is the board ID:
 `boards/acme-one.json` is `board = acme-one`. For the format, see
-[Custom boards](./creating-board.md).
+[Create a board](./creating-board.md).
 
 <a id="platform-creating-build-script"></a>
 
