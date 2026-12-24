@@ -158,7 +158,7 @@ Use more advanced C++ testing frameworks with Mocking support such as [GoogleTes
 
 #### Hardware-less development {#hardware-less-development}
 
-It's hard to imagine today a next-gen project development workflow that does not benefit from [Continuous Integration](../ci/index.md) systems. PlatformIO already provides multiple solutions to improve code quality including [Static Code Analysis](../static-analysis/index.md). In addition to the testing frameworks that allow you to mock objects and simulate the behavior of real objects, the PlatformIO Core 6.0 adds support for the [Simulators](../unit-testing/simulators/index.md).
+You can check a project on every change with a [Continuous Integration](../ci/index.md) system. PlatformIO already provides multiple solutions to improve code quality including [Static Code Analysis](../static-analysis/index.md). In addition to the testing frameworks that allow you to mock objects and simulate the behavior of real objects, the PlatformIO Core 6.0 adds support for the [Simulators](../unit-testing/simulators/index.md).
 
 The combination of simulation tools and testing frameworks allow you to simulate hardware systems and run unit tests in virtual environments. Simulators can significantly accelerate project development, especially when used in pair with [Continuous Integration](../ci/index.md).
 

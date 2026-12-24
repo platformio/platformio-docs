@@ -1,5 +1,5 @@
 ---
-description: "Describe your own board in a JSON file: chip, memory, upload and debug settings for PlatformIO."
+description: "Describe your own board in one JSON file and use it like any other."
 ---
 
 # Create a board
