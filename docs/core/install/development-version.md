@@ -36,6 +36,13 @@ run one of the commands above again.
 ## Return to the stable version {#return-to-the-stable-version}
 
 ```bash
+pio upgrade --stable
+```
+
+If your version does not have the `--stable` option, reinstall PlatformIO Core
+with pip:
+
+```bash
 python -m pip uninstall platformio
 python -m pip install -U platformio
 ```
