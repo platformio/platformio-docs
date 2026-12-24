@@ -11,5 +11,6 @@ When PlatformIO does not support your hardware out of the box, you can add it:
 | [Custom boards](./creating-board.md) | Your board uses a microcontroller that an existing development platform supports. You only describe the board in a JSON file. |
 | [Create a platform](./creating-platform.md) | You need a new architecture, toolchain, upload tool or framework integration. |
 | [Setup logic](./setup-logic.md) | Your platform must choose packages, complete boards or adjust debug sessions with Python code. |
+| [Debugging and SVD files](./debugging-and-svd-files.md) | You want to debug the firmware of your board, with the register names of the chip. |
 
 Most custom hardware needs only a custom board.

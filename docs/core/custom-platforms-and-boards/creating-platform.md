@@ -126,7 +126,8 @@ The `debug` section of a board file lists the debug tools of the board and
 names its SVD file, which describes the peripheral registers of the chip. SVD
 files go into `misc/svd/`. A debug server, such as OpenOCD, is a package in
 `platform.json`. `platform.py` can adjust a debug session before it starts.
-For the project side, see [debugging configuration](../../debugging/configuration.md).
+For the settings and a tested example, see
+[Debugging and SVD files](./debugging-and-svd-files.md).
 
 ### Knowledge {#knowledge}
 

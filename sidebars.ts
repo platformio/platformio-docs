@@ -166,6 +166,7 @@ const sidebars: SidebarsConfig = {
     section('Custom platforms & boards', 'core/custom-platforms-and-boards', [
       'core/custom-platforms-and-boards/creating-platform',
       'core/custom-platforms-and-boards/setup-logic',
+      'core/custom-platforms-and-boards/debugging-and-svd-files',
       'core/custom-platforms-and-boards/creating-board',
     ]),
     'core/compile-commands',
