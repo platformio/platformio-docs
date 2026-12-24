@@ -168,6 +168,7 @@ const sidebars: SidebarsConfig = {
       'core/custom-platforms-and-boards/setup-logic',
       'core/custom-platforms-and-boards/debugging-and-svd-files',
       'core/custom-platforms-and-boards/creating-board',
+      'core/custom-platforms-and-boards/publish-and-share',
     ]),
     'core/compile-commands',
   ],
