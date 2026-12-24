@@ -118,6 +118,8 @@ class AcmeplatformPlatform(PlatformBase):
 With any other name, `pio run` stops with
 `module 'platformio.platform.acme-platform' has no attribute 'AcmeplatformPlatform'`.
 
+For all methods and a tested example, see [Setup logic](./setup-logic.md).
+
 ### Debugging {#debugging}
 
 The `debug` section of a board file lists the debug tools of the board and
