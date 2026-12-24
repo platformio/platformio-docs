@@ -16,3 +16,6 @@ To upgrade it later:
 ```bash
 brew upgrade platformio
 ```
+
+Homebrew manages this installation, so
+[`pio upgrade`](../../reference/cli/pio-upgrade.md) does not change it.
