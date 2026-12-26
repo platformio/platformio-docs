@@ -267,9 +267,7 @@ build_flags = -DDEBUG_ESP_UPDATER
 build_flags = -DDEBUG_ESP_OTA
 
 ; OOM
-build_flags =
-  -DDEBUG_ESP_OOM
-  -include "umm_malloc/umm_malloc_cfg.h"
+build_flags = -DDEBUG_ESP_OOM
 
 ; CORE+WIFI+HTTP_UPDATE+UPDATER+OTA+OOM
 build_flags =
@@ -278,7 +276,7 @@ build_flags =
   -DDEBUG_ESP_HTTP_UPDATE
   -DDEBUG_ESP_UPDATER
   -DDEBUG_ESP_OTA
-  -DDEBUG_ESP_OOM -include "umm_malloc/umm_malloc_cfg.h"
+  -DDEBUG_ESP_OOM
 
 ; SSL+TLS_MEM+HTTP_CLIENT+HTTP_SERVER+CORE+WIFI+HTTP_UPDATE+UPDATER+OTA+OOM
 build_flags =
@@ -291,7 +289,7 @@ build_flags =
   -DDEBUG_ESP_HTTP_UPDATE
   -DDEBUG_ESP_UPDATER
   -DDEBUG_ESP_OTA
-  -DDEBUG_ESP_OOM -include "umm_malloc/umm_malloc_cfg.h"
+  -DDEBUG_ESP_OOM
 
 ; NoAssert-NDEBUG
 build_flags = -DNDEBUG
