@@ -40,6 +40,24 @@ Recommended bundles:
 - ["vim-pio" Plugin](https://github.com/normen/vim-pio)
 - ["Neomake-PlatformIO" Plugin](https://github.com/coddingtonbear/neomake-platformio)
 
+### Index the project with ccls
+
+From the project root, generate a [compilation database](../../core/compile-commands.md)
+so ccls can read the compiler arguments used to build your project.
+
+```bash
+pio run -t compiledb
+```
+
+By default, PlatformIO writes `compile_commands.json` to the project root.
+Regenerate the file when you change build flags, dependencies or source files.
+
+To apply custom flags in `.ccls` to files listed in the database, replace its
+first compiler-driver line with `%compile_commands.json` and keep the flags
+below it. See the [ccls project setup guide](https://github.com/MaskRay/ccls/wiki/Project-Setup#compile_commandsjson-1).
+
+### Build and upload from Vim
+
 Add this `Makefile` to your project directory. Indent each recipe line with a literal tab, not spaces.
 
 ```make
