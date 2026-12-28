@@ -11,7 +11,7 @@ description: "The Linux ARM development platform for PlatformIO: configuration, 
 
 Linux ARM is a Unix-like and mostly POSIX-compliant computer operating system (OS) assembled under the model of free and open-source software development and distribution. Using host OS (Mac OS X, Linux ARM) you can build native application for Linux ARM platform.
 
-Vendor website: [registry.platformio.org](https://registry.platformio.org/platforms/platformio/linux_arm?utm_source=docs.piolabs.com&utm_medium=docs).
+Vendor website: [registry.piolabs.com](https://registry.piolabs.com/platforms/platformio/linux_arm?utm_source=docs.piolabs.com&utm_medium=docs).
 
 ## Examples
 

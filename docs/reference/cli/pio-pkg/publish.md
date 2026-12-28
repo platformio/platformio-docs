@@ -36,13 +36,13 @@ Set a custom package type. See supported [Package Types](./install.md#cmd-pkg-in
 
 Custom release date and time in the next format (UTC): 2014-06-13 17:08:52
 
-The permission to set custom release dates and times is only available in the [Business](https://registry.platformio.org/pricing) plan.
+The permission to set custom release dates and times is only available in the [Business](https://registry.piolabs.com/pricing) plan.
 
 ### `--private` {#cmdoption-pio-pkg-publish-private}
 
 Restrict access to a package (will not be available publicly). The default is to publish a package publicly.
 
-Check [PlatformIO Registry Plans](https://registry.platformio.org/pricing) where private packages are allowed.
+Check [PlatformIO Registry Plans](https://registry.piolabs.com/pricing) where private packages are allowed.
 
 <a id="cmdoption-pio-pkg-publish-notify"></a>
 

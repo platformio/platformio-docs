@@ -24,7 +24,7 @@ pio access public prn:reg:pkg:8036:platform
 
 Find the URN of a package with
 [`pio access list`](../reference/cli/pio-access/list.md). Private packages
-depend on your plan: see the [plans](https://registry.platformio.org/pricing).
+depend on your plan: see the [plans](https://registry.piolabs.com/pricing).
 
 ## Access levels {#levels}
 

@@ -11,7 +11,7 @@ description: "The Linux x86_64 development platform for PlatformIO: configuratio
 
 Linux x86_64 (64-bit) is a Unix-like and mostly POSIX-compliant computer operating system (OS) assembled under the model of free and open-source software development and distribution. Using host OS (Mac OS X or Linux 64-bit) you can build native application for Linux x86_64 platform.
 
-Vendor website: [registry.platformio.org](https://registry.platformio.org/platforms/platformio/linux_x86_64?utm_source=docs.piolabs.com&utm_medium=docs).
+Vendor website: [registry.piolabs.com](https://registry.piolabs.com/platforms/platformio/linux_x86_64?utm_source=docs.piolabs.com&utm_medium=docs).
 
 ## Examples
 

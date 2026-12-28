@@ -11,7 +11,7 @@ description: "The Windows x86 development platform for PlatformIO: configuration
 
 Windows x86 (32-bit) is a metafamily of graphical operating systems developed and marketed by Microsoft. Using host OS (Windows, Linux 32/64 or Mac OS X) you can build native application for Windows x86 platform.
 
-Vendor website: [registry.platformio.org](https://registry.platformio.org/platforms/platformio/windows_x86?utm_source=docs.piolabs.com&utm_medium=docs).
+Vendor website: [registry.piolabs.com](https://registry.piolabs.com/platforms/platformio/windows_x86?utm_source=docs.piolabs.com&utm_medium=docs).
 
 ## Examples
 

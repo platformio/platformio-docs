@@ -85,7 +85,7 @@ used again, even if the version is removed.
 | `--released-at` | Set a custom release date and time |
 
 Private packages and `--released-at` depend on your plan: see the
-[plans](https://registry.platformio.org/pricing).
+[plans](https://registry.piolabs.com/pricing).
 
 ## Publish under an organization {#organization}
 
