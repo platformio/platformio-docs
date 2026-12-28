@@ -22,7 +22,7 @@ Python 3.9 or later, so make sure a recent Python 3 is available. macOS and most
 
 - ask the user to [install Python](../../resources/faq/install-python.md), or
 - download a portable Python from the
-  [PlatformIO Registry](https://api.registry.platformio.org/v3/packages/platformio/tool/python-portable),
+  [PlatformIO Registry](https://api.registry.piolabs.com/v3/packages/platformio/tool/python-portable),
   unpack it into your application's cache folder, and run the installer script
   with its `python.exe`.
 

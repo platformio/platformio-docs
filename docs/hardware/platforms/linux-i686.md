@@ -11,7 +11,7 @@ description: "The Linux i686 development platform for PlatformIO: configuration,
 
 Linux i686 (32-bit) is a Unix-like and mostly POSIX-compliant computer operating system (OS) assembled under the model of free and open-source software development and distribution. Using host OS (Mac OS X or Linux 32-bit) you can build native application for Linux i686 platform.
 
-Vendor website: [registry.platformio.org](https://registry.platformio.org/platforms/platformio/linux_i686?utm_source=docs.piolabs.com&utm_medium=docs).
+Vendor website: [registry.piolabs.com](https://registry.piolabs.com/platforms/platformio/linux_i686?utm_source=docs.piolabs.com&utm_medium=docs).
 
 ## Examples
 
