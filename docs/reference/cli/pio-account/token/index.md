@@ -6,7 +6,7 @@ description: Create, list and revoke API tokens of your PlatformIO Account.
 
 :::info
 
-Changed in PlatformIO Core 6.3.0: this command creates, lists and revokes
+Changed in PlatformIO Core 7.0.0: this command creates, lists and revokes
 several tokens with scopes. See
 [Tokens from earlier versions](#legacy-tokens).
 
@@ -58,5 +58,5 @@ change your profile or password, or delete the account. Sign in with
 
 Earlier versions of PlatformIO Core had one token per account, shown with
 `pio account token --password` and replaced with `--regenerate`. These options
-were removed in 6.3.0. Tokens created before 6.3.0 stop working on
+were removed in 7.0.0. Tokens created before 7.0.0 stop working on
 2027-12-31: create new ones with [`pio account token create`](./create.md).

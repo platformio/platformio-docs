@@ -6,7 +6,7 @@ description: Start the PlatformIO Home server from the command line.
 
 :::info
 
-Changed in PlatformIO Core 6.3.0: PlatformIO Home is served at a session URL,
+Changed in PlatformIO Core 7.0.0: PlatformIO Home is served at a session URL,
 with a new random session ID on each start.
 
 :::

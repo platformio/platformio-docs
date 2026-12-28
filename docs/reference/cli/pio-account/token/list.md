@@ -6,7 +6,7 @@ description: List the API tokens of your PlatformIO Account.
 
 :::info
 
-Added in PlatformIO Core 6.3.0.
+Added in PlatformIO Core 7.0.0.
 
 :::
 

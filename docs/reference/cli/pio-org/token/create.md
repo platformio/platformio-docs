@@ -6,7 +6,7 @@ description: Create an API token owned by an organization.
 
 :::info
 
-Added in PlatformIO Core 6.3.0.
+Added in PlatformIO Core 7.0.0.
 
 :::
 

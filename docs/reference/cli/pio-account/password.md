@@ -6,7 +6,7 @@ description: Set or change the password of your PlatformIO Account.
 
 :::info
 
-Changed in PlatformIO Core 6.3.0: you set the password in a web browser. The
+Changed in PlatformIO Core 7.0.0: you set the password in a web browser. The
 `--old-password` and `--new-password` options were removed.
 
 :::

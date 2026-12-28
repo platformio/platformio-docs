@@ -6,7 +6,7 @@ description: Permanently delete your PlatformIO Account.
 
 :::info
 
-Changed in PlatformIO Core 6.3.0: you approve the deletion in a web browser.
+Changed in PlatformIO Core 7.0.0: you approve the deletion in a web browser.
 
 :::
 
