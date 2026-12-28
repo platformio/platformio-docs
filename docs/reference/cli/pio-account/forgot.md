@@ -6,7 +6,7 @@ description: Reset the password of your PlatformIO Account.
 
 :::info
 
-Changed in PlatformIO Core 6.3.0: you reset the password in a web browser. The
+Changed in PlatformIO Core 7.0.0: you reset the password in a web browser. The
 `--username` option was removed.
 
 :::

@@ -6,7 +6,7 @@ description: Create a PlatformIO Account.
 
 :::info
 
-Changed in PlatformIO Core 6.3.0: you create the account in a web browser. The
+Changed in PlatformIO Core 7.0.0: you create the account in a web browser. The
 options for the account details were removed.
 
 :::

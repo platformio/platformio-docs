@@ -13,7 +13,7 @@ Manage your [PlatformIO Account](../../../account/index.md) from the command lin
 | [`pio account register`](./register.md) | Create an account |
 | [`pio account login`](./login.md) | Sign in |
 | [`pio account logout`](./logout.md) | Sign out |
-| [`pio account show`](./show.md) | Show the profile, packages and subscriptions |
+| [`pio account show`](./show.md) | Show the profile, plan and subscriptions |
 | [`pio account update`](./update.md) | Update the profile |
 | [`pio account password`](./password.md) | Change the password |
 | [`pio account forgot`](./forgot.md) | Reset a forgotten password |

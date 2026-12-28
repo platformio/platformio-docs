@@ -6,7 +6,7 @@ description: Sign in to your PlatformIO Account.
 
 :::info
 
-Changed in PlatformIO Core 6.3.0: you sign in with a web browser. The
+Changed in PlatformIO Core 7.0.0: you sign in with a web browser. The
 `--username` and `--password` options were removed.
 
 :::

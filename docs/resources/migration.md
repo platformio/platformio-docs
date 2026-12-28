@@ -1,206 +1,166 @@
 ---
-description: Upgrade projects from PlatformIO Core 5.x to 6.0 - required changes, new features and removed commands.
+description: Upgrade from PlatformIO Core 6.x to 7.0 - changed and removed commands, API tokens for CI, and the deprecation of PIO Remote.
 ---
 
-# Migrating from 5.x to 6.0
+# Migrating from 6.x to 7.0
 
-Guidance on how to upgrade from [PlatformIO Core (CLI)](../core/index.md) v5.x to v6.x with emphasis on major changes, what is new, and what has been removed.
+This page is for everyone who upgrades [PlatformIO Core](../core/index.md)
+from 6.x to 7.0. It lists what changed in the commands and what to do about it.
 
-:::note
+Your projects don't need changes: 7.0 reads the same
+[`platformio.ini`](../reference/platformio-ini/index.md) options and runs the
+development platforms made for PlatformIO Core 2 to 6. Check your
+scripts and CI jobs if they use `pio account`, `pio home`, `pio upgrade` or
+`pio remote`.
 
-PlatformIO Core 6.0 is **FULLY BACKWARD COMPATIBLE\*** with PlatformIO 5.0 projects. It means, there are no breaking changes or required migration steps. Project compatibility between major PlatformIO Core releases is our main task and part of PlatformIO's decentralized architecture.
+For the full list of changes, see the
+[PlatformIO Core 7 release notes](./changelog.mdx#release-notes-7).
 
-We highly recommend using the latest PlatformIO Core. See [pio upgrade](../reference/cli/pio-upgrade.md) command.
+## Before you upgrade {#before-you-upgrade}
 
-`*` see a note regarding [Unit Testing](../unit-testing/index.md) and the grouped test suites in the migration steps below.
+1. PlatformIO Core 7.0 needs Python 3.9 or later, the same as 6.2. If you
+   upgrade from 6.1 or earlier, check your Python version:
+
+   ```bash
+   python --version
+   ```
+
+2. If a firewall or proxy limits your network, allow
+   `api.accounts.piolabs.com`. PlatformIO Account commands use it instead of
+   `api.accounts.platformio.org`.
+
+3. Upgrade PlatformIO Core:
+
+   ```bash
+   pio upgrade
+   ```
+
+   If you installed it with [Homebrew](../core/install/homebrew.md), run
+   `brew update && brew upgrade platformio` instead.
+
+## Sign in with a web browser {#sign-in}
+
+PlatformIO Core no longer accepts or asks for a password.
+[`pio account login`](../reference/cli/pio-account/login.md) shows a link and a
+code, and you approve the sign-in in a web browser. The browser can be on
+another device, so this also works over SSH.
+
+In CI and scripts, replace `pio account login --username ... --password ...`
+with an [API token](#api-tokens).
+
+## Replace your API tokens {#api-tokens}
+
+[`pio account token`](../reference/cli/pio-account/token/index.md) used to show
+the only token of your account. It now manages several tokens, each with a
+name, scopes and an expiry date of up to 365 days.
+
+:::warning
+
+Tokens created before PlatformIO Core 7.0.0 stop working on 2027-12-31. Replace
+them before that date, or your CI jobs can no longer sign in.
 
 :::
 
-Read [PlatformIO 6.0 Release Notes](./changelog.mdx#release-notes-6) before.
+1. Create a token with only the scopes the job needs. For a job that installs
+   private packages and publishes new ones:
 
-## Migration Steps {#migration-steps}
-
-**PlatformIO Core 6.0** received a lot of new features and updates to improve the lives of everyday engineers. To benefit from its improvements, we recommend taking into account the following steps:
-
-1. Replace deprecated `$ pio lib`, `$ pio platform`, and `$ pio update` commands with the unified [Package Management CLI](../reference/cli/pio-pkg/index.md)
-
-2. Avoid using global libraries previously installed using the `$ pio lib --global` command. Ensure that the [globallib_dir](../reference/platformio-ini/platformio/globallib-dir.md) folder is empty. Use a declarative approach for the safety-critical embedded development and declare project dependencies using the [lib_deps](../reference/platformio-ini/env/lib-deps.md) option
-
-3. Ensure that project dependencies are declared using the [platform](../reference/platformio-ini/env/platform.md), [platform_packages](../reference/platformio-ini/env/platform-packages.md), and [lib_deps](../reference/platformio-ini/env/lib-deps.md) options in ["platformio.ini" (Project Configuration File)](../reference/platformio-ini/index.md):
-
-   1. meet the updated [Package Specifications](../reference/cli/pio-pkg/install.md#cmd-pkg-install-specifications)
-   2. use recommended Semantic [Version Requirements](../reference/cli/pio-pkg/install.md#cmd-pkg-install-requirements) (check [PlatformIO Registry](https://registry.piolabs.com) for the available package versions)
-
-   **Bad practice** (not recommended)
-
-   ```ini
-   [env:myenv]
-   ; Depend on ANY/Latest version of the development platform
-   ; allowing breaking changes
-   platform = platformio/espressif32
-
-   lib_deps =
-     ; Omit library package owner (<owner>/<name>) and depend on the library by name.
-     ; Lead to the conflicts when there are multiple libraries with the same name
-     OneWire
-
-     ; Depend on any version, the latest one included,
-     ; allowing breaking changes
-     esp32async/AsyncTCP
-
-     ; Depend on the development branch of the Git repository,
-     ; allow breaking changes, and untested commits
-     https://github.com/username/HelloWorld.git
+   ```bash
+   pio account token create --name github-ci --scope registry:read --scope registry:publish
    ```
 
-   **Good practice** (highly recommended)
+   For a token that belongs to an organization instead of a person, use
+   [`pio org token create`](../reference/cli/pio-org/token/create.md).
 
-   ```ini
-   [env:myenv]
-   ; Depend on the latest compatible version of development platform
-   ; allowing new functionality (backward-compatible), and bug fixes.
-   ; No breaking changes
-   ; FYI: ^4 == ^4.0.0 == (>=4.0.0, <5.0.0)
-   platform = platformio/espressif32 @ ^4
+2. Store the token in your CI service's secret store. It is shown only once.
 
-   lib_deps =
-     ; The latest 7.x version of ArduinoJson, at least 7.4.3:
-     ; new backward-compatible features and bug fixes are allowed
-     bblanchon/ArduinoJson @ ^7.4.3
+3. Pass it to the job in the
+   [`PLATFORMIO_AUTH_TOKEN`](../reference/environment-variables.md#envvar-PLATFORMIO_AUTH_TOKEN)
+   environment variable, as before.
 
-     ; Exactly version 3.6.1: no new features or bug fixes.
-     ; Recommended for safety-critical projects
-     esp32async/AsyncTCP @ 3.6.1
+4. Note the expiry date, and create a new token before it.
 
-     ; Depend on the particular tag (v2.13) of a Git repository
-     https://github.com/username/HelloWorld.git#v2.13
-   ```
+## Move away from PIO Remote {#pio-remote}
 
-4. If you use a custom testing transport via the "test_transport" option in ["platformio.ini" (Project Configuration File)](../reference/platformio-ini/index.md), align your codebase with [Custom unity_config.h](../unit-testing/frameworks/unity.md#unit-testing-frameworks-unity-custom-config). The "test_transport" option has been removed.
+:::danger
 
-5. There is a known bug in PlatformIO Core 5.0 when Unit Testing didn't handle correctly grouped test suites. Ensure that a test suite folder that contains test source files is prefixed with `test_`. See [Test Hierarchy](../unit-testing/structure/hierarchy.md) for details.
+PIO Remote is deprecated and will be discontinued. Don't start new projects with it.
 
-## What is new {#what-is-new}
+:::
 
-In this section, we are going to highlight the most important changes and features introduced in **PlatformIO Core 6.0**. Visit [PlatformIO 6.0 Release Notes](./changelog.mdx#release-notes-6) for more detailed information.
+The [`pio remote`](./deprecated/pio-remote/cli/index.md) commands still work in
+7.0, but `pio --help` no longer lists them. If you use them in scripts or CI
+jobs, plan a replacement now. For example, run PlatformIO Core on the computer
+the devices are connected to, over SSH or as a self-hosted runner of your CI
+service:
 
-### Package Management {#package-management}
+| PIO Remote | On the computer with the devices |
+| --- | --- |
+| `pio remote device list` | [`pio device list`](../reference/cli/pio-device/list.md) |
+| `pio remote device monitor` | [`pio device monitor`](../reference/cli/pio-device/monitor.md) |
+| `pio remote run -t upload` | [`pio run -t upload`](../reference/cli/pio-run.md) |
+| `pio remote test` | [`pio test`](../reference/cli/pio-test.md) |
 
-**PlatformIO Core 6.0** brings a powerful solution to manage different [Package Types](../reference/cli/pio-pkg/install.md#cmd-pkg-install-types) using the unified [Package Management CLI](../reference/cli/pio-pkg/index.md):
+## Open PlatformIO Home by its session URL {#pio-home}
 
-- [pio pkg install](../reference/cli/pio-pkg/install.md) - install the project dependencies or custom packages
-- [pio pkg list](../reference/cli/pio-pkg/list.md) - list installed packages
-- [pio pkg outdated](../reference/cli/pio-pkg/outdated.md) - check for project outdated packages
-- [pio pkg search](../reference/cli/pio-pkg/search.md) - search for packages
-- [pio pkg show](../reference/cli/pio-pkg/show.md) - show package information
-- [pio pkg uninstall](../reference/cli/pio-pkg/uninstall.md) uninstall the project dependencies or custom packages
-- [pio pkg update](../reference/cli/pio-pkg/update.md) - update the project dependencies or custom packages.
+[`pio home`](../reference/cli/pio-home.md) now serves PlatformIO Home at a
+random session URL on each start. This keeps other users of the computer away
+from your files. A bookmark to `http://127.0.0.1:8008/` no longer works: open
+the URL that the command prints.
 
-There are no more global packages that could lead to potential issues. The new package management solution allows you to use a modern declarative approach for safety-critical embedded development. Using the Semantic [Version Requirements](../reference/cli/pio-pkg/install.md#cmd-pkg-install-requirements) guarantees the full project reproducibility on any supported host machine for decades.
+If a script needs a fixed URL, choose the session ID yourself in the
+[`PLATFORMIO_HOME_SESSION_ID`](../reference/environment-variables.md#envvar-PLATFORMIO_HOME_SESSION_ID)
+environment variable. PlatformIO Home is then at
+`http://127.0.0.1:8008/session/<ID>/`. Treat the ID as a password.
 
-The new [Package Management CLI](../reference/cli/pio-pkg/index.md) operates in accordance with the active (working) project. The [pio pkg install](../reference/cli/pio-pkg/install.md) command will install all required project dependencies. The [pio pkg list](../reference/cli/pio-pkg/list.md) command allows listing not only dependent libraries but also development platforms and their packages.
+## Command changes {#command-changes}
 
-The notable addition is the [pio pkg outdated](../reference/cli/pio-pkg/outdated.md) command. It allows you to check for outdated project packages and list version information for all dependencies. There are three color legends to help you easily identify which updates are backward-incompatible.
+### Removed options {#removed-options}
 
-#### Run package command {#run-package-command}
+A command that gets a removed option stops with a "No such option" error.
 
-[PlatformIO Registry](https://registry.piolabs.com) contains a rich set of popular toolchains and other useful tools. The [pio pkg exec](../reference/cli/pio-pkg/exec.md) command allows you to run an arbitrary command from the specified package. If you specify package requirements using the [`pio pkg exec --package`](../reference/cli/pio-pkg/exec.md#cmdoption-pio-pkg-exec-p) option, PlatformIO will ensure that the package is installed before running any command.
+| Command | Removed options | Use instead |
+| --- | --- | --- |
+| [`pio account login`](../reference/cli/pio-account/login.md) | `-u, --username`, `-p, --password` | The web browser, or `PLATFORMIO_AUTH_TOKEN` in CI |
+| [`pio account register`](../reference/cli/pio-account/register.md) | `-u, --username`, `-e, --email`, `-p, --password`, `--firstname`, `--lastname` | The web browser |
+| [`pio account password`](../reference/cli/pio-account/password.md) | `--old-password`, `--new-password` | The web browser |
+| [`pio account forgot`](../reference/cli/pio-account/forgot.md) | `--username` | The web browser |
+| [`pio account update`](../reference/cli/pio-account/update.md) | `--current-password`, `--username`, `--firstname`, `--lastname` | The web browser; `--email` stays |
+| [`pio account token`](../reference/cli/pio-account/token/index.md) | `-p, --password`, `--regenerate`, `--json-output` | [`create`](../reference/cli/pio-account/token/create.md), [`list`](../reference/cli/pio-account/token/list.md) and [`revoke`](../reference/cli/pio-account/token/revoke.md) |
+| [`pio upgrade`](../reference/cli/pio-upgrade.md) | `--only-dependencies` | `pio upgrade`, which also upgrades the dependencies |
 
-Practical use cases include running debugging servers, uploaders or special tools from a toolchain. A few examples of how to leverage the new [pio pkg exec](../reference/cli/pio-pkg/exec.md) command:
+### Changed commands {#changed-commands}
 
-```bash
-# Ensure JLink tool is installed and start GDB server
-> pio pkg exec --package=tool-jlink -- JLinkGDBServer -singlerun -if JTAG -select USB -jtagconf -1,-1 -device EFR32BG22CxxxF512 -port 2331
+| Command | Change |
+| --- | --- |
+| [`pio account destroy`](../reference/cli/pio-account/destroy.md) | You approve the deletion in a web browser |
+| [`pio account show`](../reference/cli/pio-account/show.md) | The "Packages" heading is now "Plan". The `--json-output` format is the same |
+| [`pio home`](../reference/cli/pio-home.md) | Uses a random session ID unless you set one |
+| `pio remote` | Deprecated, and hidden from `pio --help` |
+| [`pio upgrade`](../reference/cli/pio-upgrade.md) | Doesn't upgrade a Homebrew installation. It shows the `brew` command to use |
 
-# Run Espressif SoC serial bootloader utility and erase a flash from the target device
-> pio pkg exec -- esptool.py erase_flash
-
-# Disassembly AVR ELF file
-> pio pkg exec -- avr-objdump -d -m avr2 .pio/build/uno/firmware.elf
-```
-
-#### Virtual symbolic links {#virtual-symbolic-links}
-
-The most requested feature from the library maintainers was the ability to link the existing package with the project without hard copying (duplicating). As a workaround, developers used a Unix-native symlink solution and hence it was not possible to declare a symlinked dependency in the ["platformio.ini" (Project Configuration File)](../reference/platformio-ini/index.md).
-
-The [PlatformIO Core (CLI)](../core/index.md) 6.0 introduces cross-platform virtual symbolic links without any dependencies on the host OS. PlatformIO `symlink://` resources do not require any specific OS permissions. They are portable between different host machines.
-
-See [Package Specifications](../reference/cli/pio-pkg/install.md#cmd-pkg-install-specifications) for "Local Folder".
-
-### Unit Testing {#unit-testing}
-
-It's been [six years](https://github.com/platformio/platformio-core/commit/bb22a1297bc2e4c3131530f15a2b4b3914836560) since we added support for unit testing, and Unity was the only available testing framework. We didn't expect that the PlatformIO [Unit Testing](../unit-testing/index.md) solution will gain broad popularity, especially when it comes to using it on native (host) machines.
-
-So, the time has come to refresh our view on PlatformIO Unit Testing with taking into account [your feedback and feature requests](https://github.com/platformio/platformio-core/issues?q=is%3Aissue+label%3A%22unit+testing%22+is%3Aclosed+milestone%3A6.0).
-
-#### Test-driven development {#test-driven-development}
-
-The PlatformIO Core 6.0 introduces an absolutely a new workflow for [test-driven development](https://en.wikipedia.org/wiki/Test-driven_development) in the embedded systems industry. Thanks to the rich set of supported [Testing Frameworks](../unit-testing/frameworks/index.md) and the ability to organize tests in groups using the [Test Hierarchy](../unit-testing/structure/hierarchy.md), you can create hybrid projects and benefit from multiple testing frameworks depending on the project requirements simultaneously. See a simple example of the hybrid configuration:
-
-```ini
-[env:native]
-platform = native
-test_framework = googletest
-test_filter =
-  common/*
-  native/*
-
-[env:embedded]
-platform = ...
-framework = ...
-test_framework = unity
-test_filter =
-  common/*
-  embedded/*
-```
-
-Use more advanced C++ testing frameworks with Mocking support such as [GoogleTest](../unit-testing/frameworks/googletest.md) in pair with the [Native](/hardware/platforms/native) development platform to run desktop tests on the host machine and a lightweight framework, such as [Unity](../unit-testing/frameworks/unity.md), for running tests on the target embedded device with constrained resources.
-
-#### Hardware-less development {#hardware-less-development}
-
-You can check a project on every change with a [Continuous Integration](../ci/index.md) system. PlatformIO already provides multiple solutions to improve code quality including [Static Code Analysis](../static-analysis/index.md). In addition to the testing frameworks that allow you to mock objects and simulate the behavior of real objects, the PlatformIO Core 6.0 adds support for the [Simulators](../unit-testing/simulators/index.md).
-
-The combination of simulation tools and testing frameworks allow you to simulate hardware systems and run unit tests in virtual environments. Simulators can significantly accelerate project development, especially when used in pair with [Continuous Integration](../ci/index.md).
-
-Integration of any simulator tool to the PlatformIO [Unit Testing](../unit-testing/index.md) is very simple and does not require any extra software or code writing. Take a look at the example below how easy it is to integrate the [Renode](../unit-testing/simulators/renode.md) simulation framework:
-
-```ini
-[env:hifive1-revb]
-platform = sifive
-framework = zephyr
-board = hifive1-revb
-
-platform_packages =
-    platformio/tool-renode
-test_testing_command =
-    ${platformio.packages_dir}/tool-renode/renode
-    --disable-xwt
-    -e include @scripts/single-node/sifive_fe310.resc
-    -e showAnalyzer uart1
-    -e sysbus LoadELF @${platformio.build_dir}/${this.__env__}/firmware.elf
-    -e start
-```
-
-## What is changed or removed {#what-is-changed-or-removed}
-
-### Dropped automatic updates {#dropped-automatic-updates}
-
-Thanks to your feedback, we finally removed automatic updates of global libraries and development platforms. Use [pio pkg outdated](../reference/cli/pio-pkg/outdated.md) to check for outdated project packages and list version information for all dependencies.
-
-The [pio pkg update](../reference/cli/pio-pkg/update.md) is intended to update the project dependencies, custom packages from the [PlatformIO Registry](https://registry.piolabs.com), or external sources.
-
-### Command Line Interface {#command-line-interface}
-
-The following commands have been changed in v6.0.
+### New commands and options {#new-commands}
 
 | Command | Description |
-|---|---|
-| [pio pkg](../reference/cli/pio-pkg/index.md) | **NEW** Unified package management solution |
-| [pio project init](../reference/cli/pio-project/init.md) | **NEW** [`pio project init --no-install-dependencies`](../reference/cli/pio-project/init.md#cmdoption-pio-project-init-no-install-dependencies) option |
-| [pio project metadata](../reference/cli/pio-project/metadata.md) | **NEW** [`pio project metadata --json-output-path`](../reference/cli/pio-project/metadata.md#cmdoption-pio-project-metadata-json-output-path) option |
-| [pio run](../reference/cli/pio-run.md) | **NEW** [`pio run --program-arg`](../reference/cli/pio-run.md#cmdoption-pio-run-a) option |
-| [pio test](../reference/cli/pio-test.md) | **NEW** [`pio test --program-arg`](../reference/cli/pio-test.md#cmdoption-pio-test-a), [`pio test --json-output-path`](../reference/cli/pio-test.md#cmdoption-pio-test-json-output-path), [`pio test --junit-output-path`](../reference/cli/pio-test.md#cmdoption-pio-test-junit-output-path), and [`pio test --list-tests`](../reference/cli/pio-test.md#cmdoption-pio-test-list-tests) options |
-| `pio project data` | **RENAMED** to the [pio project metadata](../reference/cli/pio-project/metadata.md) |
-| `pio lib` | **DEPRECATED** in favor of [Package Management CLI](../reference/cli/pio-pkg/index.md) |
-| `pio platform` | **DEPRECATED** in favor of [Package Management CLI](../reference/cli/pio-pkg/index.md) |
-| `pio update` | **DEPRECATED** in favor of [Package Management CLI](../reference/cli/pio-pkg/index.md) |
+| --- | --- |
+| [`pio account token create`](../reference/cli/pio-account/token/create.md), [`list`](../reference/cli/pio-account/token/list.md), [`revoke`](../reference/cli/pio-account/token/revoke.md) | Manage the API tokens of your account |
+| [`pio org token create`](../reference/cli/pio-org/token/create.md), [`list`](../reference/cli/pio-org/token/list.md), [`revoke`](../reference/cli/pio-org/token/revoke.md) | Manage the API tokens of an organization |
+| [`pio upgrade --stable`](../reference/cli/pio-upgrade.md#cmdoption-pio-upgrade-stable) | Return from a development version to the latest stable release |
+
+### Commands deprecated in 6.0 {#deprecated-commands}
+
+`pio lib`, `pio platform` and `pio update` still work in 7.0, but they are
+deprecated. Use the [`pio pkg`](../reference/cli/pio-pkg/index.md) commands
+instead.
+
+## Development platforms {#development-platforms}
+
+If you maintain a development platform, you don't need a new release for 7.0:
+`"platformio": "^6"` in the `engines` field of `platform.json` is accepted.
+PlatformIO Core 7.0 refuses a platform that asks for a specific 6.x version and
+excludes 7, such as `"^6.1.18"` or `"~6.1"`. Use `"^6"` or `">=6.1.18"` instead.
+
+## Upgrading from 5.x {#upgrading-from-5}
+
+Read the earlier guide,
+[Migrating from 5.x to 6.0](https://github.com/platformio/platformio-docs/blob/da2c9cec7f/docs/resources/migration.md),
+first.

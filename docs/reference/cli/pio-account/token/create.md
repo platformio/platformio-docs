@@ -6,7 +6,7 @@ description: Create an API token with scopes and an expiry date.
 
 :::info
 
-Added in PlatformIO Core 6.3.0.
+Added in PlatformIO Core 7.0.0.
 
 :::
 

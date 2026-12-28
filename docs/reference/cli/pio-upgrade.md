@@ -29,7 +29,7 @@ from the `develop` branch.
 ### `--stable` {#cmdoption-pio-upgrade-stable}
 
 Use the latest stable release, even if a development version is installed.
-Cannot be combined with `--dev`. Added in PlatformIO Core 6.3.0.
+Cannot be combined with `--dev`. Added in PlatformIO Core 7.0.0.
 
 ### `-v, --verbose` {#cmdoption-pio-upgrade-verbose}
 

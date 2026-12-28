@@ -6,7 +6,7 @@ description: Update the profile of your PlatformIO Account.
 
 :::info
 
-Changed in PlatformIO Core 6.3.0: you update the profile in a web browser. The
+Changed in PlatformIO Core 7.0.0: you update the profile in a web browser. The
 options for the new values and the current password were removed, except
 `--email`.
 
