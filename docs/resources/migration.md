@@ -7,9 +7,10 @@ description: Upgrade from PlatformIO Core 6.x to 7.0 - changed and removed comma
 This page is for everyone who upgrades [PlatformIO Core](../core/index.md)
 from 6.x to 7.0. It lists what changed in the commands and what to do about it.
 
-Your projects don't need changes: 7.0 reads the same
+Most projects don't need changes: 7.0 reads the same
 [`platformio.ini`](../reference/platformio-ini/index.md) options and runs the
-development platforms made for PlatformIO Core 2 to 6. Check your
+development platforms made for PlatformIO Core 2 to 6. If you run unit tests
+on a board, see [Check long unit tests](#unit-tests). Check your
 scripts and CI jobs if they use `pio account`, `pio home`, `pio upgrade` or
 `pio remote`.
 
@@ -112,6 +113,28 @@ If a script needs a fixed URL, choose the session ID yourself in the
 environment variable. PlatformIO Home is then at
 `http://127.0.0.1:8008/session/<ID>/`. Treat the ID as a password.
 
+## Check long unit tests {#unit-tests}
+
+[`pio test`](../reference/cli/pio-test.md) now stops a test on an embedded
+platform with an error after 30 seconds without output. If a test is silent for
+longer, increase
+[`test_timeout`](../reference/platformio-ini/env/test-timeout.md), or set it to
+`0` to turn the limit off:
+
+```ini
+[env:myenv]
+test_timeout = 120
+```
+
+Two problems that `pio test` used to report as passed or skipped tests are now
+errors, so a CI job can start to fail:
+
+- The test program ends before the test framework reports the end of testing.
+  With a [custom test runner](../unit-testing/frameworks/custom/runner.md#on-finish),
+  this is only a warning, unless the development platform provides the
+  simulator.
+- The serial port cannot be opened.
+
 ## Command changes {#command-changes}
 
 ### Removed options {#removed-options}
@@ -136,6 +159,7 @@ A command that gets a removed option stops with a "No such option" error.
 | [`pio account show`](../reference/cli/pio-account/show.md) | The "Packages" heading is now "Plan". The `--json-output` format is the same |
 | [`pio home`](../reference/cli/pio-home.md) | Uses a random session ID unless you set one |
 | `pio remote` | Deprecated, and hidden from `pio --help` |
+| [`pio test`](../reference/cli/pio-test.md) | Stops with an error after 30 seconds without output from an embedded platform, see [Check long unit tests](#unit-tests) |
 | [`pio upgrade`](../reference/cli/pio-upgrade.md) | Doesn't upgrade a Homebrew installation. It shows the `brew` command to use |
 
 ### New commands and options {#new-commands}

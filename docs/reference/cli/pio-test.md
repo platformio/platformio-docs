@@ -70,7 +70,8 @@ Skip the building stage.
 
 ### `--without-uploading` {#cmdoption-pio-test-without-uploading}
 
-Skip the uploading stage.
+Skip the uploading stage. You don't need the option if the development platform
+runs the tests in a [simulator](../../unit-testing/simulators/index.md#platform-simulator).
 
 ### `--without-testing` {#cmdoption-pio-test-without-testing}
 

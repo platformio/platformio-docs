@@ -32,4 +32,9 @@ test_testing_command =
 
 Note that you can pass extra arguments to the program using CLI and [`pio test --program-arg`](../../cli/pio-test.md#cmdoption-pio-test-a) option.
 
+The command replaces the simulator that a development platform provides. On an
+embedded platform without such a simulator, `pio test` still uploads the
+firmware first: skip it with
+[`--without-uploading`](../../cli/pio-test.md#cmdoption-pio-test-without-uploading).
+
 See [Simulators](../../../unit-testing/simulators/index.md) examples.

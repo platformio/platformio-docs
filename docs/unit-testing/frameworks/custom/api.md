@@ -238,6 +238,8 @@ Parameters
 
 Method called on each line split from data received by `on_testing_data_output` method.
 
+Call `self.test_suite.on_finish()` here when the line reports the end of testing. See [Report the end of testing](./runner.md#on-finish).
+
 <dl>
 
 <dt>

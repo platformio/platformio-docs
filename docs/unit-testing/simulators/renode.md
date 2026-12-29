@@ -1,3 +1,7 @@
+---
+description: "Run embedded unit tests in the Renode simulator with PlatformIO, without a board."
+---
+
 # Renode
 
 [![](./img/renode.png)](https://renode.io/?utm_source=platformio&utm_medium=docs)
@@ -6,9 +10,67 @@ Renode is a development framework which accelerates IoT and embedded systems dev
 
 ## Configuration {#configuration}
 
-Integration of the Renode requires adding the [platformio/tool-renode](https://registry.piolabs.com/tools/platformio/tool-renode) package to the [platform_packages](../../reference/platformio-ini/env/platform-packages.md) option in your [`platformio.ini`](../../reference/platformio-ini/index.md), and overriding the [test_testing_command](../../reference/platformio-ini/env/test-testing-command.md).
+Set [`upload_protocol`](../../reference/platformio-ini/env/upload-protocol.md) to
+`renode` in [`platformio.ini`](../../reference/platformio-ini/index.md). This
+example is for the
+[ST Nucleo F767ZI](/hardware/boards/ststm32/nucleo-f767zi) board:
 
-See the example of `platformio.ini` for the [HiFive1 Rev B](/hardware/boards/sifive/hifive1-revb) board from [SiFive](/hardware/platforms/sifive):
+```ini
+[env:nucleo_f767zi]
+platform = ststm32
+framework = arduino
+board = nucleo_f767zi
+upload_protocol = renode
+```
+
+This needs PlatformIO Core 7.0.0 or later and a development platform that
+supports unit testing in Renode for your board. For other boards, use a
+[custom command](#custom-command).
+
+## Testing {#testing}
+
+Run the tests as you do on a board:
+
+```bash
+pio test
+```
+
+PlatformIO installs Renode, builds the tests, runs them in the simulator and
+stops it at the end:
+
+```text
+Verbosity level can be increased via `-v, -vv, or -vvv` option
+Collected 1 tests
+
+Processing test_calculator in nucleo_f767zi environment
+--------------------------------------------------------------------------------
+Building...
+Testing...
+test/test_calculator/test_main.cpp:14: test_addition	[PASSED]
+---------- nucleo_f767zi:test_calculator [PASSED] Took 11.64 seconds ----------
+
+=================================== SUMMARY ===================================
+Environment    Test             Status    Duration
+-------------  ---------------  --------  ------------
+nucleo_f767zi  test_calculator  PASSED    00:00:11.638
+================== 1 test cases: 1 succeeded in 00:00:11.638 ==================
+```
+
+To see the messages of Renode, run `pio test -v`.
+
+If `pio test` prints `Building & Uploading...` and does not end, the installed
+version of the development platform can run firmware in Renode, but not unit
+tests. Press Ctrl+C and [update the platform](../../reference/cli/pio-pkg/update.md),
+or use a custom command.
+
+## Custom command {#custom-command}
+
+Add the [platformio/tool-renode](https://registry.piolabs.com/tools/platformio/tool-renode)
+package to [`platform_packages`](../../reference/platformio-ini/env/platform-packages.md)
+and start Renode with
+[`test_testing_command`](../../reference/platformio-ini/env/test-testing-command.md).
+This example is for the [HiFive1 Rev B](/hardware/boards/sifive/hifive1-revb)
+board:
 
 ```ini
 [env:hifive1-revb]
@@ -27,44 +89,8 @@ test_testing_command =
     -e start
 ```
 
-## Testing {#testing}
-
-Renode does not require a firmware uploading stage. Use the [`pio test --without-uploading`](../../reference/cli/pio-test.md#cmdoption-pio-test-without-uploading) command option.
+Skip the upload when you run the tests:
 
 ```bash
 pio test --without-uploading
-```
-
-```text
-Verbose mode can be enabled via `-v, --verbose` option
-Collected 1 tests
-
-Processing test_dummy in hifive1-revb environment
--------------------------------------------------
-Building...
-Testing...
-14:56:26.9860 [INFO] Loaded monitor commands from: ~/.platformio/packages/tool-renode/scripts/monitor.py
-14:56:27.0093 [INFO] Monitor available in telnet mode on port 1234
-14:56:27.0433 [INFO] Including script: ~/.platformio/packages/tool-renode/scripts/single-node/sifive_fe310.resc
-14:56:27.0572 [INFO] System bus created.
-14:56:27.8744 [INFO] sysbus: Loaded SVD: /tmp/renode-60394/61f3c8f5-c4df-4dc2-b892-2f96defd7e06.tmp. Name: FE310. Description: E31 CPU Coreplex, high-performance, 32-bit RV32IMAC core
-14:56:27.9010 [INFO] sysbus: Loading segment of 20520 bytes length at 0x20400000.
-14:56:27.9148 [INFO] sysbus: Loading segment of 324 bytes length at 0x20405028.
-14:56:27.9149 [INFO] sysbus: Loading segment of 7944 bytes length at 0x80000148.
-14:56:27.9380 [INFO] cpu: Setting PC value to 0x20401BC4.
-14:56:28.0913 [INFO] sysbus: Loading segment of 32 bytes length at 0x20010000.
-14:56:28.0914 [INFO] sysbus: Loading segment of 19132 bytes length at 0x20010020.
-14:56:28.0914 [INFO] sysbus: Loading segment of 32 bytes length at 0x20014ADC.
-14:56:28.0915 [INFO] sysbus: Loading segment of 4288 bytes length at 0x80000000.
-14:56:28.0954 [INFO] cpu: Setting PC value to 0x20010000.
-14:56:28.1041 [INFO] SiFive-FE310: Machine started.
-14:56:28.1662 [INFO] uart0: [+0.28s host +0s virt 0s virt from start] *** Booting Zephyr OS build zephyr-v20701  ***
-14:56:28.1695 [INFO] uart0: [+3.38ms host +0s virt 0s virt from start]   test/test_dummy/main.c:13: dummy_test        [PASSED]
---------------------- hifive1-revb:test_dummy [PASSED] Took 9.98 seconds ---------------------
-
-================================================== SUMMARY ==================================================
-Environment    Test        Status    Duration
--------------  ----------  --------  ------------
-hifive1-revb   test_dummy  PASSED    00:00:09.976
-================================= 1 test cases: 1 succeeded in 00:00:09.976 =================================
 ```

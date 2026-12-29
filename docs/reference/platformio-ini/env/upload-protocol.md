@@ -14,6 +14,9 @@ How the firmware gets to the target device: through a debug probe (`stlink`,
 (`mbed`) or the network (`espota`). The development platform picks the
 upload tool and its arguments from this value.
 
+On some boards, `renode` runs the firmware in the Renode simulator instead, and
+[`pio test`](../../../unit-testing/simulators/renode.md) runs unit tests in it.
+
 Each board definition lists the protocols it supports and the default one.
 See them on the page of the board in [Boards](/hardware/boards), or with
 `pio boards --json-output <board_id>`, under `upload.protocols` and

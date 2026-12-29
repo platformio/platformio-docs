@@ -84,7 +84,7 @@ To reuse options from another section, see [`extends`](./extends.md) and
 | [Upload options](./upload-options.md) | `upload_port`, `upload_protocol`, `upload_speed`, `upload_flags`, `upload_resetmethod`, `upload_command` |
 | [Monitor options](./monitor-options.md) | `monitor_port`, `monitor_speed`, `monitor_parity`, `monitor_filters`, `monitor_rts`, `monitor_dtr`, `monitor_eol`, `monitor_raw`, `monitor_echo`, `monitor_encoding` |
 | [Check options](./check-options.md) | `check_tool`, `check_flags`, `check_severity`, `check_skip_packages`, `check_src_filters` |
-| [Test options](./test-options.md) | `test_framework`, `test_filter`, `test_ignore`, `test_port`, `test_speed`, `test_build_src`, `test_testing_command` |
+| [Test options](./test-options.md) | `test_framework`, `test_filter`, `test_ignore`, `test_port`, `test_speed`, `test_build_src`, `test_testing_command`, `test_timeout` |
 | [Debug options](./debug-options.md) | `debug_tool`, `debug_test`, `debug_build_flags`, `debug_init_break`, `debug_init_cmds`, `debug_extra_cmds`, `debug_load_cmds`, `debug_load_mode`, `debug_server`, `debug_port`, `debug_speed`, `debug_svd_path`, `debug_server_ready_pattern` |
 | [Advanced options](./advanced-options.md) | `extends`, `extra_scripts` |
 
