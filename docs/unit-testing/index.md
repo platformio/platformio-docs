@@ -51,6 +51,7 @@ Configure testing per project environment with these
 | [`test_speed`](../reference/platformio-ini/env/test-speed.md) | The baud rate of that port |
 | [`test_build_src`](../reference/platformio-ini/env/test-build-src.md) | Also build the project's `src` folder |
 | [`test_testing_command`](../reference/platformio-ini/env/test-testing-command.md) | A custom command that runs the test program |
+| [`test_timeout`](../reference/platformio-ini/env/test-timeout.md) | How long to wait for output from the test program |
 
 <a id="cli"></a>
 

@@ -320,7 +320,7 @@ const sidebars: SidebarsConfig = {
         ]),
         iniGroup('env', 'test', 'Test options', [
           'test-framework', 'test-filter', 'test-ignore', 'test-port', 'test-speed',
-          'test-build-src', 'test-testing-command',
+          'test-build-src', 'test-testing-command', 'test-timeout',
         ]),
         iniGroup('env', 'debug', 'Debug options', [
           'debug-tool', 'debug-test', 'debug-build-flags', 'debug-init-break', 'debug-init-cmds',

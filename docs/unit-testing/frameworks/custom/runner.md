@@ -48,4 +48,43 @@ class CustomTestRunner(UnityTestRunner):
         )
 ```
 
+## Report the end of testing {#on-finish}
+
+If your runner parses the output of the test program, call
+`self.test_suite.on_finish()` when the last line of the results arrives. This
+example is for a test program that prints lines such as `PASS test_addition`,
+and `DONE` at the end:
+
+```python
+from platformio.public import TestCase, TestRunnerBase, TestStatus
+
+
+class CustomTestRunner(TestRunnerBase):
+    def on_testing_line_output(self, line):
+        super().on_testing_line_output(line)
+        status, _, name = line.strip().partition(" ")
+        if status in ("PASS", "FAIL"):
+            self.test_suite.add_case(
+                TestCase(
+                    name=name,
+                    status=TestStatus.PASSED if status == "PASS" else TestStatus.FAILED,
+                )
+            )
+        elif status == "DONE":
+            self.test_suite.on_finish()
+```
+
+Without this call, PlatformIO does not know that the tests are done:
+
+| Where the tests run | Result |
+| --- | --- |
+| On a board | An error after [`test_timeout`](../../../reference/platformio-ini/env/test-timeout.md) seconds without output |
+| In a simulator of the development platform | An error when the simulator exits, or after `test_timeout` |
+| A native program or `test_testing_command` | A warning when the program exits |
+
+The runners for Unity, GoogleTest and Doctest make the call themselves. A runner
+that inherits one of them needs it only if it replaces
+`on_testing_line_output`. A runner with its own `stage_testing` does not need
+it: testing ends when the method returns.
+
 See more custom test runner [Examples](./examples/index.md).

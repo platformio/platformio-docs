@@ -47,6 +47,7 @@ Define only the methods that your platform needs:
 | [`configure_default_packages`](#configure-default-packages) | Before PlatformIO Core installs or uses the packages of a project environment | Select packages and their versions |
 | [`get_boards`](#get-boards) | When PlatformIO Core reads one board or lists all of them | Complete the board definitions |
 | [`configure_debug_session`](#configure-debug-session) | When a debug session starts | Adjust the debug server |
+| [`get_test_command`](#get-test-command) | Before and after `pio test` builds a test suite | Run unit tests in a simulator |
 | [`generate_sample_code`](#generate-sample-code) | When a project is created with sample code | Write the first source file |
 | [`on_installed`, `on_uninstalled`](#on-installed) | After the platform is installed or removed | Do extra setup and cleanup |
 
@@ -263,6 +264,67 @@ def configure_debug_session(self, debug_config):
             ["-c", "adapter speed %s" % debug_config.speed]
         )
 ```
+
+### `get_test_command(project_config, env_name, program_path)` {#get-test-command}
+
+Returns the command that runs the unit tests in a simulator, as a list, or
+`None` to test on a real board. With a command,
+[`pio test`](../../reference/cli/pio-test.md) builds the tests, skips the upload,
+runs the command and stops it when the tests are done. The simulator must print
+the serial output of the firmware to the standard output.
+
+- `project_config` is the configuration of the project. Read an option with
+  `project_config.get("env:" + env_name, "upload_protocol")`.
+- `env_name` is the name of the project environment.
+- `program_path` is the full path of the test firmware.
+
+This example runs the tests in Renode if the project sets
+`upload_protocol = renode`. It needs `import os` at the top of `platform.py`,
+the package `tool-renode` in `platform.json` and a Renode script for the board:
+
+```python
+def get_test_command(self, project_config, env_name, program_path):
+    if project_config.get("env:" + env_name, "upload_protocol") != "renode":
+        return None
+    renode_dir = self.get_package_dir("tool-renode") or ""
+    script = os.path.join(self.get_dir(), "misc", "renode", "acme-one.resc")
+    # Renode needs a backslash before a space in a path
+    return [
+        os.path.join(renode_dir, "bin", "renode"),
+        "--plain",
+        "--disable-xwt",
+        "-P", "-1",
+        "-e", "include @%s" % script.replace(" ", "\\ "),
+        "-e", "sysbus LoadELF @%s" % program_path.replace(" ", "\\ "),
+        "-e", "start",
+    ]
+```
+
+PlatformIO Core calls the method twice:
+
+1. Before the build, to decide whether to upload. The firmware and the package
+   of the simulator may not exist yet, and `program_path` is the default path,
+   `firmware.elf` in the build folder. Do not read the file or check that it
+   exists.
+2. After the build, to get the command to run. `program_path` is now the path
+   of the firmware that was built.
+
+Return a command both times, or `None` both times.
+
+Mark the package of the simulator as required in
+[`configure_default_packages`](#configure-default-packages). The type `uploader`
+is not enough, because `pio test` does not run the `upload` target when it uses a
+simulator:
+
+```python
+if options.get("upload_protocol") == "renode":
+    self.packages["tool-renode"]["optional"] = False
+```
+
+[`test_testing_command`](../../reference/platformio-ini/env/test-testing-command.md)
+in the project takes priority over the command that you return.
+
+Added in PlatformIO Core 7.0.0. Earlier versions do not call the method.
 
 ### `generate_sample_code(project_config, environment)` {#generate-sample-code}
 
