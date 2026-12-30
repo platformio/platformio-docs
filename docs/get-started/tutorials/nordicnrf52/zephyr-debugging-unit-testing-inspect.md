@@ -5,7 +5,7 @@ description: Build, upload, debug, unit test and inspect a Zephyr Bluetooth beac
 
 # Zephyr on Nordic nRF52-DK: debugging, unit testing and project analysis
 
-In this tutorial you use [PlatformIO IDE for VS Code](../../../guides/ide/vscode.md)
+In this tutorial you use [PlatformIO IDE](../../../ide/index.md)
 to build a Bluetooth LE beacon with the [Zephyr](/hardware/frameworks/zephyr)
 framework on the Nordic nRF52-DK board. You then debug it, unit test a small
 library on the board, and inspect the firmware's memory use and code quality.
@@ -15,15 +15,15 @@ library on the board, and inspect the firmware's memory use and code quality.
 
 ## What you need {#what-you-need}
 
-- [PlatformIO IDE for VS Code](../../../guides/ide/vscode.md), installed.
+- [PlatformIO IDE](../../../ide/index.md), installed.
 - A [Nordic nRF52-DK](/hardware/boards/nordicnrf52/nrf52-dk) board.
-- The [J-Link drivers](../../../hardware/debug-probes/jlink.md) for the board's
+- The [J-Link drivers](../../../debugging/probes/jlink.md) for the board's
   on-board J-Link probe.
 
 ## Create the project {#setting-up-the-project}
 
 1. Select the **Home** button on the PlatformIO toolbar to open
-   [PlatformIO Home](../../platformio-home.md):
+   [PlatformIO Home](../../../ide/platformio-home.md):
 
    ![PlatformIO toolbar with the Home button](./img/zephyr-debugging-unit-testing-inspect-1.png)
 
@@ -141,7 +141,7 @@ library on the board, and inspect the firmware's memory use and code quality.
 ## Build, upload and run {#compiling-and-uploading-the-firmware}
 
 1. Build the project with **Build** in the **Project Tasks** panel, the
-   **Build** button on the [PlatformIO toolbar](../../../guides/ide/vscode.md#platformio-toolbar),
+   **Build** button on the [PlatformIO toolbar](../../../ide/interface.md#platformio-toolbar),
    **Command Palette** > **PlatformIO: Build**, or
    <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>B</kbd>
    (<kbd>Cmd</kbd>+<kbd>Alt</kbd>+<kbd>B</kbd> on macOS):
@@ -169,7 +169,7 @@ library on the board, and inspect the firmware's memory use and code quality.
 ## Debug the firmware {#debugging-the-firmware}
 
 The nRF52-DK has an on-board debug probe, so
-[debugging](../../../guides/debugging/index.md) works without configuration.
+[debugging](../../../debugging/index.md) works without configuration.
 
 1. Start a debug session with **Run** > **Start Debugging**, or press
    <kbd>F5</kbd>:
@@ -183,8 +183,8 @@ The nRF52-DK has an on-board debug probe, so
 ## Write unit tests {#writing-unit-tests}
 
 You will create a small `calculator` library with `add`, `sub`, `mul` and
-`div` functions and [test](../../../guides/unit-testing/index.md) it on the
-board with the [Unity](../../../guides/unit-testing/frameworks/unity.md)
+`div` functions and [test](../../../unit-testing/index.md) it on the
+board with the [Unity](../../../unit-testing/frameworks/unity.md)
 framework.
 
 :::note
@@ -310,7 +310,7 @@ prepare and clean up test data; they can be empty.
 ## Inspect the project {#project-inspection}
 
 PlatformIO Home can show where the firmware uses memory and run
-[static code analysis](../../../guides/static-code-analysis/index.md).
+[static code analysis](../../../static-analysis/index.md).
 
 1. In PlatformIO Home, open **Inspect**, select the project, and select
    **Inspect**:
@@ -339,4 +339,4 @@ a starting point. To go further:
 - [Zephyr framework](/hardware/frameworks/zephyr): project configuration,
   modules and devicetree overlays.
 - [Nordic nRF52 platform](/hardware/platforms/nordicnrf52).
-- [Static code analysis](../../../guides/static-code-analysis/index.md).
+- [Static code analysis](../../../static-analysis/index.md).

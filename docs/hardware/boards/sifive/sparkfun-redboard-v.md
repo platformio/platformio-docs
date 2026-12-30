@@ -1,6 +1,6 @@
 ---
 title: "SparkFun RED-V RedBoard"
-custom_edit_url: "https://github.com/platformio/platformio-docs/blob/develop/scripts/docspregen.py"
+custom_edit_url: "https://github.com/platformio/platformio-docs/tree/develop/scripts/docspregen"
 description: "SparkFun RED-V RedBoard (FE310, 320MHz, 16MB flash, 16KB RAM): PlatformIO board ID, configuration, uploading and debugging."
 displayed_sidebar: "hardware"
 ---
@@ -17,7 +17,7 @@ Platform [SiFive](../../platforms/sifive.md): SiFive brings the power of open so
 | **Frequency** | 320MHz |
 | **Flash** | 16MB |
 | **RAM** | 16KB |
-| **Vendor** | [SparkFun](https://www.sparkfun.com/products/15594?utm_source=platformio.org&utm_medium=docs) |
+| **Vendor** | [SparkFun](https://www.sparkfun.com/products/15594?utm_source=docs.piolabs.com&utm_medium=docs) |
 
 ## Configuration
 
@@ -45,7 +45,7 @@ board_build.f_cpu = 320000000L
 
 ## Debugging
 
-The SparkFun RED-V RedBoard has an on-board debug probe: [Debugging](../../../guides/debugging/index.md) works without extra hardware.
+The SparkFun RED-V RedBoard has an on-board debug probe: [Debugging](../../../debugging/index.md) works without extra hardware.
 
 Select the probe with the [debug_tool](../../../reference/platformio-ini/env/debug-tool.md) option in [platformio.ini](../../../reference/platformio-ini/index.md). If you do not set it, the probe marked as default is used.
 
@@ -57,8 +57,8 @@ Most debug probes need a driver or udev rules. See the probe's page for instruct
 
 | Compatible probes | On-board | Default |
 |---|---|---|
-| [J-LINK](../../debug-probes/jlink.md) | Yes | Yes |
-| [Renode](../../debug-probes/renode.md) | Yes |  |
+| [J-LINK](../../../debugging/probes/jlink.md) | Yes | Yes |
+| [Renode](../../../debugging/probes/renode.md) | Yes |  |
 
 ## Frameworks
 

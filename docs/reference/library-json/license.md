@@ -1,5 +1,5 @@
 ---
-description: "A SPDX license ID or SPDX Expression."
+description: "The license of a library, as an SPDX license ID or expression, in library.json."
 ---
 
 # `license`

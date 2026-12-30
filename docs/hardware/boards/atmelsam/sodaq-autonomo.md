@@ -1,6 +1,6 @@
 ---
 title: "SODAQ Autonomo"
-custom_edit_url: "https://github.com/platformio/platformio-docs/blob/develop/scripts/docspregen.py"
+custom_edit_url: "https://github.com/platformio/platformio-docs/tree/develop/scripts/docspregen"
 description: "SODAQ Autonomo (SAMD21J18A, 48MHz, 256KB flash, 32KB RAM): PlatformIO board ID, configuration, uploading and debugging."
 displayed_sidebar: "hardware"
 ---
@@ -17,7 +17,7 @@ Platform [Atmel SAM](../../platforms/atmelsam.md): Atmel | SMART offers Flash- b
 | **Frequency** | 48MHz |
 | **Flash** | 256KB |
 | **RAM** | 32KB |
-| **Vendor** | [SODAQ](https://support.sodaq.com/autonom%D0%BE/features-autonomo/?utm_source=platformio.org&utm_medium=docs) |
+| **Vendor** | [SODAQ](https://support.sodaq.com/autonom%D0%BE/features-autonomo/?utm_source=docs.piolabs.com&utm_medium=docs) |
 
 ## Configuration
 
@@ -66,7 +66,7 @@ upload_protocol = sam-ba
 
 ## Debugging
 
-The SODAQ Autonomo has no on-board debug probe: [Debugging](../../../guides/debugging/index.md) needs one of the external probes below.
+The SODAQ Autonomo has no on-board debug probe: [Debugging](../../../debugging/index.md) needs one of the external probes below.
 
 Select the probe with the [debug_tool](../../../reference/platformio-ini/env/debug-tool.md) option in [platformio.ini](../../../reference/platformio-ini/index.md). If you do not set it, the probe marked as default is used.
 
@@ -78,9 +78,9 @@ Most debug probes need a driver or udev rules. See the probe's page for instruct
 
 | Compatible probes | On-board | Default |
 |---|---|---|
-| [Atmel-ICE](../../debug-probes/atmel-ice.md) |  | Yes |
-| [Black magic probe](../../debug-probes/blackmagic.md) |  |  |
-| [J-LINK](../../debug-probes/jlink.md) |  |  |
+| [Atmel-ICE](../../../debugging/probes/atmel-ice.md) |  | Yes |
+| [Black magic probe](../../../debugging/probes/blackmagic.md) |  |  |
+| [J-LINK](../../../debugging/probes/jlink.md) |  |  |
 
 ## Frameworks
 

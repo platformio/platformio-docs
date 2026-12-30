@@ -5,7 +5,7 @@ description: Build, upload, debug, unit test and inspect an ESP-IDF Wi-Fi access
 
 # ESP-IDF on ESP32-DevKitC: debugging, unit testing and project analysis
 
-In this tutorial you use [PlatformIO IDE for VS Code](../../../guides/ide/vscode.md)
+In this tutorial you use [PlatformIO IDE](../../../ide/index.md)
 to build a Wi-Fi access point with the
 [ESP-IDF](/hardware/frameworks/espidf) framework on the ESP32-DevKitC board.
 You then debug it over JTAG, unit test a small library on the board, and
@@ -16,17 +16,17 @@ inspect the firmware's memory use and code quality.
 
 ## What you need {#what-you-need}
 
-- [PlatformIO IDE for VS Code](../../../guides/ide/vscode.md), installed.
+- [PlatformIO IDE](../../../ide/index.md), installed.
 - An [Espressif ESP32 Dev Module](/hardware/boards/espressif32/esp32dev)
   (ESP32-DevKitC) board.
 - For debugging, a JTAG probe such as the
-  [Olimex ARM-USB-OCD-H](../../../hardware/debug-probes/olimex-arm-usb-ocd-h.md)
-  used here, or an [Olimex ARM-USB-OCD](../../../hardware/debug-probes/olimex-arm-usb-ocd.md).
+  [Olimex ARM-USB-OCD-H](../../../debugging/probes/olimex-arm-usb-ocd-h.md)
+  used here, or an [Olimex ARM-USB-OCD](../../../debugging/probes/olimex-arm-usb-ocd.md).
 
 ## Create the project {#setting-up-the-project}
 
 1. Select the **Home** button on the PlatformIO toolbar to open
-   [PlatformIO Home](../../platformio-home.md):
+   [PlatformIO Home](../../../ide/platformio-home.md):
 
    ![PlatformIO toolbar with the Home button](./img/espidf-debugging-unit-testing-analysis-1.png)
 
@@ -166,7 +166,7 @@ inspect the firmware's memory use and code quality.
 ## Build, upload and run {#build-upload-and-run}
 
 1. Build the project with **Build** in the **Project Tasks** panel, the
-   **Build** button on the [PlatformIO toolbar](../../../guides/ide/vscode.md#platformio-toolbar),
+   **Build** button on the [PlatformIO toolbar](../../../ide/interface.md#platformio-toolbar),
    **Command Palette** > **PlatformIO: Build**, or
    <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>B</kbd>
    (<kbd>Cmd</kbd>+<kbd>Alt</kbd>+<kbd>B</kbd> on macOS):
@@ -231,13 +231,13 @@ Connect the JTAG probe to the board:
 
    ![Debugging with breakpoints and watched variables](./img/espidf-debugging-unit-testing-analysis-9.png)
 
-For more about debugging, see [Debugging](../../../guides/debugging/index.md).
+For more about debugging, see [Debugging](../../../debugging/index.md).
 
 ## Write unit tests {#writing-unit-tests}
 
 You will create a small `calculator` library and
-[test](../../../guides/unit-testing/index.md) it on the board with the
-[Unity](../../../guides/unit-testing/frameworks/unity.md) framework.
+[test](../../../unit-testing/index.md) it on the board with the
+[Unity](../../../unit-testing/frameworks/unity.md) framework.
 
 :::note
 
@@ -364,7 +364,7 @@ prepare and clean up test data; they can be empty.
 ## Inspect the project {#project-inspection}
 
 PlatformIO Home can show where the firmware uses memory and run
-[static code analysis](../../../guides/static-code-analysis/index.md).
+[static code analysis](../../../static-analysis/index.md).
 
 1. In PlatformIO Home, open **Inspect**, select the project, and select
    **Inspect**:
@@ -393,4 +393,4 @@ To go further:
   `menuconfig` and `sdkconfig`.
 - [Espressif 32 platform](/hardware/platforms/espressif32): file systems and
   over-the-air updates.
-- [Static code analysis](../../../guides/static-code-analysis/index.md).
+- [Static code analysis](../../../static-analysis/index.md).

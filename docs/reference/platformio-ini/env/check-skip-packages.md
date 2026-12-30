@@ -1,5 +1,5 @@
 ---
-description: "Skip checking includes from packages directory (platformio.ini option check_skip_packages)."
+description: "Leave the headers of frameworks and other packages out of the analysis of pio check (platformio.ini option check_skip_packages)."
 ---
 
 # `check_skip_packages`
@@ -15,9 +15,10 @@ Another option for excluding third-party packages is [`pio check --skip-packages
 ## Example
 
 ```ini
-[env:extra_check_flags]
-platform = ...
-board = ...
+[env:uno]
+platform = atmelavr
+board = uno
+framework = arduino
 check_tool = cppcheck, clangtidy
 check_skip_packages = yes
 ```

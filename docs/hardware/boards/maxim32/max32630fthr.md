@@ -1,6 +1,6 @@
 ---
 title: "Maxim MAX32630FTHR Application Platform"
-custom_edit_url: "https://github.com/platformio/platformio-docs/blob/develop/scripts/docspregen.py"
+custom_edit_url: "https://github.com/platformio/platformio-docs/tree/develop/scripts/docspregen"
 description: "Maxim MAX32630FTHR Application Platform (MAX32630, 96MHz, 2MB flash, 512KB RAM): PlatformIO board ID, configuration, uploading and debugging."
 displayed_sidebar: "hardware"
 ---
@@ -17,7 +17,7 @@ Platform [Maxim 32](../../platforms/maxim32.md): Maxim's microcontrollers provid
 | **Frequency** | 96MHz |
 | **Flash** | 2MB |
 | **RAM** | 512KB |
-| **Vendor** | [Maxim](https://developer.mbed.org/platforms/MAX32630FTHR/?utm_source=platformio.org&utm_medium=docs) |
+| **Vendor** | [Maxim](https://developer.mbed.org/platforms/MAX32630FTHR/?utm_source=docs.piolabs.com&utm_medium=docs) |
 
 ## Configuration
 
@@ -45,7 +45,7 @@ board_build.f_cpu = 96000000L
 
 ## Debugging
 
-[Debugging](../../../guides/debugging/index.md) does not support the Maxim MAX32630FTHR Application Platform yet.
+[Debugging](../../../debugging/index.md) does not support the Maxim MAX32630FTHR Application Platform yet.
 
 ## Frameworks
 

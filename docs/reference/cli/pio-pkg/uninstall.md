@@ -12,7 +12,7 @@ pio pkg uninstall [OPTIONS]
 
 ## Description {#description}
 
-Uninstall the project dependencies or custom packages from the [PlatformIO Registry](https://registry.platformio.org) or external sources.
+Uninstall the project dependencies or custom packages from the [PlatformIO Registry](https://registry.piolabs.com) or external sources.
 
 If no custom packages (`--library`, `--platform`, or `--tool`) are specified, the command will uninstall the following project dependencies based on [`platformio.ini`](../../platformio-ini/index.md):
 
@@ -71,7 +71,7 @@ Uninstall specified library using [Package Specifications](./install.md#cmd-pkg-
 **Examples**
 
 ```bash
-pio pkg uninstall -l "bblanchon/ArduinoJson@^6.19.2" -l "milesburton/DallasTemperature@^3.9.1"
+pio pkg uninstall -l "bblanchon/ArduinoJson@^7.4.3" -l "milesburton/DallasTemperature@^4.1.0"
 pio pkg uninstall --library https://github.com/Makuna/NeoPixelBus.git
 ```
 

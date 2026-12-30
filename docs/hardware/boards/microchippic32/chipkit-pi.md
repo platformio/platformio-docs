@@ -1,6 +1,6 @@
 ---
 title: "Element14 chipKIT Pi"
-custom_edit_url: "https://github.com/platformio/platformio-docs/blob/develop/scripts/docspregen.py"
+custom_edit_url: "https://github.com/platformio/platformio-docs/tree/develop/scripts/docspregen"
 description: "Element14 chipKIT Pi (32MX250F128B, 40MHz, 120KB flash, 32KB RAM): PlatformIO board ID, configuration, uploading and debugging."
 displayed_sidebar: "hardware"
 ---
@@ -17,7 +17,7 @@ Platform [Microchip PIC32](../../platforms/microchippic32.md): Microchip's 32-bi
 | **Frequency** | 40MHz |
 | **Flash** | 120KB |
 | **RAM** | 32KB |
-| **Vendor** | [element14](http://www.element14.com/community/community/knode/dev_platforms_kits/element14_dev_kits/microchip-chipkit/chipkit_pi?utm_source=platformio.org&utm_medium=docs) |
+| **Vendor** | [element14](http://www.element14.com/community/community/knode/dev_platforms_kits/element14_dev_kits/microchip-chipkit/chipkit_pi?utm_source=docs.piolabs.com&utm_medium=docs) |
 
 ## Configuration
 
@@ -45,7 +45,7 @@ board_build.f_cpu = 40000000L
 
 ## Debugging
 
-[Debugging](../../../guides/debugging/index.md) does not support the Element14 chipKIT Pi yet.
+[Debugging](../../../debugging/index.md) does not support the Element14 chipKIT Pi yet.
 
 ## Frameworks
 

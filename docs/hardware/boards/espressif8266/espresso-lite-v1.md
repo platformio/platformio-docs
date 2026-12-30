@@ -1,6 +1,6 @@
 ---
 title: "ESPresso Lite 1.0"
-custom_edit_url: "https://github.com/platformio/platformio-docs/blob/develop/scripts/docspregen.py"
+custom_edit_url: "https://github.com/platformio/platformio-docs/tree/develop/scripts/docspregen"
 description: "ESPresso Lite 1.0 (ESP8266, 80MHz, 4MB flash, 80KB RAM): PlatformIO board ID, configuration, uploading and debugging."
 displayed_sidebar: "hardware"
 ---
@@ -17,7 +17,7 @@ Platform [Espressif 8266](../../platforms/espressif8266.mdx): ESP8266 is a cost-
 | **Frequency** | 80MHz |
 | **Flash** | 4MB |
 | **RAM** | 80KB |
-| **Vendor** | [ESPert](http://www.espert.co?utm_source=platformio.org&utm_medium=docs) |
+| **Vendor** | [ESPert](http://www.espert.co?utm_source=docs.piolabs.com&utm_medium=docs) |
 
 ## Configuration
 
@@ -64,7 +64,7 @@ upload_protocol = esptool
 
 ## Debugging
 
-[Debugging](../../../guides/debugging/index.md) does not support the ESPresso Lite 1.0 yet.
+[Debugging](../../../debugging/index.md) does not support the ESPresso Lite 1.0 yet.
 
 ## Frameworks
 

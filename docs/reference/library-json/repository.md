@@ -1,5 +1,5 @@
 ---
-description: "The repository in which the source code can be found."
+description: "The source code repository of a library, in library.json."
 ---
 
 # `repository`

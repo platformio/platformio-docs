@@ -1,1 +1,74 @@
-[]
+[
+  {
+    "to": "/ci",
+    "from": [
+      "/guides/ci"
+    ]
+  },
+  {
+    "to": "/core",
+    "from": [
+      "/get-started/platformio-core"
+    ]
+  },
+  {
+    "to": "/core/custom-platforms-and-boards/creating-platform",
+    "from": [
+      "/guides/custom-platforms-and-boards/creating-platform"
+    ]
+  },
+  {
+    "to": "/core/libraries",
+    "from": [
+      "/guides/libraries"
+    ]
+  },
+  {
+    "to": "/core/libraries/creating",
+    "from": [
+      "/guides/libraries/creating"
+    ]
+  },
+  {
+    "to": "/core/projects/build-configurations",
+    "from": [
+      "/guides/projects/build-configurations"
+    ]
+  },
+  {
+    "to": "/core/scripting/examples/upload-over-http",
+    "from": [
+      "/core/scripting/examples/upload-to-cloud"
+    ]
+  },
+  {
+    "to": "/debugging",
+    "from": [
+      "/guides/debugging"
+    ]
+  },
+  {
+    "to": "/reference/third-party-ides",
+    "from": [
+      "/guides/ide"
+    ]
+  },
+  {
+    "to": "/resources/deprecated/pio-remote",
+    "from": [
+      "/guides/remote-development"
+    ]
+  },
+  {
+    "to": "/static-analysis",
+    "from": [
+      "/guides/static-code-analysis"
+    ]
+  },
+  {
+    "to": "/unit-testing",
+    "from": [
+      "/guides/unit-testing"
+    ]
+  }
+]

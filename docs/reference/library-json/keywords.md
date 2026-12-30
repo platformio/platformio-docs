@@ -1,5 +1,5 @@
 ---
-description: "Used for search by keyword."
+description: "Search keywords that help users find a library in the PlatformIO Registry, in library.json."
 ---
 
 # `keywords`
@@ -8,6 +8,26 @@ description: "Used for search by keyword."
 - **Type:** String or array of strings
 - **Limits:** Each keyword: at most 50 characters, only lowercase letters, digits, spaces and `+`, `_`, `-`, `.`.
 
-Used for search by keyword. Helps to make your library easier to discover without people needing to know its name.
+Words that users search for to find the library in the
+[PlatformIO Registry](https://registry.piolabs.com): the kind of device,
+the protocol, the chip. Give them as an array, or as one string with the
+keywords separated by commas. PlatformIO converts them to lowercase and drops
+duplicates.
 
-The keyword should be in lowercase and can consist of lowercase letters (a-z), digits, periods, underscores, plus symbols, and dashes. However, it should not start or end with a dot, underscore, plus symbol, or dash. You can provide a list of keywords by separating them with commas (`,`) or by declaring them as an array.
+## Example
+
+```json
+{
+  "name": "BMP280Lite",
+  "version": "1.2.0",
+  "keywords": ["sensor", "pressure", "temperature", "bmp280", "i2c"]
+}
+```
+
+The same as a string:
+
+```json
+{
+  "keywords": "sensor, pressure, temperature, bmp280, i2c"
+}
+```

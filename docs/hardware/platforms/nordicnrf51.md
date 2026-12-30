@@ -1,35 +1,35 @@
 ---
 title: "Nordic nRF51"
-custom_edit_url: "https://github.com/platformio/platformio-docs/blob/develop/scripts/docspregen.py"
+custom_edit_url: "https://github.com/platformio/platformio-docs/tree/develop/scripts/docspregen"
 description: "The Nordic nRF51 development platform for PlatformIO: configuration, frameworks, packages, debugging and boards."
 ---
 
 # Nordic nRF51
 
-**Registry:** [https://registry.platformio.org/platforms/platformio/nordicnrf51](https://registry.platformio.org/platforms/platformio/nordicnrf51)  
+**Registry:** [https://registry.piolabs.com/platforms/platformio/nordicnrf51](https://registry.piolabs.com/platforms/platformio/nordicnrf51)  
 **Configuration:** [platform](../../reference/platformio-ini/env/platform.md) = `platformio/nordicnrf51`
 
 The Nordic nRF51 Series is a family of highly flexible, multi-protocol, system-on-chip (SoC) devices for ultra-low power wireless applications. nRF51 Series devices support a range of protocol stacks including Bluetooth Smart (previously called Bluetooth low energy), ANT and proprietary 2.4GHz protocols such as Gazell.
 
-Vendor website: [www.nordicsemi.com](https://www.nordicsemi.com/eng/Products/nRF51-Series-SoC?utm_source=platformio.org&utm_medium=docs).
+Vendor website: [www.nordicsemi.com](https://www.nordicsemi.com/eng/Products/nRF51-Series-SoC?utm_source=docs.piolabs.com&utm_medium=docs).
 
 ## Examples
 
-Example projects from the [Nordic nRF51 platform repository](https://github.com/platformio/platform-nordicnrf51/tree/master/examples?utm_source=platformio.org&utm_medium=docs):
+Example projects from the [Nordic nRF51 platform repository](https://github.com/platformio/platform-nordicnrf51/tree/master/examples?utm_source=docs.piolabs.com&utm_medium=docs):
 
-- [zephyr-blink](https://github.com/platformio/platform-nordicnrf51/tree/master/examples/zephyr-blink?utm_source=platformio.org&utm_medium=docs)
-- [arduino-blink](https://github.com/platformio/platform-nordicnrf51/tree/master/examples/arduino-blink?utm_source=platformio.org&utm_medium=docs)
-- [arduino-ble-led](https://github.com/platformio/platform-nordicnrf51/tree/master/examples/arduino-ble-led?utm_source=platformio.org&utm_medium=docs)
-- [zephyr-ble-eddystone](https://github.com/platformio/platform-nordicnrf51/tree/master/examples/zephyr-ble-eddystone?utm_source=platformio.org&utm_medium=docs)
-- [arduino-internal-libs](https://github.com/platformio/platform-nordicnrf51/tree/master/examples/arduino-internal-libs?utm_source=platformio.org&utm_medium=docs)
+- [zephyr-blink](https://github.com/platformio/platform-nordicnrf51/tree/master/examples/zephyr-blink?utm_source=docs.piolabs.com&utm_medium=docs)
+- [arduino-blink](https://github.com/platformio/platform-nordicnrf51/tree/master/examples/arduino-blink?utm_source=docs.piolabs.com&utm_medium=docs)
+- [arduino-ble-led](https://github.com/platformio/platform-nordicnrf51/tree/master/examples/arduino-ble-led?utm_source=docs.piolabs.com&utm_medium=docs)
+- [zephyr-ble-eddystone](https://github.com/platformio/platform-nordicnrf51/tree/master/examples/zephyr-ble-eddystone?utm_source=docs.piolabs.com&utm_medium=docs)
+- [arduino-internal-libs](https://github.com/platformio/platform-nordicnrf51/tree/master/examples/arduino-internal-libs?utm_source=docs.piolabs.com&utm_medium=docs)
 
 ## Debugging
 
-[Debugging](../../guides/debugging/index.md) works with the boards below without extra configuration.
+[Debugging](../../debugging/index.md) works with the boards below without extra configuration.
 
 ### Debug probes
 
-Select a [debug probe](../../guides/debugging/index.md#debugging-tools) with the [debug_tool](../../reference/platformio-ini/env/debug-tool.md) option in [platformio.ini](../../reference/platformio-ini/index.md). Each board's page lists its compatible probes.
+Select a [debug probe](../../debugging/probes/index.md) with the [debug_tool](../../reference/platformio-ini/env/debug-tool.md) option in [platformio.ini](../../reference/platformio-ini/index.md). Each board's page lists its compatible probes.
 
 :::warning
 
@@ -55,7 +55,7 @@ These boards are ready for debugging; no external probe is needed.
 
 #### Boards that need an external debug probe
 
-These boards support [Debugging](../../guides/debugging/index.md) with an external debug probe. See each board's page for the compatible probes.
+These boards support [Debugging](../../debugging/index.md) with an external debug probe. See each board's page for the compatible probes.
 
 | Name | MCU | Frequency | Flash | RAM |
 |---|---|---|---|---|
@@ -96,23 +96,23 @@ board = ...
 
 | Name | Description |
 |---|---|
-| [framework-arduinonordicnrf5](https://registry.platformio.org/tools/platformio/framework-arduinonordicnrf5) | Arduino Wiring-based Framework for Nordic Semiconductor nRF5 based boards |
-| [framework-zephyr](https://registry.platformio.org/tools/platformio/framework-zephyr) | Zephyr is a new generation, scalable, optimized, secure RTOS for multiple hardware architectures |
-| [tool-cmake](https://registry.platformio.org/tools/platformio/tool-cmake) | CMake is an open-source, cross-platform family of tools designed to build, test and package software |
-| [tool-dtc](https://registry.platformio.org/tools/platformio/tool-dtc) | Device tree compiler |
-| [tool-gperf](https://registry.platformio.org/tools/platformio/tool-gperf) | GNU gperf is a perfect hash function generator |
-| [tool-jlink](https://registry.platformio.org/tools/platformio/tool-jlink) | Software and Documentation Pack for SEGGER J-Link debug probes |
-| [tool-ninja](https://registry.platformio.org/tools/platformio/tool-ninja) | Ninja is a small build system with a focus on speed |
-| [tool-nrfjprog](https://registry.platformio.org/tools/platformio/tool-nrfjprog) | nRFx command line tools |
-| [tool-openocd](https://registry.platformio.org/tools/platformio/tool-openocd) | Open On-Chip Debugger. Free and Open On-Chip Debugging, In-System Programming and Boundary-Scan Testing |
-| [tool-sreccat](https://registry.platformio.org/tools/platformio/tool-sreccat) | Collection of powerful tools for manipulating EPROM load files |
-| [toolchain-gccarmnoneeabi](https://registry.platformio.org/tools/platformio/toolchain-gccarmnoneeabi) | GNU toolchain for Arm Cortex-M and Cortex-R processors |
+| [framework-arduinonordicnrf5](https://registry.piolabs.com/tools/platformio/framework-arduinonordicnrf5) | Arduino Wiring-based Framework for Nordic Semiconductor nRF5 based boards |
+| [framework-zephyr](https://registry.piolabs.com/tools/platformio/framework-zephyr) | Zephyr is a new generation, scalable, optimized, secure RTOS for multiple hardware architectures |
+| [tool-cmake](https://registry.piolabs.com/tools/platformio/tool-cmake) | CMake is an open-source, cross-platform family of tools designed to build, test and package software |
+| [tool-dtc](https://registry.piolabs.com/tools/platformio/tool-dtc) | Device tree compiler |
+| [tool-gperf](https://registry.piolabs.com/tools/platformio/tool-gperf) | GNU gperf is a perfect hash function generator |
+| [tool-jlink](https://registry.piolabs.com/tools/platformio/tool-jlink) | Software and Documentation Pack for SEGGER J-Link debug probes |
+| [tool-ninja](https://registry.piolabs.com/tools/platformio/tool-ninja) | Ninja is a small build system with a focus on speed |
+| [tool-nrfjprog](https://registry.piolabs.com/tools/platformio/tool-nrfjprog) | nRFx command line tools |
+| [tool-openocd](https://registry.piolabs.com/tools/platformio/tool-openocd) | Open On-Chip Debugger. Free and Open On-Chip Debugging, In-System Programming and Boundary-Scan Testing |
+| [tool-sreccat](https://registry.piolabs.com/tools/platformio/tool-sreccat) | Collection of powerful tools for manipulating EPROM load files |
+| [toolchain-gccarmnoneeabi](https://registry.piolabs.com/tools/platformio/toolchain-gccarmnoneeabi) | GNU toolchain for Arm Cortex-M and Cortex-R processors |
 
 :::warning
 
 **Linux:**
 
-- Install the [udev rules](../../get-started/install/udev-rules.md).
+- Install the [udev rules](../../core/install/udev-rules.md).
 - On a Raspberry Pi, [enable the serial port](https://hallard.me/enable-serial-port-on-raspberry-pi/).
 
 **Windows:**

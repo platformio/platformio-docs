@@ -5,7 +5,7 @@ description: Build, upload, debug and unit test an STM32Cube HAL blink project o
 
 # STM32Cube HAL on Nucleo-F401RE: debugging and unit testing
 
-In this tutorial you use [PlatformIO IDE for VS Code](../../../guides/ide/vscode.md)
+In this tutorial you use [PlatformIO IDE](../../../ide/index.md)
 to write a blink program with the [STM32Cube](/hardware/frameworks/stm32cube)
 HAL for the ST Nucleo-F401RE board, debug it with the on-board ST-LINK probe,
 and run unit tests on the board.
@@ -15,16 +15,16 @@ and run unit tests on the board.
 
 ## What you need {#what-you-need}
 
-- [PlatformIO IDE for VS Code](../../../guides/ide/vscode.md), installed.
+- [PlatformIO IDE](../../../ide/index.md), installed.
 - An [ST Nucleo-F401RE](/hardware/boards/ststm32/nucleo-f401re) board. Its
   on-board ST-LINK is used for uploading, debugging and the serial port, so
   you need no other hardware.
-- The [ST-LINK drivers](../../../hardware/debug-probes/stlink.md), if your
+- The [ST-LINK drivers](../../../debugging/probes/stlink.md), if your
   operating system needs them.
 
 ## Create the project {#setting-up-the-project}
 
-1. Open [PlatformIO Home](../../platformio-home.md) with the **Home** button on
+1. Open [PlatformIO Home](../../../ide/platformio-home.md) with the **Home** button on
    the PlatformIO toolbar, and select **New Project**:
 
    ![PlatformIO Home with the New Project button](./img/stm32cube-debugging-unit-testing-1.png)
@@ -101,7 +101,7 @@ void SysTick_Handler(void)
 ## Build and upload {#compiling-and-uploading-the-firmware}
 
 1. Build the project with **Build** in the **Project Tasks** panel, the
-   **Build** button on the [PlatformIO toolbar](../../../guides/ide/vscode.md#platformio-toolbar),
+   **Build** button on the [PlatformIO toolbar](../../../ide/interface.md#platformio-toolbar),
    **Command Palette** > **PlatformIO: Build**, or
    <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>B</kbd>
    (<kbd>Cmd</kbd>+<kbd>Alt</kbd>+<kbd>B</kbd> on macOS):
@@ -139,18 +139,18 @@ needed.
 
    ![Debugging with peripheral registers and watched variables](./img/stm32cube-debugging-unit-testing-9.png)
 
-For more about debugging, see [Debugging](../../../guides/debugging/index.md).
+For more about debugging, see [Debugging](../../../debugging/index.md).
 
 ## Write unit tests {#writing-unit-tests}
 
 You will test the LED code on the board with the
-[Unity](../../../guides/unit-testing/frameworks/unity.md) framework.
+[Unity](../../../unit-testing/frameworks/unity.md) framework.
 
 ### Send test output over the serial port {#custom-unity-configuration}
 
 Unity needs to know how to print its results. The STM32Cube framework has no
 default output for Unity, so you provide a
-[custom `unity_config.h`](../../../guides/unit-testing/frameworks/unity.md#unit-testing-frameworks-unity-custom-config)
+[custom `unity_config.h`](../../../unit-testing/frameworks/unity.md#unit-testing-frameworks-unity-custom-config)
 that sends the output over `USART2`. On the Nucleo-F401RE, `USART2` is
 connected to the ST-LINK, which appears on your computer as a virtual COM
 port, so you need no USB-to-serial adapter.
@@ -387,5 +387,5 @@ repository.
 
 - [ST STM32 platform](/hardware/platforms/ststm32): upload methods and
   debugging options.
-- [Unit testing](../../../guides/unit-testing/index.md): test on the host or
+- [Unit testing](../../../unit-testing/index.md): test on the host or
   in CI.

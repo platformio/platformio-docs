@@ -4,7 +4,7 @@ description: "Prepare PlatformIO project for debugging or launch debug server."
 
 # pio debug
 
-Helper command for [Debugging](../../guides/debugging/index.md).
+Helper command for [Debugging](../../debugging/index.md).
 
 ## Usage {#usage}
 

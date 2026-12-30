@@ -1,5 +1,5 @@
 ---
-description: "A port, a number or a device name (platformio.ini option monitor_port)."
+description: "The serial port, pattern or URL that the serial monitor opens (platformio.ini option monitor_port)."
 ---
 
 # `monitor_port`
@@ -9,7 +9,7 @@ description: "A port, a number or a device name (platformio.ini option monitor_p
 
 Port, a number or a device name, or valid [URL Handlers](https://pyserial.readthedocs.io/en/latest/url_handlers.html).
 
-To print all available serial ports please use [pio device list](../../cli/pio-device/list.md) command.
+To list the serial ports, run [pio device list](../../cli/pio-device/list.md).
 
 Note that you can use patterns for serial ports:
 
@@ -23,14 +23,18 @@ Note that you can use patterns for serial ports:
 ## Example
 
 ```ini
-[env:custom_monitor_port]
-...
-; Unix
+[env:esp32dev]
+platform = espressif32
+board = esp32dev
+framework = arduino
+monitor_speed = 115200
 monitor_port = /dev/ttyUSB1
-
-; Windows, COM1 or COM3
-monitor_port = COM[13]
-
-; Socket
-monitor_port = socket://localhost:4444
 ```
+
+Other values:
+
+- `monitor_port = COM[13]`: on Windows, `COM1` or `COM3`, whichever exists.
+- `monitor_port = /dev/cu.usbserial-*`: on macOS, the first USB-to-serial
+  adapter.
+- `monitor_port = socket://192.168.1.50:4444`: a serial port that a server
+  on the network shares over TCP.

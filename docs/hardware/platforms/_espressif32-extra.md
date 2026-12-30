@@ -237,9 +237,9 @@ See full example with embedding Amazon AWS certificates:
 
 ### Uploading files to file system {#uploading-files-to-file-system}
 
-1. Create new project using [PlatformIO IDE](../../get-started/platformio-ide.md) or initialize project using [PlatformIO Core (CLI)](../../get-started/platformio-core.md) and [pio project init](../../reference/cli/pio-project/init.md) (if you have not initialized it yet)
+1. Create new project using [PlatformIO IDE](../../ide/index.md) or initialize project using [PlatformIO Core (CLI)](../../core/index.md) and [pio project init](../../reference/cli/pio-project/init.md) (if you have not initialized it yet)
 2. Create `data` folder (it should be on the same level as `src` folder) and put files here. Also, you can specify own location for [data_dir](../../reference/platformio-ini/platformio/data-dir.md)
-3. Run "Upload File System image" task in [PlatformIO IDE](../../get-started/platformio-ide.md) or use [PlatformIO Core (CLI)](../../get-started/platformio-core.md) and [`pio run --target`](../../reference/cli/pio-run.md#cmdoption-pio-run-t) command with `uploadfs` target.
+3. Run "Upload File System image" task in [PlatformIO IDE](../../ide/index.md) or use [PlatformIO Core (CLI)](../../core/index.md) and [`pio run --target`](../../reference/cli/pio-run.md#cmdoption-pio-run-t) command with `uploadfs` target.
 
 The `SPIFFS` file system is used by default in order to keep legacy project compatible. To choose `LittleFS` or `FFat` as the file system, it should be explicitly specified using `board_build.filesystem` option in [`platformio.ini`](../../reference/platformio-ini/index.md), for example:
 
@@ -270,7 +270,7 @@ Read the theory behind the OTA updates in the [Over The Air Updates (OTA)](https
 
 :::
 
-1. Create a new project using [PlatformIO Home](../../get-started/platformio-home.md) or initialize a project via [PlatformIO Core (CLI)](../../get-started/platformio-core.md) and [pio project init](../../reference/cli/pio-project/init.md) (if you have not initialized it yet)
+1. Create a new project using [PlatformIO Home](../../ide/platformio-home.md) or initialize a project via [PlatformIO Core (CLI)](../../core/index.md) and [pio project init](../../reference/cli/pio-project/init.md) (if you have not initialized it yet)
 2. Copy the [basicOTA](https://github.com/espressif/arduino-esp32/tree/master/libraries/ArduinoOTA/examples/BasicOTA) example for Arduino or [Simple OTA](https://github.com/espressif/esp-idf/tree/master/examples/system/ota/simple_ota_example) example for ESP-IDF to [src_dir](../../reference/platformio-ini/platformio/src-dir.md) and configure your WiFi credentials (SSID and password).
 3. Compile the project to ensure there are no syntax errors in the code.
 
@@ -371,9 +371,9 @@ For windows users. To manage OTA check the ESP wifi network profile isn't checke
 
 ### Using Arduino framework with staging version {#using-arduino-framework-with-staging-version}
 
-PlatformIO will install the latest Arduino Core for ESP32 from [https://github.com/espressif/arduino-esp32](https://github.com/espressif/arduino-esp32). The [Git](https://git-scm.com) should be installed in a system. To update Arduino Core to the latest revision, please open [PlatformIO IDE](../../get-started/platformio-ide.md) and navigate to `PlatformIO Home > Platforms > Updates`.
+PlatformIO will install the latest Arduino Core for ESP32 from [https://github.com/espressif/arduino-esp32](https://github.com/espressif/arduino-esp32). The [Git](https://git-scm.com) should be installed in a system. To update Arduino Core to the latest revision, please open [PlatformIO IDE](../../ide/index.md) and navigate to `PlatformIO Home > Platforms > Updates`.
 
-1. Install [PlatformIO IDE](../../get-started/platformio-ide.md)
+1. Install [PlatformIO IDE](../../ide/index.md)
 
 2. Initialize a new project, open [`platformio.ini`](../../reference/platformio-ini/index.md) and specify the link to the framework repository in [platform_packages](../../reference/platformio-ini/env/platform-packages.md) section. For example,
 

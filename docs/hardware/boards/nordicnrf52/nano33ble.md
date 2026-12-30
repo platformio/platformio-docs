@@ -1,6 +1,6 @@
 ---
 title: "Arduino Nano 33 BLE"
-custom_edit_url: "https://github.com/platformio/platformio-docs/blob/develop/scripts/docspregen.py"
+custom_edit_url: "https://github.com/platformio/platformio-docs/tree/develop/scripts/docspregen"
 description: "Arduino Nano 33 BLE (NRF52840, 64MHz, 960KB flash, 256KB RAM): PlatformIO board ID, configuration, uploading and debugging."
 displayed_sidebar: "hardware"
 ---
@@ -17,7 +17,7 @@ Platform [Nordic nRF52](../../platforms/nordicnrf52.mdx): The nRF52 Series are b
 | **Frequency** | 64MHz |
 | **Flash** | 960KB |
 | **RAM** | 256KB |
-| **Vendor** | [Arduino](https://store.arduino.cc/arduino-nano-33-ble?utm_source=platformio.org&utm_medium=docs) |
+| **Vendor** | [Arduino](https://store.arduino.cc/arduino-nano-33-ble?utm_source=docs.piolabs.com&utm_medium=docs) |
 
 ## Configuration
 
@@ -68,7 +68,7 @@ upload_protocol = sam-ba
 
 ## Debugging
 
-The Arduino Nano 33 BLE has no on-board debug probe: [Debugging](../../../guides/debugging/index.md) needs one of the external probes below.
+The Arduino Nano 33 BLE has no on-board debug probe: [Debugging](../../../debugging/index.md) needs one of the external probes below.
 
 Select the probe with the [debug_tool](../../../reference/platformio-ini/env/debug-tool.md) option in [platformio.ini](../../../reference/platformio-ini/index.md). If you do not set it, the probe marked as default is used.
 
@@ -80,9 +80,9 @@ Most debug probes need a driver or udev rules. See the probe's page for instruct
 
 | Compatible probes | On-board | Default |
 |---|---|---|
-| [Black magic probe](../../debug-probes/blackmagic.md) |  | Yes |
-| [CMSIS-DAP](../../debug-probes/cmsis-dap.md) |  |  |
-| [J-LINK](../../debug-probes/jlink.md) |  |  |
+| [Black magic probe](../../../debugging/probes/blackmagic.md) |  | Yes |
+| [CMSIS-DAP](../../../debugging/probes/cmsis-dap.md) |  |  |
+| [J-LINK](../../../debugging/probes/jlink.md) |  |  |
 
 ## Frameworks
 

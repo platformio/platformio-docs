@@ -1,0 +1,36 @@
+/* Looks like the theme switch (components/ColorModeSwitch) */
+.pill {
+  display: inline-flex;
+  flex-shrink: 0;
+  gap: 2px;
+  padding: 3px;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 999px;
+}
+
+.link {
+  padding: 0.125rem 0.5rem;
+  border-radius: 999px;
+  color: var(--ifm-navbar-link-color);
+  font-size: 0.6875rem;
+  line-height: 1.35;
+}
+
+.link:hover {
+  color: var(--ifm-navbar-link-hover-color);
+  text-decoration: none;
+}
+
+.active,
+.active:hover {
+  background: var(--ifm-color-emphasis-200);
+  color: var(--ifm-font-color-base);
+}
+
+[data-theme='dark'] .pill {
+  border-color: rgb(255 255 255 / 20%);
+}
+
+.mobileItem {
+  padding: 0.5rem var(--ifm-menu-link-padding-horizontal);
+}

@@ -1,6 +1,6 @@
 ---
 title: "Pinoccio Scout"
-custom_edit_url: "https://github.com/platformio/platformio-docs/blob/develop/scripts/docspregen.py"
+custom_edit_url: "https://github.com/platformio/platformio-docs/tree/develop/scripts/docspregen"
 description: "Pinoccio Scout (ATMEGA256RFR2, 16MHz, 248KB flash, 32KB RAM): PlatformIO board ID, configuration, uploading and debugging."
 displayed_sidebar: "hardware"
 ---
@@ -17,7 +17,7 @@ Platform [Atmel AVR](../../platforms/atmelavr.mdx): Atmel AVR 8-bit MCUs deliver
 | **Frequency** | 16MHz |
 | **Flash** | 248KB |
 | **RAM** | 32KB |
-| **Vendor** | [Pinoccio](https://www.crowdsupply.com/pinoccio/mesh-sensor-network?utm_source=platformio.org&utm_medium=docs) |
+| **Vendor** | [Pinoccio](https://www.crowdsupply.com/pinoccio/mesh-sensor-network?utm_source=docs.piolabs.com&utm_medium=docs) |
 
 ## Configuration
 
@@ -45,7 +45,7 @@ board_build.f_cpu = 16000000L
 
 ## Debugging
 
-[Debugging](../../../guides/debugging/index.md) does not support the Pinoccio Scout yet.
+[Debugging](../../../debugging/index.md) does not support the Pinoccio Scout yet.
 
 ## Frameworks
 
