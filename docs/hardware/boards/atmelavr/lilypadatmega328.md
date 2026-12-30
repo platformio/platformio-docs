@@ -1,6 +1,6 @@
 ---
 title: "Arduino LilyPad ATmega328"
-custom_edit_url: "https://github.com/platformio/platformio-docs/blob/develop/scripts/docspregen.py"
+custom_edit_url: "https://github.com/platformio/platformio-docs/tree/develop/scripts/docspregen"
 description: "Arduino LilyPad ATmega328 (ATMEGA328P, 8MHz, 30KB flash, 2KB RAM): PlatformIO board ID, configuration, uploading and debugging."
 displayed_sidebar: "hardware"
 ---
@@ -17,7 +17,7 @@ Platform [Atmel AVR](../../platforms/atmelavr.mdx): Atmel AVR 8-bit MCUs deliver
 | **Frequency** | 8MHz |
 | **Flash** | 30KB |
 | **RAM** | 2KB |
-| **Vendor** | [Arduino](http://arduino.cc/en/Main/ArduinoBoardLilyPad?utm_source=platformio.org&utm_medium=docs) |
+| **Vendor** | [Arduino](http://arduino.cc/en/Main/ArduinoBoardLilyPad?utm_source=docs.piolabs.com&utm_medium=docs) |
 
 ## Configuration
 
@@ -45,7 +45,7 @@ board_build.f_cpu = 8000000L
 
 ## Debugging
 
-The Arduino LilyPad ATmega328 has no on-board debug probe: [Debugging](../../../guides/debugging/index.md) needs one of the external probes below.
+The Arduino LilyPad ATmega328 has no on-board debug probe: [Debugging](../../../debugging/index.md) needs one of the external probes below.
 
 Select the probe with the [debug_tool](../../../reference/platformio-ini/env/debug-tool.md) option in [platformio.ini](../../../reference/platformio-ini/index.md). If you do not set it, the probe marked as default is used.
 
@@ -57,8 +57,8 @@ Most debug probes need a driver or udev rules. See the probe's page for instruct
 
 | Compatible probes | On-board | Default |
 |---|---|---|
-| [avr-stub](../../debug-probes/avr-stub.md) |  | Yes |
-| [simavr](../../debug-probes/simavr.md) |  |  |
+| [avr-stub](../../../debugging/probes/avr-stub.md) |  | Yes |
+| [simavr](../../../debugging/probes/simavr.md) |  |  |
 
 ## Frameworks
 

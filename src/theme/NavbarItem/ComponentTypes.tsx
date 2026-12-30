@@ -1,7 +1,9 @@
 import ComponentTypes from '@theme-original/NavbarItem/ComponentTypes';
-import DocsChannelDropdown from '@site/src/components/DocsChannelDropdown';
+import ColorModeSwitch from '@site/src/components/ColorModeSwitch';
+import {MobileDocsChannelSwitch} from '@site/src/components/DocsChannelSwitch';
 
 export default {
   ...ComponentTypes,
-  'custom-docsChannelDropdown': DocsChannelDropdown,
+  'custom-colorModeSwitch': ColorModeSwitch,
+  'custom-docsChannelSwitch': MobileDocsChannelSwitch,
 };

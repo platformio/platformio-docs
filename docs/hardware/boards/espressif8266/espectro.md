@@ -1,6 +1,6 @@
 ---
 title: "ESPectro Core"
-custom_edit_url: "https://github.com/platformio/platformio-docs/blob/develop/scripts/docspregen.py"
+custom_edit_url: "https://github.com/platformio/platformio-docs/tree/develop/scripts/docspregen"
 description: "ESPectro Core (ESP8266, 80MHz, 4MB flash, 80KB RAM): PlatformIO board ID, configuration, uploading and debugging."
 displayed_sidebar: "hardware"
 ---
@@ -17,7 +17,7 @@ Platform [Espressif 8266](../../platforms/espressif8266.mdx): ESP8266 is a cost-
 | **Frequency** | 80MHz |
 | **Flash** | 4MB |
 | **RAM** | 80KB |
-| **Vendor** | [DycodeX](https://shop.makestro.com/en/product/espectro-core/?utm_source=platformio.org&utm_medium=docs) |
+| **Vendor** | [DycodeX](https://shop.makestro.com/en/product/espectro-core/?utm_source=docs.piolabs.com&utm_medium=docs) |
 
 ## Configuration
 
@@ -64,7 +64,7 @@ upload_protocol = esptool
 
 ## Debugging
 
-[Debugging](../../../guides/debugging/index.md) does not support the ESPectro Core yet.
+[Debugging](../../../debugging/index.md) does not support the ESPectro Core yet.
 
 ## Frameworks
 

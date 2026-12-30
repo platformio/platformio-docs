@@ -1,6 +1,6 @@
 ---
 title: "RGB Station"
-custom_edit_url: "https://github.com/platformio/platformio-docs/blob/develop/scripts/docspregen.py"
+custom_edit_url: "https://github.com/platformio/platformio-docs/tree/develop/scripts/docspregen"
 description: "RGB Station (32MX270F256D, 48MHz, 240KB flash, 62KB RAM): PlatformIO board ID, configuration, uploading and debugging."
 displayed_sidebar: "hardware"
 ---
@@ -17,7 +17,7 @@ Platform [Microchip PIC32](../../platforms/microchippic32.md): Microchip's 32-bi
 | **Frequency** | 48MHz |
 | **Flash** | 240KB |
 | **RAM** | 62KB |
-| **Vendor** | [ChipKIT](https://github.com/chipKIT32/RGB_Station?utm_source=platformio.org&utm_medium=docs) |
+| **Vendor** | [ChipKIT](https://github.com/chipKIT32/RGB_Station?utm_source=docs.piolabs.com&utm_medium=docs) |
 
 ## Configuration
 
@@ -45,7 +45,7 @@ board_build.f_cpu = 48000000L
 
 ## Debugging
 
-[Debugging](../../../guides/debugging/index.md) does not support the RGB Station yet.
+[Debugging](../../../debugging/index.md) does not support the RGB Station yet.
 
 ## Frameworks
 

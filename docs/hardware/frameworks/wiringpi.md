@@ -1,6 +1,6 @@
 ---
 title: "WiringPi"
-custom_edit_url: "https://github.com/platformio/platformio-docs/blob/develop/scripts/docspregen.py"
+custom_edit_url: "https://github.com/platformio/platformio-docs/tree/develop/scripts/docspregen"
 description: "The WiringPi framework in PlatformIO: configuration, platforms, debugging and boards."
 ---
 
@@ -18,7 +18,7 @@ WiringPi is a PIN based GPIO access library written in C for the BCM2835, BCM283
 
 ## Examples
 
-- [WiringPi for Linux ARM](https://github.com/platformio/platform-linux_arm/tree/master/examples?utm_source=platformio.org&utm_medium=docs)
+- [WiringPi for Linux ARM](https://github.com/platformio/platform-linux_arm/tree/master/examples?utm_source=docs.piolabs.com&utm_medium=docs)
 
 ## Boards
 

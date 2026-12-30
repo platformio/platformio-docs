@@ -1,6 +1,6 @@
 ---
 title: "Generic ML51XB9AE"
-custom_edit_url: "https://github.com/platformio/platformio-docs/blob/develop/scripts/docspregen.py"
+custom_edit_url: "https://github.com/platformio/platformio-docs/tree/develop/scripts/docspregen"
 description: "Generic ML51XB9AE (ML51XB9AE, 24MHz, 16KB flash, 1.25KB RAM): PlatformIO board ID, configuration, uploading and debugging."
 displayed_sidebar: "hardware"
 ---
@@ -17,7 +17,7 @@ Platform [Intel MCS-51 (8051)](../../platforms/intel-mcs51.md): The Intel MCS-51
 | **Frequency** | 24MHz |
 | **Flash** | 16KB |
 | **RAM** | 1.25KB |
-| **Vendor** | [Nuvoton](https://www.nuvoton.com/products/microcontrollers/8bit-8051-mcus/low-power-ml51-series/?utm_source=platformio.org&utm_medium=docs) |
+| **Vendor** | [Nuvoton](https://www.nuvoton.com/products/microcontrollers/8bit-8051-mcus/low-power-ml51-series/?utm_source=docs.piolabs.com&utm_medium=docs) |
 
 ## Configuration
 
@@ -45,4 +45,4 @@ board_build.f_cpu = 24000000L
 
 ## Debugging
 
-[Debugging](../../../guides/debugging/index.md) does not support the Generic ML51XB9AE yet.
+[Debugging](../../../debugging/index.md) does not support the Generic ML51XB9AE yet.

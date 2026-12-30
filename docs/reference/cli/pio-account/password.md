@@ -4,7 +4,14 @@ description: Set or change the password of your PlatformIO Account.
 
 # pio account password
 
-Set or change the password of your [PlatformIO Account](../../../get-started/platformio-account.md).
+:::info
+
+Changed in PlatformIO Core 7.0.0: you set the password in a web browser. The
+`--old-password` and `--new-password` options were removed.
+
+:::
+
+Set or change the password of your [PlatformIO Account](../../../account/index.md).
 
 ## Usage {#usage}
 
@@ -26,9 +33,6 @@ If you open the page on another machine, the change still takes effect, but
 the command can't hear back from the browser.
 
 This command needs a web browser, so it refuses to run in
-[CI](../../../guides/ci/index.md). There, set the
+[CI](../../../ci/index.md). There, set the
 [`PLATFORMIO_AUTH_TOKEN`](../../environment-variables.md#envvar-PLATFORMIO_AUTH_TOKEN)
 environment variable instead.
-
-Earlier versions of PlatformIO Core had `--old-password` and `--new-password`
-options. They were removed in 6.3.0.

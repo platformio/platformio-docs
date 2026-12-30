@@ -1,5 +1,5 @@
 ---
-description: "Extend main configuration with the extra configuration files (platformio.ini option extra_configs)."
+description: "Extra configuration files that PlatformIO reads after platformio.ini (platformio.ini option extra_configs)."
 ---
 
 # `extra_configs`

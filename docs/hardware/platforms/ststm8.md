@@ -1,38 +1,38 @@
 ---
 title: "ST STM8"
-custom_edit_url: "https://github.com/platformio/platformio-docs/blob/develop/scripts/docspregen.py"
+custom_edit_url: "https://github.com/platformio/platformio-docs/tree/develop/scripts/docspregen"
 description: "The ST STM8 development platform for PlatformIO: configuration, frameworks, packages, debugging and boards."
 ---
 
 # ST STM8
 
-**Registry:** [https://registry.platformio.org/platforms/platformio/ststm8](https://registry.platformio.org/platforms/platformio/ststm8)  
+**Registry:** [https://registry.piolabs.com/platforms/platformio/ststm8](https://registry.piolabs.com/platforms/platformio/ststm8)  
 **Configuration:** [platform](../../reference/platformio-ini/env/platform.md) = `platformio/ststm8`
 
 The STM8 is an 8-bit microcontroller family by STMicroelectronics an extended variant of the ST7 microcontroller architecture. STM8 microcontrollers are particularly low cost for a full-featured 8-bit microcontroller.
 
-Vendor website: [www.st.com](https://www.st.com/en/microcontrollers/stm8-8-bit-mcus.html?utm_source=platformio.org&utm_medium=docs).
+Vendor website: [www.st.com](https://www.st.com/en/microcontrollers/stm8-8-bit-mcus.html?utm_source=docs.piolabs.com&utm_medium=docs).
 
 ## Examples
 
-Example projects from the [ST STM8 platform repository](https://github.com/platformio/platform-ststm8/tree/master/examples?utm_source=platformio.org&utm_medium=docs):
+Example projects from the [ST STM8 platform repository](https://github.com/platformio/platform-ststm8/tree/master/examples?utm_source=docs.piolabs.com&utm_medium=docs):
 
-- [spl-uart-loopback](https://github.com/platformio/platform-ststm8/tree/master/examples/spl-uart-loopback?utm_source=platformio.org&utm_medium=docs)
-- [spl-blink](https://github.com/platformio/platform-ststm8/tree/master/examples/spl-blink?utm_source=platformio.org&utm_medium=docs)
-- [arduino-fade-all-pins](https://github.com/platformio/platform-ststm8/tree/master/examples/arduino-fade-all-pins?utm_source=platformio.org&utm_medium=docs)
-- [native-blink](https://github.com/platformio/platform-ststm8/tree/master/examples/native-blink?utm_source=platformio.org&utm_medium=docs)
-- [spl-uart-simple-printf](https://github.com/platformio/platform-ststm8/tree/master/examples/spl-uart-simple-printf?utm_source=platformio.org&utm_medium=docs)
-- [spl-flash](https://github.com/platformio/platform-ststm8/tree/master/examples/spl-flash?utm_source=platformio.org&utm_medium=docs)
-- [arduino-internal-lib](https://github.com/platformio/platform-ststm8/tree/master/examples/arduino-internal-lib?utm_source=platformio.org&utm_medium=docs)
-- [arduino-ping-hc04](https://github.com/platformio/platform-ststm8/tree/master/examples/arduino-ping-hc04?utm_source=platformio.org&utm_medium=docs)
+- [spl-uart-loopback](https://github.com/platformio/platform-ststm8/tree/master/examples/spl-uart-loopback?utm_source=docs.piolabs.com&utm_medium=docs)
+- [spl-blink](https://github.com/platformio/platform-ststm8/tree/master/examples/spl-blink?utm_source=docs.piolabs.com&utm_medium=docs)
+- [arduino-fade-all-pins](https://github.com/platformio/platform-ststm8/tree/master/examples/arduino-fade-all-pins?utm_source=docs.piolabs.com&utm_medium=docs)
+- [native-blink](https://github.com/platformio/platform-ststm8/tree/master/examples/native-blink?utm_source=docs.piolabs.com&utm_medium=docs)
+- [spl-uart-simple-printf](https://github.com/platformio/platform-ststm8/tree/master/examples/spl-uart-simple-printf?utm_source=docs.piolabs.com&utm_medium=docs)
+- [spl-flash](https://github.com/platformio/platform-ststm8/tree/master/examples/spl-flash?utm_source=docs.piolabs.com&utm_medium=docs)
+- [arduino-internal-lib](https://github.com/platformio/platform-ststm8/tree/master/examples/arduino-internal-lib?utm_source=docs.piolabs.com&utm_medium=docs)
+- [arduino-ping-hc04](https://github.com/platformio/platform-ststm8/tree/master/examples/arduino-ping-hc04?utm_source=docs.piolabs.com&utm_medium=docs)
 
 ## Debugging
 
-[Debugging](../../guides/debugging/index.md) works with the boards below without extra configuration.
+[Debugging](../../debugging/index.md) works with the boards below without extra configuration.
 
 ### Debug probes
 
-Select a [debug probe](../../guides/debugging/index.md#debugging-tools) with the [debug_tool](../../reference/platformio-ini/env/debug-tool.md) option in [platformio.ini](../../reference/platformio-ini/index.md). Each board's page lists its compatible probes.
+Select a [debug probe](../../debugging/probes/index.md) with the [debug_tool](../../reference/platformio-ini/env/debug-tool.md) option in [platformio.ini](../../reference/platformio-ini/index.md). Each board's page lists its compatible probes.
 
 :::warning
 
@@ -52,7 +52,7 @@ These boards are ready for debugging; no external probe is needed.
 
 #### Boards that need an external debug probe
 
-These boards support [Debugging](../../guides/debugging/index.md) with an external debug probe. See each board's page for the compatible probes.
+These boards support [Debugging](../../debugging/index.md) with an external debug probe. See each board's page for the compatible probes.
 
 | Name | MCU | Frequency | Flash | RAM |
 |---|---|---|---|---|
@@ -93,19 +93,19 @@ board = ...
 
 | Name | Description |
 |---|---|
-| [framework-arduinoststm8](https://registry.platformio.org/tools/platformio/framework-arduinoststm8) | An Arduino-like programming API for the STM8 microcontrollers |
-| [framework-ststm8spl](https://registry.platformio.org/tools/platformio/framework-ststm8spl) | Standard peripheral library for ST STM8S/A microcontrollers |
-| [tool-openocd](https://registry.platformio.org/tools/platformio/tool-openocd) | Open On-Chip Debugger. Free and Open On-Chip Debugging, In-System Programming and Boundary-Scan Testing |
-| [tool-stm8binutils](https://registry.platformio.org/tools/platformio/tool-stm8binutils) | STM8 toolchain with GDB debugger |
-| [tool-stm8flash](https://registry.platformio.org/tools/platformio/tool-stm8flash) | stm8flash is an application for programing stm8 devices with SWIM/stlinkv(1,2). |
-| [tool-stm8gal](https://registry.platformio.org/tools/platformio/tool-stm8gal) | stm8gal is an application for programming or reading out STM8 memory using the built-in ROM bootloader (BSL) via UART or SPI interface |
-| [toolchain-sdcc](https://registry.platformio.org/tools/platformio/toolchain-sdcc) | Small Device C compiler suite |
+| [framework-arduinoststm8](https://registry.piolabs.com/tools/platformio/framework-arduinoststm8) | An Arduino-like programming API for the STM8 microcontrollers |
+| [framework-ststm8spl](https://registry.piolabs.com/tools/platformio/framework-ststm8spl) | Standard peripheral library for ST STM8S/A microcontrollers |
+| [tool-openocd](https://registry.piolabs.com/tools/platformio/tool-openocd) | Open On-Chip Debugger. Free and Open On-Chip Debugging, In-System Programming and Boundary-Scan Testing |
+| [tool-stm8binutils](https://registry.piolabs.com/tools/platformio/tool-stm8binutils) | STM8 toolchain with GDB debugger |
+| [tool-stm8flash](https://registry.piolabs.com/tools/platformio/tool-stm8flash) | stm8flash is an application for programing stm8 devices with SWIM/stlinkv(1,2). |
+| [tool-stm8gal](https://registry.piolabs.com/tools/platformio/tool-stm8gal) | stm8gal is an application for programming or reading out STM8 memory using the built-in ROM bootloader (BSL) via UART or SPI interface |
+| [toolchain-sdcc](https://registry.piolabs.com/tools/platformio/toolchain-sdcc) | Small Device C compiler suite |
 
 :::warning
 
 **Linux:**
 
-- Install the [udev rules](../../get-started/install/udev-rules.md).
+- Install the [udev rules](../../core/install/udev-rules.md).
 - On a Raspberry Pi, [enable the serial port](https://hallard.me/enable-serial-port-on-raspberry-pi/).
 
 **Windows:**

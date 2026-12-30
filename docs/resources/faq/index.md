@@ -29,12 +29,12 @@ PlatformIO recreates it as needed; do not commit it to version control.
 <a id="platformio-udev-rules"></a>
 
 **Linux cannot access my board.** Install the
-[udev rules](../../get-started/install/udev-rules.md).
+[udev rules](../../core/install/udev-rules.md).
 
 <a id="multiple-platformio-cores-in-a-system"></a>
 
 **I have several PlatformIO Core installations.** See
-[More than one PlatformIO Core is installed](../../get-started/install/troubleshooting.md#multiple-pio-cores-issue).
+[More than one PlatformIO Core is installed](../../core/install/troubleshooting.md#multiple-pio-cores-issue).
 
 ## Topics {#topics}
 

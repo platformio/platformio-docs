@@ -59,7 +59,7 @@ lib_deps_builtin =
   SPI
   Wire
 lib_deps_external =
-  bblanchon/ArduinoJson@>5.6.0
+  bblanchon/ArduinoJson @ ^7.4.3
 
 [env:uno]
 platform = atmelavr
@@ -84,31 +84,66 @@ board = esp32dev
 build_flags =
   ${env.build_flags}
   -Wall
-  -DWIFI_SSID=${sysenv.WIFI_SSID}
-  -DWIFI_PASS=${sysenv.WIFI_PASS}
 lib_deps =
   ${extra.lib_deps_builtin}
   ${extra.lib_deps_external}
-  knolleary/PubSubClient @ ~2.6
-  paulstoffregen/OneWire @ ^2.3.5
-
-; Keep sensitive data in environment variables
-;
-; Unix
-; export WIFI_SSID='\"my\ ssid\ name\"'
-; export WIFI_PASS='\"my\ password\"'
-;
-; Windows
-; set WIFI_SSID='"my ssid name"'
-; set WIFI_PASS='"my password"'
+  knolleary/PubSubClient @ ^2.8
+  paulstoffregen/OneWire @ ^2.3.8
 ```
+
+## Keep secrets out of `platformio.ini` {#keep-secrets-out}
+
+Read passwords, keys and other values that must not go into Git from system
+environment variables with `${sysenv.NAME}`. To pass one to your code as a C
+string, quote the whole flag in single quotes and the value in double quotes;
+PlatformIO escapes the double quotes for the compiler:
+
+```ini
+[env:esp32dev]
+platform = platformio/espressif32
+board = esp32dev
+framework = arduino
+build_flags =
+  '-D WIFI_SSID="${sysenv.WIFI_SSID}"'
+  '-D WIFI_PASS="${sysenv.WIFI_PASS}"'
+```
+
+```cpp
+WiFi.begin(WIFI_SSID, WIFI_PASS);
+```
+
+Set the variables in the shell that runs PlatformIO, as plain values: no extra
+quotes or escaping, also for values with spaces.
+
+```bash
+# macOS and Linux
+export WIFI_SSID='my ssid name'
+export WIFI_PASS='my password'
+```
+
+```bat
+:: Windows, Command Prompt: everything after "=" is the value, quotes included
+set WIFI_SSID=my ssid name
+set WIFI_PASS=my password
+```
+
+```powershell
+# Windows, PowerShell
+$env:WIFI_SSID = 'my ssid name'
+$env:WIFI_PASS = 'my password'
+```
+
+An unset variable gives an empty string, so the firmware builds without the
+value. For values that each developer sets once, a
+[local configuration file](./platformio/extra-configs.md) that stays out of Git
+is an alternative to environment variables.
 
 :::warning
 
-Be careful with special characters in system environment variables on Unix systems, especially when they are used as the value for preprocessor directives. Symbols like `$`, `&`, `~`, etc must be explicitly escaped, for example:
-
-```bash
-export WIFI_PASS='\"my\~p\&a\\\$\$\$\$word\"'
-```
+A value with a quote (`"` or `'`) breaks the build, and a dollar sign (`$`)
+or a backslash (`\`) silently changes it: `a$b` reaches the firmware as `a`.
+Keep such secrets out of `build_flags`: read them in an
+[extra script](../../core/scripting/index.md) and write them to a generated
+header instead.
 
 :::

@@ -1,38 +1,38 @@
 ---
 title: "Renesas RA"
-custom_edit_url: "https://github.com/platformio/platformio-docs/blob/develop/scripts/docspregen.py"
+custom_edit_url: "https://github.com/platformio/platformio-docs/tree/develop/scripts/docspregen"
 description: "The Renesas RA development platform for PlatformIO: configuration, frameworks, packages, debugging and boards."
 ---
 
 # Renesas RA
 
-**Registry:** [https://registry.platformio.org/platforms/platformio/renesas-ra](https://registry.platformio.org/platforms/platformio/renesas-ra)  
+**Registry:** [https://registry.piolabs.com/platforms/platformio/renesas-ra](https://registry.piolabs.com/platforms/platformio/renesas-ra)  
 **Configuration:** [platform](../../reference/platformio-ini/env/platform.md) = `platformio/renesas-ra`
 
 Renesas Advanced (RA) 32-bit microcontrollers with the Arm Cortex-M33, -M23 and -M4 processor cores deliver key advantages compared to competitive Arm Cortex-M MCUs by providing stronger embedded security, superior CoreMark performance and ultra-low power operation.
 
-Vendor website: [www.renesas.com](https://www.renesas.com/us/en/products/microcontrollers-microprocessors/ra-cortex-m-mcus?utm_source=platformio.org&utm_medium=docs).
+Vendor website: [www.renesas.com](https://www.renesas.com/us/en/products/microcontrollers-microprocessors/ra-cortex-m-mcus?utm_source=docs.piolabs.com&utm_medium=docs).
 
 ## Examples
 
-Example projects from the [Renesas RA platform repository](https://github.com/platformio/platform-renesas-ra/tree/master/examples?utm_source=platformio.org&utm_medium=docs):
+Example projects from the [Renesas RA platform repository](https://github.com/platformio/platform-renesas-ra/tree/master/examples?utm_source=docs.piolabs.com&utm_medium=docs):
 
-- [arduino-uno-r4-led-animation](https://github.com/platformio/platform-renesas-ra/tree/master/examples/arduino-uno-r4-led-animation?utm_source=platformio.org&utm_medium=docs)
-- [fsp-button-isr](https://github.com/platformio/platform-renesas-ra/tree/master/examples/fsp-button-isr?utm_source=platformio.org&utm_medium=docs)
-- [cmsis-blink](https://github.com/platformio/platform-renesas-ra/tree/master/examples/cmsis-blink?utm_source=platformio.org&utm_medium=docs)
-- [arduino-blink](https://github.com/platformio/platform-renesas-ra/tree/master/examples/arduino-blink?utm_source=platformio.org&utm_medium=docs)
-- [arduino-internal-libs](https://github.com/platformio/platform-renesas-ra/tree/master/examples/arduino-internal-libs?utm_source=platformio.org&utm_medium=docs)
-- [fsp-blink](https://github.com/platformio/platform-renesas-ra/tree/master/examples/fsp-blink?utm_source=platformio.org&utm_medium=docs)
-- [arduino-iot-cloud-basic](https://github.com/platformio/platform-renesas-ra/tree/master/examples/arduino-iot-cloud-basic?utm_source=platformio.org&utm_medium=docs)
-- [arduino-wifiscan](https://github.com/platformio/platform-renesas-ra/tree/master/examples/arduino-wifiscan?utm_source=platformio.org&utm_medium=docs)
+- [arduino-uno-r4-led-animation](https://github.com/platformio/platform-renesas-ra/tree/master/examples/arduino-uno-r4-led-animation?utm_source=docs.piolabs.com&utm_medium=docs)
+- [fsp-button-isr](https://github.com/platformio/platform-renesas-ra/tree/master/examples/fsp-button-isr?utm_source=docs.piolabs.com&utm_medium=docs)
+- [cmsis-blink](https://github.com/platformio/platform-renesas-ra/tree/master/examples/cmsis-blink?utm_source=docs.piolabs.com&utm_medium=docs)
+- [arduino-blink](https://github.com/platformio/platform-renesas-ra/tree/master/examples/arduino-blink?utm_source=docs.piolabs.com&utm_medium=docs)
+- [arduino-internal-libs](https://github.com/platformio/platform-renesas-ra/tree/master/examples/arduino-internal-libs?utm_source=docs.piolabs.com&utm_medium=docs)
+- [fsp-blink](https://github.com/platformio/platform-renesas-ra/tree/master/examples/fsp-blink?utm_source=docs.piolabs.com&utm_medium=docs)
+- [arduino-iot-cloud-basic](https://github.com/platformio/platform-renesas-ra/tree/master/examples/arduino-iot-cloud-basic?utm_source=docs.piolabs.com&utm_medium=docs)
+- [arduino-wifiscan](https://github.com/platformio/platform-renesas-ra/tree/master/examples/arduino-wifiscan?utm_source=docs.piolabs.com&utm_medium=docs)
 
 ## Debugging
 
-[Debugging](../../guides/debugging/index.md) works with the boards below without extra configuration.
+[Debugging](../../debugging/index.md) works with the boards below without extra configuration.
 
 ### Debug probes
 
-Select a [debug probe](../../guides/debugging/index.md#debugging-tools) with the [debug_tool](../../reference/platformio-ini/env/debug-tool.md) option in [platformio.ini](../../reference/platformio-ini/index.md). Each board's page lists its compatible probes.
+Select a [debug probe](../../debugging/probes/index.md) with the [debug_tool](../../reference/platformio-ini/env/debug-tool.md) option in [platformio.ini](../../reference/platformio-ini/index.md). Each board's page lists its compatible probes.
 
 :::warning
 
@@ -50,7 +50,7 @@ These boards are ready for debugging; no external probe is needed.
 
 #### Boards that need an external debug probe
 
-These boards support [Debugging](../../guides/debugging/index.md) with an external debug probe. See each board's page for the compatible probes.
+These boards support [Debugging](../../debugging/index.md) with an external debug probe. See each board's page for the compatible probes.
 
 | Name | MCU | Frequency | Flash | RAM |
 |---|---|---|---|---|
@@ -89,21 +89,21 @@ board = ...
 
 | Name | Description |
 |---|---|
-| [framework-arduinorenesas-portenta](https://registry.platformio.org/tools/platformio/framework-arduinorenesas-portenta) | Arduino Wiring-based Framework for Renesas MCUs (Portenta core) |
-| [framework-arduinorenesas-uno](https://registry.platformio.org/tools/platformio/framework-arduinorenesas-uno) | Arduino Wiring-based Framework for Renesas MCUs (UNOR4 core) |
-| [framework-cmsis-renesas](https://registry.platformio.org/tools/platformio/framework-cmsis-renesas) | Renesas FSP CMSIS module for Renesas RA MCU family |
-| [framework-renesas-fsp](https://registry.platformio.org/tools/platformio/framework-renesas-fsp) | The Renesas Flexible Software Package (FSP) is an enhanced software package designed to provide easy-to-use, scalable, high-quality software for embedded system designs using Renesas RA family of Arm Microcontrollers. |
-| [tool-bossac](https://registry.platformio.org/tools/platformio/tool-bossac) | Basic Open Source SAM-BA Application (BOSSA) |
-| [tool-dfuutil-arduino](https://registry.platformio.org/tools/platformio/tool-dfuutil-arduino) | Device Firmware Upgrade Utilities |
-| [tool-jlink](https://registry.platformio.org/tools/platformio/tool-jlink) | Software and Documentation Pack for SEGGER J-Link debug probes |
-| [tool-openocd](https://registry.platformio.org/tools/platformio/tool-openocd) | Open On-Chip Debugger. Free and Open On-Chip Debugging, In-System Programming and Boundary-Scan Testing |
-| [toolchain-gccarmnoneeabi](https://registry.platformio.org/tools/platformio/toolchain-gccarmnoneeabi) | GNU toolchain for Arm Cortex-M and Cortex-R processors |
+| [framework-arduinorenesas-portenta](https://registry.piolabs.com/tools/platformio/framework-arduinorenesas-portenta) | Arduino Wiring-based Framework for Renesas MCUs (Portenta core) |
+| [framework-arduinorenesas-uno](https://registry.piolabs.com/tools/platformio/framework-arduinorenesas-uno) | Arduino Wiring-based Framework for Renesas MCUs (UNOR4 core) |
+| [framework-cmsis-renesas](https://registry.piolabs.com/tools/platformio/framework-cmsis-renesas) | Renesas FSP CMSIS module for Renesas RA MCU family |
+| [framework-renesas-fsp](https://registry.piolabs.com/tools/platformio/framework-renesas-fsp) | The Renesas Flexible Software Package (FSP) is an enhanced software package designed to provide easy-to-use, scalable, high-quality software for embedded system designs using Renesas RA family of Arm Microcontrollers. |
+| [tool-bossac](https://registry.piolabs.com/tools/platformio/tool-bossac) | Basic Open Source SAM-BA Application (BOSSA) |
+| [tool-dfuutil-arduino](https://registry.piolabs.com/tools/platformio/tool-dfuutil-arduino) | Device Firmware Upgrade Utilities |
+| [tool-jlink](https://registry.piolabs.com/tools/platformio/tool-jlink) | Software and Documentation Pack for SEGGER J-Link debug probes |
+| [tool-openocd](https://registry.piolabs.com/tools/platformio/tool-openocd) | Open On-Chip Debugger. Free and Open On-Chip Debugging, In-System Programming and Boundary-Scan Testing |
+| [toolchain-gccarmnoneeabi](https://registry.piolabs.com/tools/platformio/toolchain-gccarmnoneeabi) | GNU toolchain for Arm Cortex-M and Cortex-R processors |
 
 :::warning
 
 **Linux:**
 
-- Install the [udev rules](../../get-started/install/udev-rules.md).
+- Install the [udev rules](../../core/install/udev-rules.md).
 - On a Raspberry Pi, [enable the serial port](https://hallard.me/enable-serial-port-on-raspberry-pi/).
 
 **Windows:**

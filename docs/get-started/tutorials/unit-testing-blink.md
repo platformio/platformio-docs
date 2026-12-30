@@ -15,11 +15,11 @@ values you write to it.
   [project environment](../../reference/platformio-ini/env/index.md))
 
 For an introduction to testing in PlatformIO, see
-[Unit testing](../../guides/unit-testing/index.md).
+[Unit testing](../../unit-testing/index.md).
 
 ## Before you begin {#setting-up-the-project}
 
-Create the "Blink" project from the [Quick start](../quick-start.md). You only
+Create the "Blink" project from the [Quick start](../../core/quick-start.md). You only
 need the `uno` environment in `platformio.ini`:
 
 ```ini
@@ -98,7 +98,7 @@ board = uno
    }
    ```
 
-   The test uses the [Unity](../../guides/unit-testing/frameworks/unity.md)
+   The test uses the [Unity](../../unit-testing/frameworks/unity.md)
    framework: `UNITY_BEGIN()` starts the test run, `RUN_TEST()` runs one test
    function, and `UNITY_END()` reports the results.
 
@@ -159,7 +159,7 @@ uno            test_blink  PASSED    00:00:16.514
 ## Next steps {#next-steps}
 
 - Run tests on your computer instead of the board: see
-  [Test runner](../../guides/unit-testing/runner.md) and the
+  [Test runner](../../unit-testing/runner.md) and the
   [`native` platform](/hardware/platforms/native).
 - Learn how to organize tests:
-  [Project structure](../../guides/unit-testing/structure/index.md).
+  [Project structure](../../unit-testing/structure/index.md).

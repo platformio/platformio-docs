@@ -1,0 +1,35 @@
+.search {
+  /* The results are as wide as the box */
+  --search-local-modal-width: 100%;
+  --search-local-modal-width-sm: 100%;
+
+  max-width: 40rem;
+  margin: 2rem auto;
+}
+
+.search :global(.navbar__search) {
+  margin-left: 0;
+}
+
+/* The wrapper that autocomplete.js puts around the input once it loads */
+.search :global(.navbar__search) > span {
+  width: 100%;
+}
+
+/* `input` outweighs the theme's rule that collapses the box on small screens */
+.search input:global(.navbar__search-input) {
+  width: 100%;
+  height: 3.25rem;
+  padding: 0 1.25rem 0 3rem;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  font-size: 1.125rem;
+}
+
+.search :global(.navbar__search) > svg {
+  left: 1.25rem;
+}
+
+.search [class*='searchBarLoadingRing'] {
+  top: calc(50% - 10px);
+  left: 1.125rem;
+}

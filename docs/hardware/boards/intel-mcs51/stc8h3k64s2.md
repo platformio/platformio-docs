@@ -1,6 +1,6 @@
 ---
 title: "Generic STC8H3K64S2"
-custom_edit_url: "https://github.com/platformio/platformio-docs/blob/develop/scripts/docspregen.py"
+custom_edit_url: "https://github.com/platformio/platformio-docs/tree/develop/scripts/docspregen"
 description: "Generic STC8H3K64S2 (STC8H3K64S2, 11MHz, 64KB flash, 3.25KB RAM): PlatformIO board ID, configuration, uploading and debugging."
 displayed_sidebar: "hardware"
 ---
@@ -17,7 +17,7 @@ Platform [Intel MCS-51 (8051)](../../platforms/intel-mcs51.md): The Intel MCS-51
 | **Frequency** | 11MHz |
 | **Flash** | 64KB |
 | **RAM** | 3.25KB |
-| **Vendor** | [STC](http://www.stcmicro.com/stc/stc51.html?utm_source=platformio.org&utm_medium=docs) |
+| **Vendor** | [STC](http://www.stcmicro.com/stc/stc51.html?utm_source=docs.piolabs.com&utm_medium=docs) |
 
 ## Configuration
 
@@ -45,4 +45,4 @@ board_build.f_cpu = 11059200L
 
 ## Debugging
 
-[Debugging](../../../guides/debugging/index.md) does not support the Generic STC8H3K64S2 yet.
+[Debugging](../../../debugging/index.md) does not support the Generic STC8H3K64S2 yet.

@@ -4,7 +4,7 @@ description: Sign out of your PlatformIO Account.
 
 # pio account logout
 
-Sign out of your [PlatformIO Account](../../../get-started/platformio-account.md) on this computer.
+Sign out of your [PlatformIO Account](../../../account/index.md) on this computer.
 
 ## Usage {#usage}
 

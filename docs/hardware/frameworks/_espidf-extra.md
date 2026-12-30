@@ -220,7 +220,7 @@ When enabling the Flash Encryption and Secure Boot v2 together, the Flash Encryp
 
 :::note
 
-To use this functionality, the version of the [espressif32](https://registry.platformio.org/platforms/platformio/espressif32) development platform must be **v6.12.0 or later**.
+To use this functionality, the version of the [espressif32](https://registry.piolabs.com/platforms/platformio/espressif32) development platform must be **v6.12.0 or later**.
 
 :::
 

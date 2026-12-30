@@ -1,12 +1,12 @@
 ---
-description: "Control how Library Dependency Finder (LDF) should analyze dependencies (`#include` directives) (platformio.ini option lib_ldf_mode)."
+description: "How the Library Dependency Finder follows #include directives to find the libraries of a build (platformio.ini option lib_ldf_mode)."
 ---
 
 # `lib_ldf_mode`
 
 :::info[See also]
 
-Read [Library Dependency Finder (LDF)](../../../guides/libraries/ldf.md) guide first.
+Read [Library Dependency Finder (LDF)](../../../core/libraries/ldf.md) guide first.
 
 :::
 
@@ -14,7 +14,7 @@ Read [Library Dependency Finder (LDF)](../../../guides/libraries/ldf.md) guide f
 - **Multiple values:** No
 - **Default:** `chain`
 
-This option specifies how does Library Dependency Finder should analyze dependencies (`#include` directives). See [Dependency Finder Mode](../../../guides/libraries/ldf.md#ldf-mode) for details and available options.
+This option specifies how does Library Dependency Finder should analyze dependencies (`#include` directives). See [Dependency Finder Mode](../../../core/libraries/ldf.md#ldf-mode) for details and available options.
 
 ## Example
 

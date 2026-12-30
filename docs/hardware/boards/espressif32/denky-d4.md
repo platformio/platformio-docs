@@ -1,6 +1,6 @@
 ---
 title: "Denky D4 (PICO-V3-02)"
-custom_edit_url: "https://github.com/platformio/platformio-docs/blob/develop/scripts/docspregen.py"
+custom_edit_url: "https://github.com/platformio/platformio-docs/tree/develop/scripts/docspregen"
 description: "Denky D4 (PICO-V3-02) (ESP32, 240MHz, 8MB flash, 320KB RAM): PlatformIO board ID, configuration, uploading and debugging."
 displayed_sidebar: "hardware"
 ---
@@ -17,7 +17,7 @@ Platform [Espressif 32](../../platforms/espressif32.mdx): ESP32 is a series of l
 | **Frequency** | 240MHz |
 | **Flash** | 8MB |
 | **RAM** | 320KB |
-| **Vendor** | [Denky](https://en.wikipedia.org/wiki/ESP32?utm_source=platformio.org&utm_medium=docs) |
+| **Vendor** | [Denky](https://en.wikipedia.org/wiki/ESP32?utm_source=docs.piolabs.com&utm_medium=docs) |
 
 ## Configuration
 
@@ -64,7 +64,7 @@ upload_protocol = esptool
 
 ## Debugging
 
-[Debugging](../../../guides/debugging/index.md) does not support the Denky D4 (PICO-V3-02) yet.
+[Debugging](../../../debugging/index.md) does not support the Denky D4 (PICO-V3-02) yet.
 
 ## Frameworks
 

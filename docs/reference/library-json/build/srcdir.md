@@ -1,5 +1,5 @@
 ---
-description: "The base path where PlatformIO should look for library source code."
+description: "The folder of a library's source files, src by default, in library.json."
 ---
 
 # `srcDir`

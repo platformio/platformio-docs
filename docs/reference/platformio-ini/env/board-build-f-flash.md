@@ -1,11 +1,12 @@
 ---
-description: Override the flash memory frequency of a board in platformio.ini.
+description: "The frequency of the external flash memory that a board definition gives the build, for ESP32 and ESP8266 (platformio.ini option board_build.f_flash)."
 ---
 
 # `board_build.f_flash`
 
 - **Type:** String
 - **Multiple values:** No
+- **Default:** the board's `build.f_flash`
 - **Deprecated name:** `board_f_flash` (still accepted, with a warning)
 
 Override the frequency, in hertz, of the board's external flash memory. Use

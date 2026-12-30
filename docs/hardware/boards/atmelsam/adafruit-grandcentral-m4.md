@@ -1,6 +1,6 @@
 ---
 title: "Adafruit Grand Central M4"
-custom_edit_url: "https://github.com/platformio/platformio-docs/blob/develop/scripts/docspregen.py"
+custom_edit_url: "https://github.com/platformio/platformio-docs/tree/develop/scripts/docspregen"
 description: "Adafruit Grand Central M4 (SAMD51P20A, 120MHz, 1008KB flash, 256KB RAM): PlatformIO board ID, configuration, uploading and debugging."
 displayed_sidebar: "hardware"
 ---
@@ -17,7 +17,7 @@ Platform [Atmel SAM](../../platforms/atmelsam.md): Atmel | SMART offers Flash- b
 | **Frequency** | 120MHz |
 | **Flash** | 1008KB |
 | **RAM** | 256KB |
-| **Vendor** | [Adafruit](https://www.adafruit.com/product/4064?utm_source=platformio.org&utm_medium=docs) |
+| **Vendor** | [Adafruit](https://www.adafruit.com/product/4064?utm_source=docs.piolabs.com&utm_medium=docs) |
 
 ## Configuration
 
@@ -65,7 +65,7 @@ upload_protocol = sam-ba
 
 ## Debugging
 
-The Adafruit Grand Central M4 has no on-board debug probe: [Debugging](../../../guides/debugging/index.md) needs one of the external probes below.
+The Adafruit Grand Central M4 has no on-board debug probe: [Debugging](../../../debugging/index.md) needs one of the external probes below.
 
 Select the probe with the [debug_tool](../../../reference/platformio-ini/env/debug-tool.md) option in [platformio.ini](../../../reference/platformio-ini/index.md). If you do not set it, the probe marked as default is used.
 
@@ -77,8 +77,8 @@ Most debug probes need a driver or udev rules. See the probe's page for instruct
 
 | Compatible probes | On-board | Default |
 |---|---|---|
-| [Atmel-ICE](../../debug-probes/atmel-ice.md) |  | Yes |
-| [J-LINK](../../debug-probes/jlink.md) |  |  |
+| [Atmel-ICE](../../../debugging/probes/atmel-ice.md) |  | Yes |
+| [J-LINK](../../../debugging/probes/jlink.md) |  |  |
 
 ## Frameworks
 

@@ -1,6 +1,6 @@
 ---
 title: "Energia"
-custom_edit_url: "https://github.com/platformio/platformio-docs/blob/develop/scripts/docspregen.py"
+custom_edit_url: "https://github.com/platformio/platformio-docs/tree/develop/scripts/docspregen"
 description: "The Energia framework in PlatformIO: configuration, platforms, debugging and boards."
 ---
 
@@ -19,5 +19,5 @@ Energia Wiring-based Framework for Texas Instruments MSP430 microcontrollers
 
 ## Examples
 
-- [Energia for TI MSP430](https://github.com/platformio/platform-timsp430/tree/master/examples?utm_source=platformio.org&utm_medium=docs)
-- [Energia for TI TIVA](https://github.com/platformio/platform-titiva/tree/master/examples?utm_source=platformio.org&utm_medium=docs)
+- [Energia for TI MSP430](https://github.com/platformio/platform-timsp430/tree/master/examples?utm_source=docs.piolabs.com&utm_medium=docs)
+- [Energia for TI TIVA](https://github.com/platformio/platform-titiva/tree/master/examples?utm_source=docs.piolabs.com&utm_medium=docs)

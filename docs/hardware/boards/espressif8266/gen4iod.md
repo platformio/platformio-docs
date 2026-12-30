@@ -1,6 +1,6 @@
 ---
 title: "4D Systems gen4 IoD Range"
-custom_edit_url: "https://github.com/platformio/platformio-docs/blob/develop/scripts/docspregen.py"
+custom_edit_url: "https://github.com/platformio/platformio-docs/tree/develop/scripts/docspregen"
 description: "4D Systems gen4 IoD Range (ESP8266, 80MHz, 512KB flash, 80KB RAM): PlatformIO board ID, configuration, uploading and debugging."
 displayed_sidebar: "hardware"
 ---
@@ -17,7 +17,7 @@ Platform [Espressif 8266](../../platforms/espressif8266.mdx): ESP8266 is a cost-
 | **Frequency** | 80MHz |
 | **Flash** | 512KB |
 | **RAM** | 80KB |
-| **Vendor** | [4D Systems](http://www.4dsystems.com.au/product/gen4_IoD/?utm_source=platformio.org&utm_medium=docs) |
+| **Vendor** | [4D Systems](http://www.4dsystems.com.au/product/gen4_IoD/?utm_source=docs.piolabs.com&utm_medium=docs) |
 
 ## Configuration
 
@@ -64,7 +64,7 @@ upload_protocol = esptool
 
 ## Debugging
 
-[Debugging](../../../guides/debugging/index.md) does not support the 4D Systems gen4 IoD Range yet.
+[Debugging](../../../debugging/index.md) does not support the 4D Systems gen4 IoD Range yet.
 
 ## Frameworks
 
