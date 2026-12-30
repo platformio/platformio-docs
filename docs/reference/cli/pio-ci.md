@@ -16,11 +16,11 @@ pio ci command is conceived of as "hot key" for building project with arbitrary 
 
 pio ci command accepts **multiple** `SRC` arguments, [`pio ci --lib`](#cmdoption-pio-ci-l) and [`pio ci --exclude`](#cmdoption-pio-ci-exclude) options which can be a path to directory, file or [Glob Pattern](http://en.wikipedia.org/wiki/Glob_%28programming%29). You can also omit `SRC` and set the paths in the [`PLATFORMIO_CI_SRC`](../environment-variables.md#envvar-PLATFORMIO_CI_SRC) environment variable, separated by `:` on macOS and Linux or `;` on Windows
 
-For more details as for integration with the popular Continuous Integration Systems see [Continuous Integration](../../guides/ci/index.md) page.
+For more details as for integration with the popular Continuous Integration Systems see [Continuous Integration](../../ci/index.md) page.
 
 :::note
 
-pio ci command is useful for library developers. It allows one to build different examples without creating own project per them.
+`pio ci` is useful for library developers: it builds examples without a project for each of them.
 
 :::
 
@@ -53,7 +53,7 @@ pio ci --exclude=src/examples --exclude=src/foo/*.h [SRC]
 
 Build project with automatically pre-generated environments based on board settings.
 
-For more details please look into [`pio project init --board`](./pio-project/init.md#cmdoption-pio-project-init-b).
+For more details, see [`pio project init --board`](./pio-project/init.md#cmdoption-pio-project-init-b).
 
 ### `--build-dir` {#cmdoption-pio-ci-build-dir}
 
@@ -61,7 +61,7 @@ Path to directory where PlatformIO will initialise new project. By default it's 
 
 :::note
 
-This directory will be removed at the end of build process. If you want to keep it, please use [`pio ci --keep-build-dir`](#cmdoption-pio-ci-keep-build-dir).
+This directory will be removed at the end of build process. If you want to keep it, use [`pio ci --keep-build-dir`](#cmdoption-pio-ci-keep-build-dir).
 
 :::
 
@@ -103,4 +103,4 @@ This option can also be set globally using [force_verbose](./pio-settings.md#set
 
 ## Examples {#examples}
 
-For the others examples see [Continuous Integration](../../guides/ci/index.md) page.
+For the others examples see [Continuous Integration](../../ci/index.md) page.

@@ -1,5 +1,5 @@
 ---
-description: "The field helps users to identify and search for your library with a brief description."
+description: "A short description of a library, shown in search results of the PlatformIO Registry, in library.json."
 ---
 
 # `description`
@@ -8,4 +8,18 @@ description: "The field helps users to identify and search for your library with
 - **Type:** String
 - **Limits:** At most 1000 characters.
 
-The field helps users to identify and search for your library with a brief description. Describe the hardware devices (sensors, boards and etc.) which are suitable with it.
+A short description of the library, which the
+[PlatformIO Registry](https://registry.piolabs.com) shows in search results
+and on the page of the library. Say what the library does and which devices
+(sensors, displays, boards) or protocols it supports, so that users find it
+when they search for them.
+
+## Example
+
+```json
+{
+  "name": "BMP280Lite",
+  "version": "1.2.0",
+  "description": "Driver for the Bosch BMP280 pressure and temperature sensor over I2C and SPI, with no dynamic memory"
+}
+```

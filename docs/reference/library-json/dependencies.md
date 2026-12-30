@@ -1,5 +1,5 @@
 ---
-description: "A list of dependent libraries that will be automatically installed."
+description: "The libraries that a library depends on, which PlatformIO installs with it, in library.json."
 ---
 
 # `dependencies`
@@ -11,7 +11,7 @@ A list of dependent libraries that will be automatically installed.
 
 Allowed requirements for dependent library:
 
-- `owner` | Type: `String` – an owner name (username) from the [PlatformIO Registry](https://registry.platformio.org)
+- `owner` | Type: `String` – an owner name (username) from the [PlatformIO Registry](https://registry.piolabs.com)
 - `name` | Type: `String` – library name
 - `version` | Type: `String` – [Version Requirements](../cli/pio-pkg/install.md#cmd-pkg-install-requirements) or [Package Specifications](../cli/pio-pkg/install.md#cmd-pkg-install-specifications)
 - `frameworks` | Type: `String` or `Array` – project compatible [Frameworks](../../hardware/frameworks/index.md)
@@ -22,10 +22,10 @@ Allowed requirements for dependent library:
 ```javascript
 "dependencies":
 {
-    "bblanchon/ArduinoJson": "^6.16.1",
-    "me-no-dev/AsyncTCP": "*",
+    "bblanchon/ArduinoJson": "^7.4.3",
+    "esp32async/AsyncTCP": "^3.6.1",
     "external-repo": "https://github.com/user/package.git#1.2.3",
-    "external-zip": "https://github.com/me-no-dev/AsyncTCP/archive/master.zip"
+    "external-zip": "https://github.com/ESP32Async/AsyncTCP/archive/refs/tags/v3.6.1.zip"
 }
 ```
 
@@ -37,12 +37,12 @@ More advanced usage:
     {
         "owner": "bblanchon",
         "name": "ArduinoJson",
-        "version": "^6.16.1"
+        "version": "^7.4.3"
     },
     {
-        "owner": "me-no-dev",
+        "owner": "esp32async",
         "name": "AsyncTCP",
-        "version": "*",
+        "version": "^3.6.1",
         "platforms": ["espressif32"]
     },
     {
@@ -51,7 +51,7 @@ More advanced usage:
     },
     {
         "name": "external-zip",
-        "version": "https://github.com/me-no-dev/AsyncTCP/archive/master.zip"
+        "version": "https://github.com/ESP32Async/AsyncTCP/archive/refs/tags/v3.6.1.zip"
     }
 ]
 ```

@@ -5,7 +5,7 @@ description: Manage who can access your packages in the PlatformIO Registry.
 # pio access
 
 Manage access to resources (packages) you published in the
-[PlatformIO Registry](https://registry.platformio.org): make them public or
+[PlatformIO Registry](https://registry.piolabs.com): make them public or
 private, and grant or revoke access for users and teams.
 
 To change the access to a resource, you must:

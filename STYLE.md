@@ -57,6 +57,11 @@ is for.
 - Admonitions: `:::note` for useful context, `:::tip` for optional shortcuts,
   `:::warning` for things that can break a build or a device, `:::danger` for
   data loss. Do not stack them; one per section at most.
+- Version notes: "Added in PlatformIO Core X.Y.Z." or "Changed in PlatformIO
+  Core X.Y.Z: what changed." Put them in an `:::info` box under the title when
+  they apply to the whole page, and at the end of the description when they
+  apply to one option or variable. Remove notes about older releases when they
+  no longer help readers.
 - Tables for comparing options; lists for everything else.
 - Link text describes the target ("see [Library Dependency Finder](...)"),
   never "click here".

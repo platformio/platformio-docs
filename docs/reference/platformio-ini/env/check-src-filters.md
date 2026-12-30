@@ -1,20 +1,14 @@
 ---
-description: "Configure a list of target files or directories for checking (platformio.ini option check_src_filters)."
+description: "The files and folders that pio check analyzes (platformio.ini option check_src_filters)."
 ---
 
 # `check_src_filters`
-
-:::info
-
-Added in PlatformIO Core 6.1.7.
-
-:::
 
 - **Type:** String
 - **Multiple values:** Yes
 - **Deprecated name:** `check_patterns` (still accepted, with a warning)
 
-This option allows one to specify which files should be included or excluded from the check process. The filter supports two templates:
+Selects the files to check. The filter supports two templates:
 
 - `+<PATH>` include template
 - `-<PATH>` exclude template
@@ -26,9 +20,10 @@ By default, `check_src_filters` is predefined to include ALL files from the [src
 ## Example
 
 ```ini
-[env:check_src_filters]
-platform = ...
-board = ...
+[env:uno]
+platform = atmelavr
+board = uno
+framework = arduino
 check_src_filters =
   -<src/*>
   +<src/spi/spi.cpp>

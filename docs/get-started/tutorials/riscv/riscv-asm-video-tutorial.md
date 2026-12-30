@@ -18,7 +18,7 @@ The demo project, [superBlink](https://github.com/martin-robert-fink/superBlink.
 is a ready-to-use PlatformIO project:
 
 1. Clone it, or [download it as a ZIP file](https://github.com/martin-robert-fink/superBlink/archive/master.zip).
-2. Open the folder in [PlatformIO IDE for VS Code](../../../guides/ide/vscode.md).
+2. Open the folder in [PlatformIO IDE](../../../ide/index.md).
 
 ## Videos {#video-collection}
 

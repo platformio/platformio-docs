@@ -1,5 +1,5 @@
 ---
-description: "A list with flags/option which should be removed (platformio.ini option build_unflags)."
+description: "Flags that PlatformIO removes from the build, such as default flags of the development platform or framework (platformio.ini option build_unflags)."
 ---
 
 # `build_unflags`

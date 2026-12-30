@@ -4,7 +4,13 @@ description: Permanently delete your PlatformIO Account.
 
 # pio account destroy
 
-Permanently delete your [PlatformIO Account](../../../get-started/platformio-account.md) and its data: organizations, teams and resources.
+:::info
+
+Changed in PlatformIO Core 7.0.0: you approve the deletion in a web browser.
+
+:::
+
+Permanently delete your [PlatformIO Account](../../../account/index.md) and its data: organizations, teams and resources.
 
 ## Usage {#usage}
 
@@ -27,4 +33,4 @@ opens the link when it can. On the page, enter the code, sign in if asked and
 approve. Nothing is deleted until you approve; press Ctrl+C to cancel.
 
 This command needs a web browser, so it refuses to run in
-[CI](../../../guides/ci/index.md). An API token can't delete an account.
+[CI](../../../ci/index.md). An API token can't delete an account.

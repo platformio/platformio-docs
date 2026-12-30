@@ -1,14 +1,14 @@
 ---
-description: "A list of extra directories/storages where Library Dependency Finder (LDF) will look for dependencies (platformio.ini option lib_extra_dirs)."
+description: "Extra folders of libraries that the Library Dependency Finder searches (platformio.ini option lib_extra_dirs)."
 ---
 
 # `lib_extra_dirs`
 
 :::info
 
-Deprecated since version 6.0: The `lib_extra_dirs` option has been deprecated and will be removed in the next major release.
+The `lib_extra_dirs` option is deprecated and will be removed in the next major release.
 
-If you need to use an external local library that is not part of the project, please utilize the [Local Folder](../../cli/pio-pkg/install.md#cmd-pkg-install-local-folder) and "Symbolic Link" features.
+If you need to use an external local library that is not part of the project, use the [Local Folder](../../cli/pio-pkg/install.md#cmd-pkg-install-local-folder) and "Symbolic Link" features.
 
 ```ini
 [env:myenv]
@@ -24,7 +24,7 @@ lib_deps =
 - **Multiple values:** Yes
 - **Environment variable:** [`PLATFORMIO_LIB_EXTRA_DIRS`](../../environment-variables.md#envvar-PLATFORMIO_LIB_EXTRA_DIRS), appended to the values in `platformio.ini`
 
-A list with extra directories/storages where [Library Dependency Finder (LDF)](../../../guides/libraries/ldf.md) will look for dependencies.
+A list with extra directories/storages where [Library Dependency Finder (LDF)](../../../core/libraries/ldf.md) will look for dependencies.
 
 :::warning
 

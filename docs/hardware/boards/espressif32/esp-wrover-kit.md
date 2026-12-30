@@ -1,6 +1,6 @@
 ---
 title: "Espressif ESP-WROVER-KIT"
-custom_edit_url: "https://github.com/platformio/platformio-docs/blob/develop/scripts/docspregen.py"
+custom_edit_url: "https://github.com/platformio/platformio-docs/tree/develop/scripts/docspregen"
 description: "Espressif ESP-WROVER-KIT (ESP32, 240MHz, 4MB flash, 320KB RAM): PlatformIO board ID, configuration, uploading and debugging."
 displayed_sidebar: "hardware"
 ---
@@ -17,7 +17,7 @@ Platform [Espressif 32](../../platforms/espressif32.mdx): ESP32 is a series of l
 | **Frequency** | 240MHz |
 | **Flash** | 4MB |
 | **RAM** | 320KB |
-| **Vendor** | [Espressif](https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32/esp-wrover-kit/index.html?utm_source=platformio.org&utm_medium=docs) |
+| **Vendor** | [Espressif](https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32/esp-wrover-kit/index.html?utm_source=docs.piolabs.com&utm_medium=docs) |
 
 ## Configuration
 
@@ -76,7 +76,7 @@ upload_protocol = esptool
 
 ## Debugging
 
-The Espressif ESP-WROVER-KIT has an on-board debug probe: [Debugging](../../../guides/debugging/index.md) works without extra hardware.
+The Espressif ESP-WROVER-KIT has an on-board debug probe: [Debugging](../../../debugging/index.md) works without extra hardware.
 
 Select the probe with the [debug_tool](../../../reference/platformio-ini/env/debug-tool.md) option in [platformio.ini](../../../reference/platformio-ini/index.md). If you do not set it, the probe marked as default is used.
 
@@ -88,18 +88,18 @@ Most debug probes need a driver or udev rules. See the probe's page for instruct
 
 | Compatible probes | On-board | Default |
 |---|---|---|
-| [CMSIS-DAP](../../debug-probes/cmsis-dap.md) |  |  |
+| [CMSIS-DAP](../../../debugging/probes/cmsis-dap.md) |  |  |
 | `esp-bridge` |  |  |
-| [ESP-Prog](../../debug-probes/esp-prog.md) |  |  |
-| [FTDI chip](../../debug-probes/ftdi.md) | Yes | Yes |
-| [oddWires IOT-Bus JTAG](../../debug-probes/iot-bus-jtag.md) |  |  |
-| [J-LINK](../../debug-probes/jlink.md) |  |  |
-| [Mini-Module FT2232H](../../debug-probes/minimodule.md) |  |  |
-| [Olimex ARM-USB-OCD](../../debug-probes/olimex-arm-usb-ocd.md) |  |  |
-| [Olimex ARM-USB-OCD-H](../../debug-probes/olimex-arm-usb-ocd-h.md) |  |  |
-| [Olimex ARM-USB-TINY-H](../../debug-probes/olimex-arm-usb-tiny-h.md) |  |  |
-| [Olimex ARM-USB-TINY](../../debug-probes/olimex-jtag-tiny.md) |  |  |
-| [TIAO USB Multi-Protocol adapter (TUMPA)](../../debug-probes/tumpa.md) |  |  |
+| [ESP-Prog](../../../debugging/probes/esp-prog.md) |  |  |
+| [FTDI chip](../../../debugging/probes/ftdi.md) | Yes | Yes |
+| [oddWires IOT-Bus JTAG](../../../debugging/probes/iot-bus-jtag.md) |  |  |
+| [J-LINK](../../../debugging/probes/jlink.md) |  |  |
+| [Mini-Module FT2232H](../../../debugging/probes/minimodule.md) |  |  |
+| [Olimex ARM-USB-OCD](../../../debugging/probes/olimex-arm-usb-ocd.md) |  |  |
+| [Olimex ARM-USB-OCD-H](../../../debugging/probes/olimex-arm-usb-ocd-h.md) |  |  |
+| [Olimex ARM-USB-TINY-H](../../../debugging/probes/olimex-arm-usb-tiny-h.md) |  |  |
+| [Olimex ARM-USB-TINY](../../../debugging/probes/olimex-jtag-tiny.md) |  |  |
+| [TIAO USB Multi-Protocol adapter (TUMPA)](../../../debugging/probes/tumpa.md) |  |  |
 
 ## Frameworks
 

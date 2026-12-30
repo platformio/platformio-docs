@@ -1,6 +1,6 @@
 ---
 title: "ATmega640"
-custom_edit_url: "https://github.com/platformio/platformio-docs/blob/develop/scripts/docspregen.py"
+custom_edit_url: "https://github.com/platformio/platformio-docs/tree/develop/scripts/docspregen"
 description: "ATmega640 (ATMEGA640, 16MHz, 64KB flash, 8KB RAM): PlatformIO board ID, configuration, uploading and debugging."
 displayed_sidebar: "hardware"
 ---
@@ -17,7 +17,7 @@ Platform [Atmel AVR](../../platforms/atmelavr.mdx): Atmel AVR 8-bit MCUs deliver
 | **Frequency** | 16MHz |
 | **Flash** | 64KB |
 | **RAM** | 8KB |
-| **Vendor** | [Microchip](https://www.microchip.com/wwwproducts/ATmega640?utm_source=platformio.org&utm_medium=docs) |
+| **Vendor** | [Microchip](https://www.microchip.com/wwwproducts/ATmega640?utm_source=docs.piolabs.com&utm_medium=docs) |
 
 ## Configuration
 
@@ -45,7 +45,7 @@ board_build.f_cpu = 16000000L
 
 ## Debugging
 
-[Debugging](../../../guides/debugging/index.md) does not support the ATmega640 yet.
+[Debugging](../../../debugging/index.md) does not support the ATmega640 yet.
 
 ## Frameworks
 

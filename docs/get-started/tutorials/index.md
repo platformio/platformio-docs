@@ -19,7 +19,7 @@ an empty project to debugging and unit testing on real hardware.
 | [Unit testing a "Blink" project](./unit-testing-blink.md) | Arduino Uno | Arduino | Unit testing on the target |
 | [RISC-V assembly (video series)](./riscv/riscv-asm-video-tutorial.md) | HiFive1 | none (assembly) | Assembly programming, debugging |
 
-New to PlatformIO? Start with the [Quick start](../quick-start.md).
+New to PlatformIO? Start with the [Quick start](../../core/quick-start.md).
 
 ## Example projects {#project-examples}
 

@@ -2,6 +2,169 @@
   text-align: center;
 }
 
-.spotlight:not(:empty) {
-  margin: 1rem 0;
+/* Reserve the place of the top banner, so the page doesn't jump when it loads:
+   a card with a one-line title and its margin */
+.spotlight:not(:last-child) {
+  min-height: 5.5rem;
+}
+
+/* Space above the bottom placement, the last in the article. A zone with nothing
+   to show delivers only a hidden beacon: no space then */
+.spotlight:last-child:has(> ins > :not([id^='beacon_'])) {
+  margin-top: 1rem;
+}
+
+/*
+ * Looks of a banner. The delivered HTML is one link, its class picks the look:
+ *
+ *   <a class="spotlight-card" href="..."><svg>...</svg><b>Label</b><span>Title</span></a>
+ *
+ * - spotlight-card: the most prominent, an icon tile and two lines
+ * - spotlight-strip: two lines on a tinted background, a small icon
+ * - spotlight-line: the quietest, text above a thin line, no icon
+ */
+.spotlight a[class^='spotlight-'] {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1rem;
+  color: var(--ifm-heading-color);
+  line-height: 1.4;
+  text-align: left;
+  text-decoration: none;
+}
+
+.spotlight a[class^='spotlight-']:hover {
+  color: var(--ifm-color-primary);
+}
+
+.spotlight a[class^='spotlight-'] > svg {
+  flex: none;
+  box-sizing: border-box;
+  fill: currentColor;
+  color: var(--ifm-color-primary);
+}
+
+.spotlight a[class^='spotlight-'] > b {
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.8125rem;
+  font-weight: 400;
+}
+
+.spotlight a[class^='spotlight-'] > span {
+  font-weight: 600;
+}
+
+/* The arrow is a part of the link */
+.spotlight a[class^='spotlight-']::after,
+.spotlight a:global(.spotlight-line) > span::after {
+  content: '';
+  flex: none;
+  width: 1rem;
+  height: 1rem;
+  margin-left: auto;
+  background: var(--ifm-color-primary);
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E")
+    no-repeat center / contain;
+}
+
+/* The same box as `.card` in components/Cards */
+.spotlight a:global(.spotlight-card) {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  column-gap: 1rem;
+  padding: 0.875rem 1rem;
+  border: 1px solid var(--ifm-color-emphasis-200);
+  border-radius: var(--ifm-card-border-radius);
+  background: var(--ifm-background-surface-color);
+  transition:
+    border-color 0.15s ease-in-out,
+    box-shadow 0.15s ease-in-out;
+}
+
+.spotlight a:global(.spotlight-card):hover {
+  border-color: var(--ifm-color-primary);
+  box-shadow: 0 0.5rem 1.5rem rgb(10 9 3 / 8%);
+}
+
+.spotlight a:global(.spotlight-card) > svg {
+  grid-row: 1 / span 2;
+  grid-column: 1;
+  width: 2.5rem;
+  height: 2.5rem;
+  padding: 0.6875rem;
+  border-radius: 0.5rem;
+  background: rgb(245 130 42 / 14%);
+}
+
+.spotlight a:global(.spotlight-card) > b,
+.spotlight a:global(.spotlight-card) > span {
+  grid-column: 2;
+}
+
+.spotlight a:global(.spotlight-card)::after {
+  grid-row: 1 / span 2;
+  grid-column: 3;
+}
+
+/* The label is above the title. The icon and the arrow are out of the flow */
+.spotlight a:global(.spotlight-strip) {
+  position: relative;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.125rem;
+  padding: 0.625rem 2.75rem;
+  border-radius: var(--ifm-card-border-radius);
+  background: rgb(245 130 42 / 9%);
+  font-size: 0.9375rem;
+}
+
+.spotlight a:global(.spotlight-strip) > svg,
+.spotlight a:global(.spotlight-strip)::after {
+  position: absolute;
+  top: calc(50% - 0.5rem);
+  width: 1rem;
+  height: 1rem;
+}
+
+.spotlight a:global(.spotlight-strip) > svg {
+  left: 1rem;
+}
+
+.spotlight a:global(.spotlight-strip)::after {
+  right: 1rem;
+}
+
+/* A title that doesn't fit next to the label moves below it as a whole */
+.spotlight a:global(.spotlight-line) {
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.125rem 0.75rem;
+  padding-right: 1.5rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--pio-border-color);
+  color: var(--ifm-color-primary);
+  font-size: 0.875rem;
+}
+
+.spotlight a:global(.spotlight-line) > svg {
+  display: none;
+}
+
+/* The arrow follows the last word of the title. The negative margin makes it
+   take no width, so it never wraps alone */
+.spotlight a:global(.spotlight-line)::after {
+  display: none;
+}
+
+.spotlight a:global(.spotlight-line) > span::after {
+  display: inline-block;
+  margin: 0 -1.5rem 0 0.5rem;
+  vertical-align: -0.1875rem;
+}
+
+/* No room for the label next to the title */
+@media (max-width: 996px) {
+  .spotlight a:global(.spotlight-line) > b {
+    display: none;
+  }
 }

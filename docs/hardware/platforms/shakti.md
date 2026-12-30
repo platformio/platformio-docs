@@ -1,34 +1,34 @@
 ---
 title: "Shakti"
-custom_edit_url: "https://github.com/platformio/platformio-docs/blob/develop/scripts/docspregen.py"
+custom_edit_url: "https://github.com/platformio/platformio-docs/tree/develop/scripts/docspregen"
 description: "The Shakti development platform for PlatformIO: configuration, frameworks, packages, debugging and boards."
 ---
 
 # Shakti
 
-**Registry:** [https://registry.platformio.org/platforms/platformio/shakti](https://registry.platformio.org/platforms/platformio/shakti)  
+**Registry:** [https://registry.piolabs.com/platforms/platformio/shakti](https://registry.piolabs.com/platforms/platformio/shakti)  
 **Configuration:** [platform](../../reference/platformio-ini/env/platform.md) = `platformio/shakti`
 
 Shakti is an open-source initiative by the RISE group at IIT-Madras, which is not only building open source, production grade processors, but also associated components like interconnect fabrics, verification tools, storage controllers, peripheral IPs and SOC tools.
 
-Vendor website: [shakti.org.in](https://shakti.org.in/?utm_source=platformio.org&utm_medium=docs).
+Vendor website: [shakti.org.in](https://shakti.org.in/?utm_source=docs.piolabs.com&utm_medium=docs).
 
 ## Examples
 
-Example projects from the [Shakti platform repository](https://github.com/platformio/platform-shakti/tree/master/examples?utm_source=platformio.org&utm_medium=docs):
+Example projects from the [Shakti platform repository](https://github.com/platformio/platform-shakti/tree/master/examples?utm_source=docs.piolabs.com&utm_medium=docs):
 
-- [shakti-sdk_gpio-keypad](https://github.com/platformio/platform-shakti/tree/master/examples/shakti-sdk_gpio-keypad?utm_source=platformio.org&utm_medium=docs)
-- [shakti-sdk_i2c-lm75](https://github.com/platformio/platform-shakti/tree/master/examples/shakti-sdk_i2c-lm75?utm_source=platformio.org&utm_medium=docs)
-- [shakti-sdk_uart-hello](https://github.com/platformio/platform-shakti/tree/master/examples/shakti-sdk_uart-hello?utm_source=platformio.org&utm_medium=docs)
-- [shakti-sdk_weatherstation](https://github.com/platformio/platform-shakti/tree/master/examples/shakti-sdk_weatherstation?utm_source=platformio.org&utm_medium=docs)
+- [shakti-sdk_gpio-keypad](https://github.com/platformio/platform-shakti/tree/master/examples/shakti-sdk_gpio-keypad?utm_source=docs.piolabs.com&utm_medium=docs)
+- [shakti-sdk_i2c-lm75](https://github.com/platformio/platform-shakti/tree/master/examples/shakti-sdk_i2c-lm75?utm_source=docs.piolabs.com&utm_medium=docs)
+- [shakti-sdk_uart-hello](https://github.com/platformio/platform-shakti/tree/master/examples/shakti-sdk_uart-hello?utm_source=docs.piolabs.com&utm_medium=docs)
+- [shakti-sdk_weatherstation](https://github.com/platformio/platform-shakti/tree/master/examples/shakti-sdk_weatherstation?utm_source=docs.piolabs.com&utm_medium=docs)
 
 ## Debugging
 
-[Debugging](../../guides/debugging/index.md) works with the boards below without extra configuration.
+[Debugging](../../debugging/index.md) works with the boards below without extra configuration.
 
 ### Debug probes
 
-Select a [debug probe](../../guides/debugging/index.md#debugging-tools) with the [debug_tool](../../reference/platformio-ini/env/debug-tool.md) option in [platformio.ini](../../reference/platformio-ini/index.md). Each board's page lists its compatible probes.
+Select a [debug probe](../../debugging/probes/index.md) with the [debug_tool](../../reference/platformio-ini/env/debug-tool.md) option in [platformio.ini](../../reference/platformio-ini/index.md). Each board's page lists its compatible probes.
 
 :::warning
 
@@ -79,17 +79,17 @@ board = ...
 
 | Name | Description |
 |---|---|
-| [framework-shakti-sdk](https://registry.platformio.org/tools/platformio/framework-shakti-sdk) | A software development kit for developing applications on Shakti class of processors |
-| [tool-jlink](https://registry.platformio.org/tools/platformio/tool-jlink) | Software and Documentation Pack for SEGGER J-Link debug probes |
-| [tool-openocd-riscv](https://registry.platformio.org/tools/platformio/tool-openocd-riscv) | Fork of Open On-Chip Debugger that has RISC-V support |
-| [tool-qemu-riscv](https://registry.platformio.org/tools/platformio/tool-qemu-riscv) | QEMU is a generic and open source machine emulator and virtualizer |
-| [toolchain-riscv](https://registry.platformio.org/tools/platformio/toolchain-riscv) | GNU toolchain for RISC-V, including GCC |
+| [framework-shakti-sdk](https://registry.piolabs.com/tools/platformio/framework-shakti-sdk) | A software development kit for developing applications on Shakti class of processors |
+| [tool-jlink](https://registry.piolabs.com/tools/platformio/tool-jlink) | Software and Documentation Pack for SEGGER J-Link debug probes |
+| [tool-openocd-riscv](https://registry.piolabs.com/tools/platformio/tool-openocd-riscv) | Fork of Open On-Chip Debugger that has RISC-V support |
+| [tool-qemu-riscv](https://registry.piolabs.com/tools/platformio/tool-qemu-riscv) | QEMU is a generic and open source machine emulator and virtualizer |
+| [toolchain-riscv](https://registry.piolabs.com/tools/platformio/toolchain-riscv) | GNU toolchain for RISC-V, including GCC |
 
 :::warning
 
 **Linux:**
 
-- Install the [udev rules](../../get-started/install/udev-rules.md).
+- Install the [udev rules](../../core/install/udev-rules.md).
 - On a Raspberry Pi, [enable the serial port](https://hallard.me/enable-serial-port-on-raspberry-pi/).
 
 **Windows:**

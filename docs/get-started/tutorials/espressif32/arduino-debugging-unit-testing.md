@@ -5,7 +5,7 @@ description: Build, upload, debug and unit test an Arduino project on the ESP32-
 
 # Arduino on ESP32-DevKitC: debugging and unit testing
 
-In this tutorial you use [PlatformIO IDE for VS Code](../../../guides/ide/vscode.md)
+In this tutorial you use [PlatformIO IDE](../../../ide/index.md)
 to create an [Arduino](/hardware/frameworks/arduino) project for the
 ESP32-DevKitC board, upload it, debug it over JTAG, run unit tests on the
 board and, finally, add a Bluetooth LE service.
@@ -15,19 +15,19 @@ board and, finally, add a Bluetooth LE service.
 
 ## What you need {#what-you-need}
 
-- [PlatformIO IDE for VS Code](../../../guides/ide/vscode.md), installed.
+- [PlatformIO IDE](../../../ide/index.md), installed.
 - An [Espressif ESP32 Dev Module](/hardware/boards/espressif32/esp32dev)
   (ESP32-DevKitC) board.
 - For debugging, a JTAG probe. This tutorial uses an
-  [Olimex ARM-USB-OCD-H](../../../hardware/debug-probes/olimex-arm-usb-ocd-h.md);
-  an [Olimex ARM-USB-OCD](../../../hardware/debug-probes/olimex-arm-usb-ocd.md)
-  or [Olimex ARM-USB-TINY](../../../hardware/debug-probes/olimex-jtag-tiny.md)
+  [Olimex ARM-USB-OCD-H](../../../debugging/probes/olimex-arm-usb-ocd-h.md);
+  an [Olimex ARM-USB-OCD](../../../debugging/probes/olimex-arm-usb-ocd.md)
+  or [Olimex ARM-USB-TINY](../../../debugging/probes/olimex-jtag-tiny.md)
   also works with a matching [`debug_tool`](../../../reference/platformio-ini/env/debug-tool.md)
   value.
 
 ## Create the project {#setting-up-the-project}
 
-1. Open [PlatformIO Home](../../platformio-home.md) with the **Home** button on
+1. Open [PlatformIO Home](../../../ide/platformio-home.md) with the **Home** button on
    the PlatformIO toolbar, and select **New Project**:
 
    ![PlatformIO Home with the New Project button](./img/arduino-debugging-unit-testing-1.png)
@@ -68,7 +68,7 @@ void loop()
 1. Build the project. Use any of these:
 
    - **Build** in the **Project Tasks** panel
-   - The **Build** button on the [PlatformIO toolbar](../../../guides/ide/vscode.md#platformio-toolbar)
+   - The **Build** button on the [PlatformIO toolbar](../../../ide/interface.md#platformio-toolbar)
    - **Command Palette** > **PlatformIO: Build**
    - <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>B</kbd> (<kbd>Cmd</kbd>+<kbd>Alt</kbd>+<kbd>B</kbd> on macOS)
 
@@ -143,12 +143,12 @@ Connect the JTAG probe to the board:
 
    ![Debugging with breakpoints and watched variables](./img/arduino-debugging-unit-testing-11.png)
 
-For more about debugging, see [Debugging](../../../guides/debugging/index.md).
+For more about debugging, see [Debugging](../../../debugging/index.md).
 
 ## Write unit tests {#writing-unit-tests}
 
-[Unit tests](../../../guides/unit-testing/index.md) with the
-[Unity](../../../guides/unit-testing/frameworks/unity.md) framework use four
+[Unit tests](../../../unit-testing/index.md) with the
+[Unity](../../../unit-testing/frameworks/unity.md) framework use four
 functions:
 
 - `setUp()` runs before each test and `tearDown()` after it. Use them to
@@ -318,6 +318,6 @@ To go further:
 
 - [Espressif 32 platform](/hardware/platforms/espressif32): configuration,
   file systems and over-the-air updates.
-- [Unit testing](../../../guides/unit-testing/index.md): run tests on the host
+- [Unit testing](../../../unit-testing/index.md): run tests on the host
   or in CI.
-- [Debugging](../../../guides/debugging/index.md): all debugging features.
+- [Debugging](../../../debugging/index.md): all debugging features.

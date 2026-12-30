@@ -29,7 +29,7 @@ A double-hyphen `--` flag is required before a command when passing its options.
 
 ### `-p, --package` {#cmdoption-pio-pkg-exec-p}
 
-Run a command from the specified package using [Package Specifications](./install.md#cmd-pkg-install-specifications). If a package has not been installed yet, PlatformIO will install it from the [PlatformIO Registry](https://registry.platformio.org).
+Run a command from the specified package using [Package Specifications](./install.md#cmd-pkg-install-specifications). If a package has not been installed yet, PlatformIO will install it from the [PlatformIO Registry](https://registry.piolabs.com).
 
 If a package is not provided, run an arbitrary command from the first matched installed package.
 

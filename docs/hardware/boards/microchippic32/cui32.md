@@ -1,6 +1,6 @@
 ---
 title: "Pic32 CUI32-Development Stick"
-custom_edit_url: "https://github.com/platformio/platformio-docs/blob/develop/scripts/docspregen.py"
+custom_edit_url: "https://github.com/platformio/platformio-docs/tree/develop/scripts/docspregen"
 description: "Pic32 CUI32-Development Stick (32MX440F512H, 80MHz, 508KB flash, 32KB RAM): PlatformIO board ID, configuration, uploading and debugging."
 displayed_sidebar: "hardware"
 ---
@@ -17,7 +17,7 @@ Platform [Microchip PIC32](../../platforms/microchippic32.md): Microchip's 32-bi
 | **Frequency** | 80MHz |
 | **Flash** | 508KB |
 | **RAM** | 32KB |
-| **Vendor** | [SparkFun](https://www.sparkfun.com/products/retired/9645?utm_source=platformio.org&utm_medium=docs) |
+| **Vendor** | [SparkFun](https://www.sparkfun.com/products/retired/9645?utm_source=docs.piolabs.com&utm_medium=docs) |
 
 ## Configuration
 
@@ -45,7 +45,7 @@ board_build.f_cpu = 80000000L
 
 ## Debugging
 
-[Debugging](../../../guides/debugging/index.md) does not support the Pic32 CUI32-Development Stick yet.
+[Debugging](../../../debugging/index.md) does not support the Pic32 CUI32-Development Stick yet.
 
 ## Frameworks
 

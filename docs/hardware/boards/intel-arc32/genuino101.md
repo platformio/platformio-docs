@@ -1,6 +1,6 @@
 ---
 title: "Arduino/Genuino 101"
-custom_edit_url: "https://github.com/platformio/platformio-docs/blob/develop/scripts/docspregen.py"
+custom_edit_url: "https://github.com/platformio/platformio-docs/tree/develop/scripts/docspregen"
 description: "Arduino/Genuino 101 (ARCV2EM, 32MHz, 152KB flash, 80KB RAM): PlatformIO board ID, configuration, uploading and debugging."
 displayed_sidebar: "hardware"
 ---
@@ -17,7 +17,7 @@ Platform [Intel ARC32](../../platforms/intel-arc32.md): ARC embedded processors 
 | **Frequency** | 32MHz |
 | **Flash** | 152KB |
 | **RAM** | 80KB |
-| **Vendor** | [Intel](https://www.arduino.cc/en/Main/ArduinoBoard101?utm_source=platformio.org&utm_medium=docs) |
+| **Vendor** | [Intel](https://www.arduino.cc/en/Main/ArduinoBoard101?utm_source=docs.piolabs.com&utm_medium=docs) |
 
 ## Configuration
 
@@ -45,7 +45,7 @@ board_build.f_cpu = 32000000L
 
 ## Debugging
 
-[Debugging](../../../guides/debugging/index.md) does not support the Arduino/Genuino 101 yet.
+[Debugging](../../../debugging/index.md) does not support the Arduino/Genuino 101 yet.
 
 ## Frameworks
 

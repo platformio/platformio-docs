@@ -1,6 +1,6 @@
 ---
 title: "MAX32625MBED"
-custom_edit_url: "https://github.com/platformio/platformio-docs/blob/develop/scripts/docspregen.py"
+custom_edit_url: "https://github.com/platformio/platformio-docs/tree/develop/scripts/docspregen"
 description: "MAX32625MBED (MAX32625, 96MHz, 512KB flash, 160KB RAM): PlatformIO board ID, configuration, uploading and debugging."
 displayed_sidebar: "hardware"
 ---
@@ -17,7 +17,7 @@ Platform [Maxim 32](../../platforms/maxim32.md): Maxim's microcontrollers provid
 | **Frequency** | 96MHz |
 | **Flash** | 512KB |
 | **RAM** | 160KB |
-| **Vendor** | [Maxim](https://os.mbed.com/platforms/MAX32625MBED/?utm_source=platformio.org&utm_medium=docs) |
+| **Vendor** | [Maxim](https://os.mbed.com/platforms/MAX32625MBED/?utm_source=docs.piolabs.com&utm_medium=docs) |
 
 ## Configuration
 
@@ -45,7 +45,7 @@ board_build.f_cpu = 96000000L
 
 ## Debugging
 
-[Debugging](../../../guides/debugging/index.md) does not support the MAX32625MBED yet.
+[Debugging](../../../debugging/index.md) does not support the MAX32625MBED yet.
 
 ## Frameworks
 

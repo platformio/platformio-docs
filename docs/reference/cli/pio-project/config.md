@@ -31,7 +31,7 @@ The project directory. Default: the current working directory.
 ### `--lint` {#cmdoption-pio-project-config-lint}
 
 Check `platformio.ini` for errors and warnings instead of showing the
-configuration. Added in PlatformIO Core 6.1.8.
+configuration.
 
 ### `--json-output` {#cmdoption-pio-project-config-json-output}
 

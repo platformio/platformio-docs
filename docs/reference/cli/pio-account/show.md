@@ -1,11 +1,11 @@
 ---
-description: Show your PlatformIO Account profile, packages and subscriptions.
+description: Show your PlatformIO Account profile, plan and subscriptions.
 ---
 
 # pio account show
 
-Show your [PlatformIO Account](../../../get-started/platformio-account.md) profile, the packages and services available to you, and
-your active subscriptions.
+Show your [PlatformIO Account](../../../account/index.md) profile, your plan with its services, and your active
+subscriptions.
 
 ## Usage {#usage}
 

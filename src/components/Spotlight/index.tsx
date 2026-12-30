@@ -4,7 +4,7 @@ import styles from './styles.module.css';
 
 // Spotlight recommends our own posts, docs and news. Its loader script is
 // included via `scripts` in docusaurus.config.ts
-const SPOTLIGHT_ID = 'f837d8c96893e793fdbb230cffb628fc';
+const SPOTLIGHT_ID = '5bb02e0cb87f4f28f7446061c60bed77';
 
 // The loader replaces the <ins> node with the content, so React must not own
 // it: render an empty container and create the <ins> on the client per page

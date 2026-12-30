@@ -1,24 +1,24 @@
 ---
 title: "Linux ARM"
-custom_edit_url: "https://github.com/platformio/platformio-docs/blob/develop/scripts/docspregen.py"
+custom_edit_url: "https://github.com/platformio/platformio-docs/tree/develop/scripts/docspregen"
 description: "The Linux ARM development platform for PlatformIO: configuration, frameworks, packages, debugging and boards."
 ---
 
 # Linux ARM
 
-**Registry:** [https://registry.platformio.org/platforms/platformio/linux_arm](https://registry.platformio.org/platforms/platformio/linux_arm)  
+**Registry:** [https://registry.piolabs.com/platforms/platformio/linux_arm](https://registry.piolabs.com/platforms/platformio/linux_arm)  
 **Configuration:** [platform](../../reference/platformio-ini/env/platform.md) = `platformio/linux_arm`
 
 Linux ARM is a Unix-like and mostly POSIX-compliant computer operating system (OS) assembled under the model of free and open-source software development and distribution. Using host OS (Mac OS X, Linux ARM) you can build native application for Linux ARM platform.
 
-Vendor website: [registry.platformio.org](https://registry.platformio.org/platforms/platformio/linux_arm?utm_source=platformio.org&utm_medium=docs).
+Vendor website: [registry.piolabs.com](https://registry.piolabs.com/platforms/platformio/linux_arm?utm_source=docs.piolabs.com&utm_medium=docs).
 
 ## Examples
 
-Example projects from the [Linux ARM platform repository](https://github.com/platformio/platform-linux_arm/tree/master/examples?utm_source=platformio.org&utm_medium=docs):
+Example projects from the [Linux ARM platform repository](https://github.com/platformio/platform-linux_arm/tree/master/examples?utm_source=docs.piolabs.com&utm_medium=docs):
 
-- [wiringpi-serial](https://github.com/platformio/platform-linux_arm/tree/master/examples/wiringpi-serial?utm_source=platformio.org&utm_medium=docs)
-- [wiringpi-blink](https://github.com/platformio/platform-linux_arm/tree/master/examples/wiringpi-blink?utm_source=platformio.org&utm_medium=docs)
+- [wiringpi-serial](https://github.com/platformio/platform-linux_arm/tree/master/examples/wiringpi-serial?utm_source=docs.piolabs.com&utm_medium=docs)
+- [wiringpi-blink](https://github.com/platformio/platform-linux_arm/tree/master/examples/wiringpi-blink?utm_source=docs.piolabs.com&utm_medium=docs)
 
 ## Stable and upstream versions
 
@@ -48,8 +48,8 @@ platform = https://github.com/platformio/platform-linux_arm.git
 
 | Name | Description |
 |---|---|
-| [framework-wiringpi](https://registry.platformio.org/tools/platformio/framework-wiringpi) | WiringPi is a PIN based GPIO access library written in C for the BCM2835, BCM2836 and BCM2837 SoC devices used in all Raspberry Pi |
-| [toolchain-gccarmlinuxgnueabi](https://registry.platformio.org/tools/platformio/toolchain-gccarmlinuxgnueabi) | GCC Toolchain for Linux ARM GNU EABI |
+| [framework-wiringpi](https://registry.piolabs.com/tools/platformio/framework-wiringpi) | WiringPi is a PIN based GPIO access library written in C for the BCM2835, BCM2836 and BCM2837 SoC devices used in all Raspberry Pi |
+| [toolchain-gccarmlinuxgnueabi](https://registry.piolabs.com/tools/platformio/toolchain-gccarmlinuxgnueabi) | GCC Toolchain for Linux ARM GNU EABI |
 
 ## Frameworks
 

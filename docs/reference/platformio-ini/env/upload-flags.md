@@ -1,5 +1,5 @@
 ---
-description: "An extra flags for `uploader` tool (platformio.ini option upload_flags)."
+description: "Extra command-line options for the upload tool (platformio.ini option upload_flags)."
 ---
 
 # `upload_flags`
@@ -8,7 +8,7 @@ description: "An extra flags for `uploader` tool (platformio.ini option upload_f
 - **Multiple values:** Yes
 - **Environment variable:** [`PLATFORMIO_UPLOAD_FLAGS`](../../environment-variables.md#envvar-PLATFORMIO_UPLOAD_FLAGS), appended to the values in `platformio.ini`
 
-Extra flags for uploader. Will be added to the end of uploader command. If you need to override uploader command or base flags please use [extra_scripts](./extra-scripts.md).
+Extra flags for uploader. Will be added to the end of uploader command. If you need to override uploader command or base flags, use [extra_scripts](./extra-scripts.md).
 
 ## Example
 

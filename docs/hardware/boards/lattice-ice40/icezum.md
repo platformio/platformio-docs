@@ -1,6 +1,6 @@
 ---
 title: "IceZUM Alhambra FPGA"
-custom_edit_url: "https://github.com/platformio/platformio-docs/blob/develop/scripts/docspregen.py"
+custom_edit_url: "https://github.com/platformio/platformio-docs/tree/develop/scripts/docspregen"
 description: "IceZUM Alhambra FPGA (ICE40-HX1K-TQ144, 12MHz, 32KB flash, 32KB RAM): PlatformIO board ID, configuration, uploading and debugging."
 displayed_sidebar: "hardware"
 ---
@@ -17,7 +17,7 @@ Platform [Lattice iCE40](../../platforms/lattice-ice40.md): The iCE40 family of 
 | **Frequency** | 12MHz |
 | **Flash** | 32KB |
 | **RAM** | 32KB |
-| **Vendor** | [FPGAwars](https://github.com/FPGAwars/icezum/wiki?utm_source=platformio.org&utm_medium=docs) |
+| **Vendor** | [FPGAwars](https://github.com/FPGAwars/icezum/wiki?utm_source=docs.piolabs.com&utm_medium=docs) |
 
 ## Configuration
 
@@ -45,4 +45,4 @@ board_build.f_cpu = 12000000L
 
 ## Debugging
 
-[Debugging](../../../guides/debugging/index.md) does not support the IceZUM Alhambra FPGA yet.
+[Debugging](../../../debugging/index.md) does not support the IceZUM Alhambra FPGA yet.

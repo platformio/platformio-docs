@@ -4,7 +4,7 @@ description: "Run project tests on host (local) machine using PlatformIO Unit Te
 
 # pio test
 
-Helper command for local [Unit Testing](../../guides/unit-testing/index.md).
+Helper command for local [Unit Testing](../../unit-testing/index.md).
 
 ## Usage {#usage}
 
@@ -14,7 +14,7 @@ pio test [OPTIONS]
 
 ## Description {#description}
 
-Run project tests on host (local) machine using PlatformIO [Unit Testing](../../guides/unit-testing/index.md).
+Run project tests on host (local) machine using PlatformIO [Unit Testing](../../unit-testing/index.md).
 
 ## Options {#options}
 
@@ -42,13 +42,13 @@ For example, `pio test --ignore "embedded/*" -i "test_suite[13]"`
 
 ### `--upload-port` {#cmdoption-pio-test-upload-port}
 
-A port that is intended for firmware uploading. To list available ports please use the [pio device list](./pio-device/list.md) command.
+A port that is intended for firmware uploading. To list the available ports, use the [pio device list](./pio-device/list.md) command.
 
 If the upload port is not specified, PlatformIO will try to detect it automatically.
 
 ### `--test-port` {#cmdoption-pio-test-test-port}
 
-A Serial/UART port that PlatformIO uses as a communication interface between PlatformIO Unit Test Engine and target device. To list available ports please use [pio device list](./pio-device/list.md) command.
+A Serial/UART port that PlatformIO uses as a communication interface between PlatformIO Unit Test Engine and target device. To list the available ports, use [pio device list](./pio-device/list.md) command.
 
 If test port is not specified, PlatformIO will try to detect it automatically.
 
@@ -70,7 +70,8 @@ Skip the building stage.
 
 ### `--without-uploading` {#cmdoption-pio-test-without-uploading}
 
-Skip the uploading stage.
+Skip the uploading stage. You don't need the option if the development platform
+runs the tests in a [simulator](../../unit-testing/simulators/index.md#platform-simulator).
 
 ### `--without-testing` {#cmdoption-pio-test-without-testing}
 
@@ -82,7 +83,7 @@ Disable software reset via `Serial.DTR/RST` before test running. In this case, n
 
 :::warning
 
-If the board does not support software reset via `Serial.DTR/RTS` you should add >2 seconds delay before `UNITY_BEGIN()`. We need that time to establish a `Serial` communication between the host machine and the target device. See [Unit Testing](../../guides/unit-testing/index.md).
+If the board does not support software reset via `Serial.DTR/RTS` you should add >2 seconds delay before `UNITY_BEGIN()`. We need that time to establish a `Serial` communication between the host machine and the target device. See [Unit Testing](../../unit-testing/index.md).
 
 :::
 
@@ -100,7 +101,7 @@ The initial state of the `DTR` line (`0` or `1`) of the serial connection that c
 
 Pass an extra argument to the testing program. Multiple arguments are allowed.
 
-If you need to pass extra arguments permanently per a testing environment, please take a look at the [test_testing_command](../platformio-ini/env/test-testing-command.md).
+If you need to pass extra arguments permanently per a testing environment, take a look at the [test_testing_command](../platformio-ini/env/test-testing-command.md).
 
 **Example**
 
@@ -141,4 +142,4 @@ Control verbosity level.
 
 ## Examples {#examples}
 
-For the examples see [Unit Testing](../../guides/unit-testing/index.md) page.
+For the examples see [Unit Testing](../../unit-testing/index.md) page.

@@ -1,5 +1,5 @@
 ---
-description: "def post_program_action(source, target, env):     print('Program has been built!')     program_path = target[0].get_abspath()     print('Program path', program_path)     # Use case: sign a firmware, do any manipulations with ELF, etc     # env.Execute(f'sign --elf {program_path}')."
+description: "A Python script that PlatformIO runs with the build environment of a library before it builds the library, in library.json."
 ---
 
 # `extraScript`
@@ -9,7 +9,7 @@ description: "def post_program_action(source, target, env):     print('Program h
 
 :::info[See also]
 
-Read [Advanced Scripting](../../../guides/scripting/index.md) and [Construction Environments](../../scripting-api/construction-environments.md) guides first.
+Read [Extending the build](../../../core/scripting/index.md) and [Construction Environments](../../scripting-api/construction-environments.md) guides first.
 
 :::
 
@@ -61,7 +61,7 @@ build_flags = -DHAL=bar
 
 `library.json`
 
-```ini
+```json
 {
     "name": "SomeLib",
     "version": "0.0.0",

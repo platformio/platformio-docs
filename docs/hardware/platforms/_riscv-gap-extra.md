@@ -2,7 +2,7 @@
 
 ### Drivers {#drivers}
 
-See "Drivers" section for [FTDI Chip](../debug-probes/ftdi.md) debug probe.
+See "Drivers" section for [FTDI Chip](../../debugging/probes/ftdi.md) debug probe.
 
 ### AutoTiler {#autotiler}
 
@@ -40,7 +40,7 @@ You can configure "boot mode" and list of upload commands using [`platformio.ini
 
 #### Run from RAM {#run-from-ram}
 
-This is a default behavior when you run "Upload" task in [PlatformIO IDE](../../get-started/platformio-ide.md) or use [PlatformIO Core (CLI)](../../get-started/platformio-core.md) and [`pio run --target`](../../reference/cli/pio-run.md#cmdoption-pio-run-t) command with `upload` target.
+This is a default behavior when you run "Upload" task in [PlatformIO IDE](../../ide/index.md) or use [PlatformIO Core (CLI)](../../core/index.md) and [`pio run --target`](../../reference/cli/pio-run.md#cmdoption-pio-run-t) command with `upload` target.
 
 #### Run from RAM (without any bridge interaction) {#run-from-ram-without-any-bridge-interaction}
 
@@ -54,7 +54,7 @@ This is a default behavior when you run "Upload" task in [PlatformIO IDE](../../
   board_upload.commands = load start
   ```
 
-- Run "Upload" task in [PlatformIO IDE](../../get-started/platformio-ide.md) or use [PlatformIO Core (CLI)](../../get-started/platformio-core.md) and [`pio run --target`](../../reference/cli/pio-run.md#cmdoption-pio-run-t) command with `upload` target.
+- Run "Upload" task in [PlatformIO IDE](../../ide/index.md) or use [PlatformIO Core (CLI)](../../core/index.md) and [`pio run --target`](../../reference/cli/pio-run.md#cmdoption-pio-run-t) command with `upload` target.
 
 #### Flash and run from RAM {#flash-and-run-from-ram}
 
@@ -94,7 +94,7 @@ You have to perform [Uploading files to HyperFlash](/hardware/platforms/riscv-ga
   board_upload.commands = reqloop ioloop start wait
   ```
 
-- Run "Upload" task in [PlatformIO IDE](../../get-started/platformio-ide.md) or use [PlatformIO Core (CLI)](../../get-started/platformio-core.md) and [`pio run --target`](../../reference/cli/pio-run.md#cmdoption-pio-run-t) command with `upload` target.
+- Run "Upload" task in [PlatformIO IDE](../../ide/index.md) or use [PlatformIO Core (CLI)](../../core/index.md) and [`pio run --target`](../../reference/cli/pio-run.md#cmdoption-pio-run-t) command with `upload` target.
 
 #### Run from flash (without any bridge interaction) {#run-from-flash-without-any-bridge-interaction}
 
@@ -115,15 +115,15 @@ You have to perform [Uploading files to HyperFlash](/hardware/platforms/riscv-ga
   board_upload.commands = start
   ```
 
-- Run "Upload" task in [PlatformIO IDE](../../get-started/platformio-ide.md) or use [PlatformIO Core (CLI)](../../get-started/platformio-core.md) and [`pio run --target`](../../reference/cli/pio-run.md#cmdoption-pio-run-t) command with `upload` target.
+- Run "Upload" task in [PlatformIO IDE](../../ide/index.md) or use [PlatformIO Core (CLI)](../../core/index.md) and [`pio run --target`](../../reference/cli/pio-run.md#cmdoption-pio-run-t) command with `upload` target.
 
 <a id="platform-riscv-gap-uploadfs"></a>
 
 ### Uploading files to HyperFlash {#uploading-files-to-hyperflash}
 
-1. Create new project using [PlatformIO IDE](../../get-started/platformio-ide.md) or initialize project using [PlatformIO Core (CLI)](../../get-started/platformio-core.md) and [pio project init](../../reference/cli/pio-project/init.md) (if you have not initialized it yet)
+1. Create new project using [PlatformIO IDE](../../ide/index.md) or initialize project using [PlatformIO Core (CLI)](../../core/index.md) and [pio project init](../../reference/cli/pio-project/init.md) (if you have not initialized it yet)
 2. Create `data` folder (it should be on the same level as `src` folder) and put files here. Also, you can specify own location for [data_dir](../../reference/platformio-ini/platformio/data-dir.md)
-3. Run "Upload File System image" task in [PlatformIO IDE](../../get-started/platformio-ide.md) or use [PlatformIO Core (CLI)](../../get-started/platformio-core.md) and [`pio run --target`](../../reference/cli/pio-run.md#cmdoption-pio-run-t) command with `uploadfs` target.
+3. Run "Upload File System image" task in [PlatformIO IDE](../../ide/index.md) or use [PlatformIO Core (CLI)](../../core/index.md) and [`pio run --target`](../../reference/cli/pio-run.md#cmdoption-pio-run-t) command with `uploadfs` target.
 
 Examples:
 

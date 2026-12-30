@@ -1,5 +1,5 @@
 ---
-description: "A custom testing command that runs test cases and returns results to the standard output (platformio.ini option test_testing_command)."
+description: "A command that runs the test program, such as a simulator, and prints its output for the test runner (platformio.ini option test_testing_command)."
 ---
 
 # `test_testing_command`
@@ -32,4 +32,9 @@ test_testing_command =
 
 Note that you can pass extra arguments to the program using CLI and [`pio test --program-arg`](../../cli/pio-test.md#cmdoption-pio-test-a) option.
 
-See [Simulators](../../../guides/unit-testing/simulators/index.md) examples.
+The command replaces the simulator that a development platform provides. On an
+embedded platform without such a simulator, `pio test` still uploads the
+firmware first: skip it with
+[`--without-uploading`](../../cli/pio-test.md#cmdoption-pio-test-without-uploading).
+
+See [Simulators](../../../unit-testing/simulators/index.md) examples.

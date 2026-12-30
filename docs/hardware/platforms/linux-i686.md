@@ -1,23 +1,23 @@
 ---
 title: "Linux i686"
-custom_edit_url: "https://github.com/platformio/platformio-docs/blob/develop/scripts/docspregen.py"
+custom_edit_url: "https://github.com/platformio/platformio-docs/tree/develop/scripts/docspregen"
 description: "The Linux i686 development platform for PlatformIO: configuration, frameworks, packages, debugging and boards."
 ---
 
 # Linux i686
 
-**Registry:** [https://registry.platformio.org/platforms/platformio/linux_i686](https://registry.platformio.org/platforms/platformio/linux_i686)  
+**Registry:** [https://registry.piolabs.com/platforms/platformio/linux_i686](https://registry.piolabs.com/platforms/platformio/linux_i686)  
 **Configuration:** [platform](../../reference/platformio-ini/env/platform.md) = `platformio/linux_i686`
 
 Linux i686 (32-bit) is a Unix-like and mostly POSIX-compliant computer operating system (OS) assembled under the model of free and open-source software development and distribution. Using host OS (Mac OS X or Linux 32-bit) you can build native application for Linux i686 platform.
 
-Vendor website: [registry.platformio.org](https://registry.platformio.org/platforms/platformio/linux_i686?utm_source=platformio.org&utm_medium=docs).
+Vendor website: [registry.piolabs.com](https://registry.piolabs.com/platforms/platformio/linux_i686?utm_source=docs.piolabs.com&utm_medium=docs).
 
 ## Examples
 
-Example projects from the [Linux i686 platform repository](https://github.com/platformio/platform-linux_i686/tree/master/examples?utm_source=platformio.org&utm_medium=docs):
+Example projects from the [Linux i686 platform repository](https://github.com/platformio/platform-linux_i686/tree/master/examples?utm_source=docs.piolabs.com&utm_medium=docs):
 
-- [hello-world](https://github.com/platformio/platform-linux_i686/tree/master/examples/hello-world?utm_source=platformio.org&utm_medium=docs)
+- [hello-world](https://github.com/platformio/platform-linux_i686/tree/master/examples/hello-world?utm_source=docs.piolabs.com&utm_medium=docs)
 
 ## Stable and upstream versions
 
@@ -47,4 +47,4 @@ platform = https://github.com/platformio/platform-linux_i686.git
 
 | Name | Description |
 |---|---|
-| [toolchain-gcclinux32](https://registry.platformio.org/tools/platformio/toolchain-gcclinux32) | GCC Toolchain for Linux i686 machines |
+| [toolchain-gcclinux32](https://registry.piolabs.com/tools/platformio/toolchain-gcclinux32) | GCC Toolchain for Linux i686 machines |

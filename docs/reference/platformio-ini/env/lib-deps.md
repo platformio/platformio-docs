@@ -1,5 +1,5 @@
 ---
-description: "A list of project library dependencies which should be installed automatically before a build process (platformio.ini option lib_deps)."
+description: "The libraries that an environment depends on, which PlatformIO installs before the build (platformio.ini option lib_deps)."
 ---
 
 # `lib_deps`
@@ -10,7 +10,7 @@ description: "A list of project library dependencies which should be installed a
 
 :::info[See also]
 
-Read [Dependency Management](../../../guides/libraries/dependencies.md) guide first.
+Read [Dependency Management](../../../core/libraries/dependencies.md) guide first.
 
 :::
 
@@ -18,7 +18,7 @@ Specify project dependencies using [Package Specifications](../../cli/pio-pkg/in
 
 If you have multiple build environments that depend on the same libraries, you can use [Section \[env\]](./index.md) or [Interpolation of Values](../interpolation.md) to use the common configuration.
 
-Check the [PlatformIO Registry](https://registry.platformio.org) for the available libraries and the installation instructions.
+Check the [PlatformIO Registry](https://registry.piolabs.com) for the available libraries and the installation instructions.
 
 ## Example
 
@@ -31,12 +31,12 @@ lib_deps =
   ; owner-based declaration
   knolleary/PubSubClient
 
-  ; SemVer specification
-  bblanchon/ArduinoJson @ ~5.6,!=5.4
+  ; version requirement: any 7.x from 7.4.3 on
+  bblanchon/ArduinoJson @ ^7.4.3
 
-  ; external Git resource
-  https://github.com/gioblu/PJON.git#v2.0
+  ; Git repository at a tag
+  https://github.com/knolleary/pubsubclient.git#v2.8
 
-  ; custom name
-  IRremoteESP8266=https://github.com/markszabo/IRremoteESP8266/archive/master.zip
+  ; archive of a tag, installed under a custom name
+  IRremote=https://github.com/crankyoldgit/IRremoteESP8266/archive/refs/tags/v2.9.0.zip
 ```

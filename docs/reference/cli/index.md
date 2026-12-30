@@ -5,7 +5,7 @@ description: Reference of the pio command-line interface - global options and al
 # CLI reference
 
 The `pio` command (also available as `platformio`) is the command-line
-interface of [PlatformIO Core](../../get-started/platformio-core.md).
+interface of [PlatformIO Core](../../core/index.md).
 
 ## Usage {#usage}
 
@@ -58,7 +58,6 @@ pio COMMAND --help
 | [`pio boards`](./pio-boards.md) | List supported boards |
 | [`pio ci`](./pio-ci.md) | Build code in continuous integration |
 | [`pio home`](./pio-home.md) | Start PlatformIO Home |
-| [`pio remote`](./pio-remote/index.md) | Work with devices on remote computers |
 | [`pio account`](./pio-account/index.md) | Manage your PlatformIO Account |
 | [`pio org`](./pio-org/index.md) | Manage organizations |
 | [`pio team`](./pio-team/index.md) | Manage teams |

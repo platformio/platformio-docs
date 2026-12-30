@@ -1,5 +1,5 @@
 ---
-description: "A monitor speed (baud rate) (platformio.ini option monitor_speed)."
+description: "The baud rate of the serial monitor, which must match the rate of the firmware (platformio.ini option monitor_speed)."
 ---
 
 # `monitor_speed`
@@ -13,8 +13,12 @@ A monitor speed ([baud rate](http://en.wikipedia.org/wiki/Baud)). See [`pio devi
 
 ## Example
 
+The firmware opens its serial port with `Serial.begin(115200)`:
+
 ```ini
-[env:custom_monitor_speedrate]
-...
+[env:esp32dev]
+platform = espressif32
+board = esp32dev
+framework = arduino
 monitor_speed = 115200
 ```

@@ -1,6 +1,6 @@
 ---
 title: "chipKIT Lenny"
-custom_edit_url: "https://github.com/platformio/platformio-docs/blob/develop/scripts/docspregen.py"
+custom_edit_url: "https://github.com/platformio/platformio-docs/tree/develop/scripts/docspregen"
 description: "chipKIT Lenny (32MX270F256D, 40MHz, 120KB flash, 32KB RAM): PlatformIO board ID, configuration, uploading and debugging."
 displayed_sidebar: "hardware"
 ---
@@ -17,7 +17,7 @@ Platform [Microchip PIC32](../../platforms/microchippic32.md): Microchip's 32-bi
 | **Frequency** | 40MHz |
 | **Flash** | 120KB |
 | **RAM** | 32KB |
-| **Vendor** | [chipKIT](http://chipkit.net/tag/lenny/?utm_source=platformio.org&utm_medium=docs) |
+| **Vendor** | [chipKIT](http://chipkit.net/tag/lenny/?utm_source=docs.piolabs.com&utm_medium=docs) |
 
 ## Configuration
 
@@ -45,7 +45,7 @@ board_build.f_cpu = 40000000L
 
 ## Debugging
 
-[Debugging](../../../guides/debugging/index.md) does not support the chipKIT Lenny yet.
+[Debugging](../../../debugging/index.md) does not support the chipKIT Lenny yet.
 
 ## Frameworks
 

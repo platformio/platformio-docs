@@ -1,6 +1,6 @@
 ---
 title: "Espressif ESP32-C6-DevKitC-1"
-custom_edit_url: "https://github.com/platformio/platformio-docs/blob/develop/scripts/docspregen.py"
+custom_edit_url: "https://github.com/platformio/platformio-docs/tree/develop/scripts/docspregen"
 description: "Espressif ESP32-C6-DevKitC-1 (ESP32C6, 160MHz, 8MB flash, 320KB RAM): PlatformIO board ID, configuration, uploading and debugging."
 displayed_sidebar: "hardware"
 ---
@@ -17,7 +17,7 @@ Platform [Espressif 32](../../platforms/espressif32.mdx): ESP32 is a series of l
 | **Frequency** | 160MHz |
 | **Flash** | 8MB |
 | **RAM** | 320KB |
-| **Vendor** | [Espressif](https://docs.espressif.com/projects/espressif-esp-dev-kits/en/latest/esp32c6/esp32-c6-devkitc-1/index.html?utm_source=platformio.org&utm_medium=docs) |
+| **Vendor** | [Espressif](https://docs.espressif.com/projects/espressif-esp-dev-kits/en/latest/esp32c6/esp32-c6-devkitc-1/index.html?utm_source=docs.piolabs.com&utm_medium=docs) |
 
 ## Configuration
 
@@ -64,7 +64,7 @@ upload_protocol = esptool
 
 ## Debugging
 
-[Debugging](../../../guides/debugging/index.md) does not support the Espressif ESP32-C6-DevKitC-1 yet.
+[Debugging](../../../debugging/index.md) does not support the Espressif ESP32-C6-DevKitC-1 yet.
 
 ## Frameworks
 

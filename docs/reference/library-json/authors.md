@@ -1,5 +1,5 @@
 ---
-description: "An author contact information."
+description: "The authors and maintainers of a library, with their contacts, in library.json."
 ---
 
 # `authors`
@@ -16,16 +16,20 @@ An author contact information
 
 ## Examples
 
-```javascript
+One author:
+
+```json
 "authors":
 {
     "name": "John Smith",
     "email": "me@john-smith.com",
     "url": "https://www.john-smith/contact"
 }
+```
 
-...
+More than one, with the maintainer marked:
 
+```json
 "authors":
 [
     {

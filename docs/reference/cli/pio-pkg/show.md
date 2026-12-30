@@ -12,7 +12,7 @@ pio pkg show [OPTIONS] [<owner>/]<pkg>[@<version>]
 
 ## Description {#description}
 
-Show package information from the [PlatformIO Registry](https://registry.platformio.org).
+Show package information from the [PlatformIO Registry](https://registry.piolabs.com).
 
 ## Options {#options}
 
@@ -24,7 +24,7 @@ Set the type of a package if there is a conflict name. See supported [Package Ty
 
 ## Examples {#examples}
 
-Show information about [ArduinoJson](https://registry.platformio.org/libraries/bblanchon/ArduinoJson) package
+Show information about [ArduinoJson](https://registry.piolabs.com/libraries/bblanchon/ArduinoJson) package
 
 ```bash
 pio pkg show bblanchon/ArduinoJson
@@ -34,7 +34,7 @@ pio pkg show bblanchon/ArduinoJson
 bblanchon/ArduinoJson
 Library • 6.19.3 • Public • Published Tue Mar  8 16:24:14 2022
 
-https://registry.platformio.org/libraries/bblanchon/ArduinoJson
+https://registry.piolabs.com/libraries/bblanchon/ArduinoJson
 
 A simple and efficient JSON library for embedded C++. ...
 

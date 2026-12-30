@@ -1,5 +1,5 @@
 ---
-description: "An extra flags to be passed to a check tool (platformio.ini option check_flags)."
+description: "Extra command-line options that pio check passes to the static analysis tools, to all of them or to one (platformio.ini option check_flags)."
 ---
 
 # `check_flags`
@@ -14,9 +14,10 @@ Another option for adding flags is [`pio check --flags`](../../cli/pio-check.md#
 ## Example
 
 ```ini
-[env:extra_check_flags]
-platform = ...
-board = ...
+[env:uno]
+platform = atmelavr
+board = uno
+framework = arduino
 check_tool = cppcheck, clangtidy
 check_flags =
   --common-flag
