@@ -11,8 +11,8 @@ first check the basics:
 - **Linux:** install the [udev rules](./udev-rules.md).
 - **Windows:** install the USB driver from the board manufacturer.
 
-If the installer script fails, report it on
-[GitHub](https://github.com/platformio/platformio-core-installer/issues).
+If the installer script fails and prints an error code, see
+[Installer script errors](./errors.md).
 
 <a id="multiple-pio-cores-issue"></a>
 
