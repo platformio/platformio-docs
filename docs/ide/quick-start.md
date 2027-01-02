@@ -64,13 +64,29 @@ void loop()
 
 ![](./img/platformio-ide-vscode-build-project.png)
 
----
+## Next steps {#next-steps}
 
-**Further for reading**
+Continue in the IDE:
 
-- [Tutorials and Examples](../get-started/tutorials/index.md) (step-by-step tutorials with debugging and unit testing)
-- Learn more about [PlatformIO Toolbar](./interface.md#ide-vscode-toolbar) and other commands (Upload, Clean, Serial Monitor) below
-- [Serial Port Monitor](./serial-monitor.md#ide-vscode-serial-port-monitor)
-- [`platformio.ini`](../reference/platformio-ini/index.md) (change [upload_port](../reference/platformio-ini/env/upload-port.md), configure [build_flags](../reference/platformio-ini/env/build-flags.md), add library dependencies [lib_deps](../reference/platformio-ini/env/lib-deps.md), etc.)
+- [Toolbar and key bindings](./interface.md): upload the firmware, clean the
+  project and switch between environments.
+- [Serial monitor](./serial-monitor.md): read what the board prints.
+- [Debugging](./debugging.md): set breakpoints and inspect variables,
+  peripheral registers and memory.
+- [Unit testing](./unit-testing.md): run tests on your computer or on the board.
 
-**Happy coding with PlatformIO!**
+Follow a complete tutorial, from an empty project to debugging and unit
+testing:
+
+- [Arduino on ESP32-DevKitC](../get-started/tutorials/espressif32/arduino-debugging-unit-testing.md)
+- [ESP-IDF on ESP32-DevKitC](../get-started/tutorials/espressif32/espidf-debugging-unit-testing-analysis.md)
+- [STM32Cube HAL on Nucleo-F401RE](../get-started/tutorials/ststm32/stm32cube-debugging-unit-testing.md)
+- [All tutorials and examples](../get-started/tutorials/index.md)
+
+Configure the project in [`platformio.ini`](../reference/platformio-ini/index.md):
+
+- [`lib_deps`](../reference/platformio-ini/env/lib-deps.md): add libraries.
+- [`build_flags`](../reference/platformio-ini/env/build-flags.md): pass flags to
+  the compiler and the linker.
+- [`upload_port`](../reference/platformio-ini/env/upload-port.md): choose the
+  port when several boards are connected.

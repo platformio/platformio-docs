@@ -40,5 +40,5 @@ use another editor, or build on a CI server. See
 
 ## Next steps {#next-steps}
 
-- [Quick start](./quick-start.md): create, build and upload your first project.
+- [Quick start](./quick-start.mdx): create, build and upload your first project.
 - [CLI reference](../reference/cli/index.md): every `pio` command and option.

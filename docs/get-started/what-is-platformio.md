@@ -73,4 +73,4 @@ The same project builds identically in an IDE, in a terminal and on a
 
 - [Install PlatformIO IDE](../ide/index.md) to start in Visual Studio Code.
 - Prefer the terminal? [Install PlatformIO Core](../core/install/index.md) and
-  follow the [Quick start](../core/quick-start.md).
+  follow the [Quick start](../core/quick-start.mdx).

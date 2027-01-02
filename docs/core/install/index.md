@@ -51,7 +51,7 @@ If the command is not found, see
 - **Linux:** [install the udev rules](./udev-rules.md) so that you can upload
   to boards without root privileges.
 - **Behind a proxy:** [configure the proxy](./proxy-configuration.md).
-- **Next:** follow the [Quick start](../quick-start.md).
+- **Next:** follow the [Quick start](../quick-start.mdx).
 
 ## More topics {#more-topics}
 

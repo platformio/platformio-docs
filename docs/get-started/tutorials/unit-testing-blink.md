@@ -17,17 +17,46 @@ values you write to it.
 For an introduction to testing in PlatformIO, see
 [Unit testing](../../unit-testing/index.md).
 
-## Before you begin {#setting-up-the-project}
+## Create the project {#setting-up-the-project}
 
-Create the "Blink" project from the [Quick start](../../core/quick-start.md). You only
-need the `uno` environment in `platformio.ini`:
+1. [Install PlatformIO Core](../../core/install/index.md). If you use
+   [PlatformIO IDE](../../ide/index.md), you already have it: run the commands in
+   the IDE's terminal.
+2. Create the project:
 
-```ini
-[env:uno]
-platform = atmelavr
-framework = arduino
-board = uno
-```
+   ```bash
+   mkdir blink
+   cd blink
+   pio project init --board uno
+   ```
+
+   `platformio.ini` now contains:
+
+   ```ini
+   [env:uno]
+   platform = atmelavr
+   board = uno
+   framework = arduino
+   ```
+
+3. Create `src/main.cpp` with the following content:
+
+   ```cpp
+   #include <Arduino.h>
+
+   void setup()
+   {
+     pinMode(LED_BUILTIN, OUTPUT);
+   }
+
+   void loop()
+   {
+     digitalWrite(LED_BUILTIN, HIGH);
+     delay(1000);
+     digitalWrite(LED_BUILTIN, LOW);
+     delay(1000);
+   }
+   ```
 
 ## Add the test {#source-files}
 

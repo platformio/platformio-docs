@@ -1,0 +1,396 @@
+---
+description: Create, build and upload your first ESP32 or STM32 project with the PlatformIO Core CLI, using Arduino, ESP-IDF or STM32Cube.
+---
+
+import Tabs from '@theme/Tabs';
+import TabItem from '@theme/TabItem';
+
+# Quick start
+
+In this tutorial you create a project from the command line, build it, upload it
+to a board and see it run. It is for firmware developers who are new to
+PlatformIO. The steps are the same for every board that PlatformIO supports.
+
+Choose the board and framework you want to start with:
+
+| Path | Board | Board ID | Framework | Result |
+| --- | --- | --- | --- | --- |
+| ESP32 with Arduino | [ESP32-DevKitC](/hardware/boards/espressif32/esp32dev) | `esp32dev` | [Arduino](/hardware/frameworks/arduino) | `Hello world!` in the serial monitor |
+| ESP32 with ESP-IDF | [ESP32-DevKitC](/hardware/boards/espressif32/esp32dev) | `esp32dev` | [ESP-IDF](/hardware/frameworks/espidf) | `Hello world!` in the serial monitor |
+| STM32 with STM32Cube | [Nucleo-F401RE](/hardware/boards/ststm32/nucleo-f401re) | `nucleo_f401re` | [STM32Cube](/hardware/frameworks/stm32cube) | The green LED blinks |
+
+If you have another board, read
+[Use a different board](#board-identifier) first.
+
+## Before you begin {/* #before-you-begin */}
+
+- [Install PlatformIO Core](./install/index.md). If you use
+  [PlatformIO IDE](../ide/index.md), you already have it: run the commands
+  below in the IDE's terminal.
+- Get a USB cable that carries data. Some cables only charge.
+- On Linux, install the [udev rules](./install/udev-rules.md) so that you can
+  upload without root privileges.
+- On Windows, install the [ST-LINK driver](../debugging/probes/stlink.md#drivers)
+  if you use the Nucleo board.
+
+<a id="setting-up-the-project"></a>
+
+## Create the project {/* #initialize-project */}
+
+1. Create an empty directory for the project and change to it:
+
+   ```bash
+   mkdir hello
+   cd hello
+   ```
+
+2. Initialize the project with
+   [`pio project init`](../reference/cli/pio-project/init.md):
+
+   <Tabs groupId="quick-start" queryString="path">
+   <TabItem value="arduino" label="ESP32 with Arduino" default>
+
+   ```bash
+   pio project init --board esp32dev -O "framework=arduino" -O "monitor_speed=115200"
+   ```
+
+   </TabItem>
+   <TabItem value="espidf" label="ESP32 with ESP-IDF">
+
+   ```bash
+   pio project init --board esp32dev -O "framework=espidf" -O "monitor_speed=115200"
+   ```
+
+   </TabItem>
+   <TabItem value="stm32cube" label="STM32 with STM32Cube">
+
+   ```bash
+   pio project init --board nucleo_f401re -O "framework=stm32cube"
+   ```
+
+   </TabItem>
+   </Tabs>
+
+   PlatformIO creates the project and installs the development platform,
+   toolchain and framework that the board needs. The first run downloads them,
+   which can take several minutes. It ends with:
+
+   ```text
+   Project has been successfully initialized!
+   ```
+
+Each `-O` option of the command became a line in `platformio.ini`, the
+[project configuration file](../reference/platformio-ini/index.md). The section
+`[env:...]` is a
+[project environment](../reference/platformio-ini/env/index.md): the settings
+for one build of the project.
+
+<Tabs groupId="quick-start" queryString="path">
+<TabItem value="arduino" label="ESP32 with Arduino" default>
+
+```ini
+[env:esp32dev]
+platform = espressif32
+board = esp32dev
+framework = arduino
+monitor_speed = 115200
+```
+
+</TabItem>
+<TabItem value="espidf" label="ESP32 with ESP-IDF">
+
+```ini
+[env:esp32dev]
+platform = espressif32
+board = esp32dev
+framework = espidf
+monitor_speed = 115200
+```
+
+</TabItem>
+<TabItem value="stm32cube" label="STM32 with STM32Cube">
+
+```ini
+[env:nucleo_f401re]
+platform = ststm32
+board = nucleo_f401re
+framework = stm32cube
+```
+
+</TabItem>
+</Tabs>
+
+The project also contains:
+
+| Path | Purpose |
+| --- | --- |
+| `src/` | Your source files |
+| `include/` | Your project header files |
+| `lib/` | Project-specific (private) [libraries](./libraries/index.md) |
+| `test/` | [Unit tests](../unit-testing/index.md) |
+| `.gitignore` | Excludes the `.pio` build directory from version control |
+
+## Add the code {/* #add-the-code */}
+
+Create one file in `src/`:
+
+<Tabs groupId="quick-start" queryString="path">
+<TabItem value="arduino" label="ESP32 with Arduino" default>
+
+```cpp title="src/main.cpp"
+#include <Arduino.h>
+
+void setup()
+{
+  Serial.begin(115200);
+}
+
+void loop()
+{
+  Serial.println("Hello world!");
+  delay(1000);
+}
+```
+
+</TabItem>
+<TabItem value="espidf" label="ESP32 with ESP-IDF">
+
+```c title="src/main.c"
+#include <stdio.h>
+#include "freertos/FreeRTOS.h"
+#include "freertos/task.h"
+
+void app_main(void)
+{
+  while (1)
+  {
+    printf("Hello world!\n");
+    vTaskDelay(pdMS_TO_TICKS(1000));
+  }
+}
+```
+
+</TabItem>
+<TabItem value="stm32cube" label="STM32 with STM32Cube">
+
+```c title="src/main.c"
+#include "stm32f4xx_hal.h"
+
+// The green user LED (LD2) is on PA5
+#define LED_PORT GPIOA
+#define LED_PIN GPIO_PIN_5
+
+int main(void)
+{
+  HAL_Init();
+
+  // Turn on the clock of port A and make the LED pin an output
+  __HAL_RCC_GPIOA_CLK_ENABLE();
+  GPIO_InitTypeDef led = {0};
+  led.Pin = LED_PIN;
+  led.Mode = GPIO_MODE_OUTPUT_PP;
+  HAL_GPIO_Init(LED_PORT, &led);
+
+  while (1)
+  {
+    HAL_GPIO_TogglePin(LED_PORT, LED_PIN);
+    HAL_Delay(1000);
+  }
+}
+
+// HAL_Delay() needs this interrupt to count milliseconds
+void SysTick_Handler(void)
+{
+  HAL_IncTick();
+}
+```
+
+</TabItem>
+</Tabs>
+
+## Build the project {/* #process-project */}
+
+Run [`pio run`](../reference/cli/pio-run.md) in the project directory:
+
+```bash
+pio run
+```
+
+The output ends with the memory that the firmware uses and the result. The
+numbers depend on the board and the framework:
+
+```text
+RAM:   [=         ]   7.1% (used 23208 bytes from 327680 bytes)
+Flash: [==        ]  21.7% (used 284601 bytes from 1310720 bytes)
+...
+========================= [SUCCESS] Took 35.17 seconds =========================
+```
+
+With ESP-IDF, the first build takes a few minutes. It also creates the
+`CMakeLists.txt` files and `sdkconfig.esp32dev`, the ESP-IDF configuration of
+this environment.
+
+## Upload and see it run {/* #upload */}
+
+1. Connect the board over USB. On the ESP32-DevKitC and the Nucleo board, this
+   is the only connection you need.
+
+2. Upload the firmware by running the `upload`
+   [target](../reference/cli/pio-run.md#cmdoption-pio-run-t):
+
+   ```bash
+   pio run -t upload
+   ```
+
+3. Check the result:
+
+   <Tabs groupId="quick-start" queryString="path">
+   <TabItem value="arduino" label="ESP32 with Arduino" default>
+
+   Open the [serial monitor](../reference/cli/pio-device/monitor.md):
+
+   ```bash
+   pio device monitor
+   ```
+
+   After the boot messages, the board prints a line every second:
+
+   ```text
+   Hello world!
+   Hello world!
+   ```
+
+   To close the monitor, press <kbd>Ctrl</kbd>+<kbd>C</kbd>.
+
+   </TabItem>
+   <TabItem value="espidf" label="ESP32 with ESP-IDF">
+
+   Open the [serial monitor](../reference/cli/pio-device/monitor.md):
+
+   ```bash
+   pio device monitor
+   ```
+
+   After the boot messages, the board prints a line every second:
+
+   ```text
+   Hello world!
+   Hello world!
+   ```
+
+   To close the monitor, press <kbd>Ctrl</kbd>+<kbd>C</kbd>.
+
+   </TabItem>
+   <TabItem value="stm32cube" label="STM32 with STM32Cube">
+
+   The green LED (LD2) turns on for one second, then off for one second.
+
+   </TabItem>
+   </Tabs>
+
+### If the upload fails {/* #upload-problems */}
+
+- Run [`pio device list`](../reference/cli/pio-device/list.md) to see whether
+  your computer finds the board. If it doesn't, try another cable, and check the
+  driver or the udev rules.
+- If an ESP32 board doesn't connect, hold its **BOOT** button when the upload
+  starts, and release it when the writing begins.
+- If several boards are connected, choose the port with
+  [`--upload-port`](../reference/cli/pio-run.md#cmdoption-pio-run-upload-port).
+
+## Use a different board {/* #board-identifier */}
+
+Every board has an ID. Find it in the [boards catalog](/hardware/boards) or with
+[`pio boards`](../reference/cli/pio-boards.md), which filters by any text:
+
+```bash
+pio boards esp32-s3-devkitc
+```
+
+```text
+Platform: espressif32
+================================================================================
+ID                        MCU      Frequency    Flash    RAM    Name
+------------------------  -------  -----------  -------  -----  ---------------------------------------------------
+esp32-s3-devkitc-1        ESP32S3  240MHz       8MB      320KB  Espressif ESP32-S3-DevKitC-1-N8 (8 MB QD, No PSRAM)
+rymcu-esp32-s3-devkitc-1  ESP32S3  240MHz       8MB      320KB  RYMCU ESP32-S3-DevKitC-1-N8R2 (8 MB QD, 2 MB PSRAM)
+```
+
+To start a project with another board, use its ID in the
+[first command](#initialize-project). To build this project for a second board,
+add it to the project:
+
+<Tabs groupId="quick-start" queryString="path">
+<TabItem value="arduino" label="ESP32 with Arduino" default>
+
+```bash
+pio project init --board esp32-s3-devkitc-1 -O "framework=arduino" -O "monitor_speed=115200"
+```
+
+The code stays the same. `platformio.ini` now has a second environment, which
+you build and upload by its name:
+
+```bash
+pio run -e esp32-s3-devkitc-1 -t upload
+```
+
+The ESP32-S3-DevKitC-1 has two USB ports. Use the one labeled **UART**: the
+messages of this project go there.
+
+</TabItem>
+<TabItem value="espidf" label="ESP32 with ESP-IDF">
+
+```bash
+pio project init --board esp32-s3-devkitc-1 -O "framework=espidf" -O "monitor_speed=115200"
+```
+
+The code stays the same. `platformio.ini` now has a second environment, which
+you build and upload by its name:
+
+```bash
+pio run -e esp32-s3-devkitc-1 -t upload
+```
+
+The ESP32-S3-DevKitC-1 has two USB ports. Use the one labeled **UART**: the
+messages of this project go there.
+
+</TabItem>
+<TabItem value="stm32cube" label="STM32 with STM32Cube">
+
+```bash
+pio project init --board nucleo_f446re -O "framework=stm32cube"
+```
+
+`platformio.ini` now has a second environment, which you build and upload by its
+name:
+
+```bash
+pio run -e nucleo_f446re -t upload
+```
+
+The code stays the same because both boards have an STM32F4 and the LED on `PA5`.
+For another STM32 family, change the HAL header, such as `stm32g4xx_hal.h`, and
+check the LED pin in the board's manual.
+
+</TabItem>
+</Tabs>
+
+Without `-e`, `pio run` builds all environments.
+
+## Next steps {/* #further-reading */}
+
+Debug and test the same kind of project in PlatformIO IDE:
+
+- [Arduino on ESP32-DevKitC](../get-started/tutorials/espressif32/arduino-debugging-unit-testing.md)
+- [ESP-IDF on ESP32-DevKitC](../get-started/tutorials/espressif32/espidf-debugging-unit-testing-analysis.md)
+- [STM32Cube HAL on Nucleo-F401RE](../get-started/tutorials/ststm32/stm32cube-debugging-unit-testing.md)
+- [More tutorials and examples](../get-started/tutorials/index.md), such as
+  Zephyr on nRF52
+
+Learn more about PlatformIO Core:
+
+- Add libraries: [Library management](./libraries/index.md).
+- Configure your project: [`platformio.ini` reference](../reference/platformio-ini/index.md).
+- Run tests: [Unit testing](../unit-testing/index.md).
+- Debug on hardware: [Debugging](../debugging/index.md).
+- Browse all commands: [CLI reference](../reference/cli/index.md).
