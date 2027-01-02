@@ -48,8 +48,6 @@ board_build.f_cpu = 50000000L
 Vajra on Arty A7-100: Artix-7 FPGA Development Board supports these upload protocols:
 
 - `ftdi`
-- `ftdi`
-- `jlink`
 - `jlink`
 
 The default is `ftdi`.
