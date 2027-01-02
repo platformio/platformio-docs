@@ -129,6 +129,7 @@ const sidebars: SidebarsConfig = {
       'core/install/integration',
       'core/install/uninstall',
       'core/install/troubleshooting',
+      'core/install/errors',
     ]),
     {
       type: 'category',
