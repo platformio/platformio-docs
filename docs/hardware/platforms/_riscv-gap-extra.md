@@ -25,13 +25,13 @@ GAPuino supports 2 main modes:
 1. Running from RAM, `boot_mode=jtag`
 2. Running from HyperFlash, `boot_mode=jtag_hyper`
 
-A running process can be controlled through the internal upload commands:
+PlatformIO passes the upload commands to `plpbridge` in the order you list them.
 
-- `load`, @TODO
-- `reqloop`, @TODO
-- `ioloop`, @TODO
-- `start`, @TODO
-- `wait`, @TODO
+- `load` loads the compiled ELF into target memory.
+- `reqloop` starts the bridge loop that handles firmware requests, such as reading or writing files on the host.
+- `ioloop` relays the firmware's `printf` output and detects when the program exits.
+- `start` starts running the program on the target.
+- `wait` keeps the bridge open until an active loop finishes. With `ioloop` active, the loop finishes when the firmware reports that the program has exited.
 
 You can configure "boot mode" and list of upload commands using [`platformio.ini`](../../reference/platformio-ini/index.md). Default values are:
 
