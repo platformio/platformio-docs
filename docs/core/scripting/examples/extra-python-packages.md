@@ -27,3 +27,11 @@ try:
 except ImportError:
     env.Execute("$PYTHONEXE -m pip install some_package")
 ```
+
+:::note
+
+An [upgrade with the installer script](../../install/installer-script.md#upgrade) builds a
+new environment and removes these packages. The script above installs
+them again at the next build; packages that you installed by hand stay away.
+
+:::

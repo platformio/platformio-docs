@@ -14,6 +14,8 @@ In the case of external programmers, it's easy to brick a board simply by specif
 python -m pip install pymcuprog
 ```
 
+Run the command again after an [upgrade with the installer script](../../core/install/installer-script.md#upgrade), which builds a new virtual environment.
+
 Once `pymcuprog` is installed it can be used as the uploader via a custom [upload_command](../../reference/platformio-ini/env/upload-command.md) option, for example:
 
 ```ini
