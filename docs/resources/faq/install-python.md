@@ -11,15 +11,9 @@ usually need to install it. Download the latest version from
 
 ## Linux {#linux}
 
-Make sure the Python `venv` module is installed: the
-[installer script](../../core/install/installer-script.md) needs it. On
-Debian, Ubuntu and their derivatives:
-
-```bash
-sudo apt install python3-venv
-```
-
-See also [platformio-core-installer#85](https://github.com/platformio/platformio-core-installer/issues/85).
+Use the Python of your distribution if it is 3.9 or later. The
+[installer script](../../core/install/installer-script.md) does not need the
+`python3-venv` package on Debian, Ubuntu and their derivatives.
 
 ## macOS {#macos}
 

@@ -23,6 +23,13 @@ Switch an existing installation to the development version:
 pio upgrade --dev
 ```
 
+If you installed PlatformIO Core with the
+[installer script](./installer-script.md), you can also run:
+
+```bash
+python3 get-platformio.py --core-version dev
+```
+
 Or install it with pip:
 
 ```bash

@@ -80,6 +80,9 @@ environment variable:
    **Move Up**.
 4. Select **OK**, then open a new terminal.
 
+If Windows blocks `pio.exe`, see
+[`pio.exe` is blocked](./errors.md#blocked-pio-exe).
+
 ## Verify {#verify}
 
 Open a new terminal and run:
