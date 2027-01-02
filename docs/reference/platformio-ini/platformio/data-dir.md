@@ -49,3 +49,17 @@ Build and upload the image:
 ```bash
 pio run -t uploadfs
 ```
+
+## Use a different data directory for each environment
+
+Keep `data_dir` in the `[platformio]` section. Use `${PIOENV}` in the
+path to select a directory by the active environment's name:
+
+```ini
+[platformio]
+data_dir = ${PROJECT_DIR}/data-${PIOENV}
+```
+
+If your project defines `[env:wifi]` and `[env:bluetooth]`, put their
+filesystem files in `data-wifi/` and `data-bluetooth/`, respectively.
+Both directories are relative to the project root.
