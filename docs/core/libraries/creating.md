@@ -28,6 +28,25 @@ subfolders. Put example projects in `examples`.
     └── HelloWorld.cpp
 ```
 
+### Test the library in its own repository
+
+Keep the library source files in `src` when you test the library from its own
+repository. PlatformIO does not build `src` when running unit tests by
+default. Enable `test_build_src` in the test environment so the test runner
+links against the library implementation. For example, to run tests on your
+host machine:
+
+```ini
+[env:native]
+platform = native
+test_build_src = yes
+```
+
+If `library.json` declares dependencies that your tests require, list them in
+`lib_deps` under `[env:native]` as well. Run `pio test -e native` from the
+library root. See [Shared code](../../unit-testing/structure/shared-code.md) if
+you also need to exclude an application entry point from the test build.
+
 ## Manifest and publishing {#manifest}
 
 Describe the library in `library.json`: its name, version, dependencies and
