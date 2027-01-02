@@ -8,13 +8,6 @@ description: What each error code of the PlatformIO Core installer script means 
 When the [installer script](./installer-script.md) fails, it prints a code in
 parentheses, one next step and a link to this page. Find your code below.
 
-:::info
-
-These codes belong to version 2.0.0 and later of the installer script. To see
-yours, run `python3 get-platformio.py --version`.
-
-:::
-
 ```text
 error: cannot reach pypi.org (network)
 PlatformIO Core 7.0.0 still works. Nothing changed.

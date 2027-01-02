@@ -10,15 +10,6 @@ that need PlatformIO Core on the user's computer. Use the
 [installer script](./installer-script.md) to check for an existing installation
 and install PlatformIO Core when it is missing.
 
-:::info
-
-This page describes version 2.0 of the installer script. It does not support the
-commands and options of version 1.x, such as `check core` and `--dump-state`. If
-your application needs them, stay with
-[version 1.2.2](https://raw.githubusercontent.com/platformio/platformio-core-installer/v1.2.2/get-platformio.py).
-
-:::
-
 ## Prerequisites {#prerequisite}
 
 ### Python {#python-interpreter}
