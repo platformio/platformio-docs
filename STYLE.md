@@ -40,6 +40,7 @@ is for.
 - Task headings start with a verb: "Install the udev rules".
 - Keep existing explicit heading ids (`{#...}`) when you edit a heading, so
   links keep working. Add new ids only when another page links to the heading.
+  In `.mdx` pages, write the id as a comment: `{/* #... */}`.
 
 ## Procedures
 
