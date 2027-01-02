@@ -86,6 +86,8 @@ used again, even if the version is removed.
 
 Private packages and `--released-at` depend on your plan: see the
 [plans](https://registry.piolabs.com/pricing).
+Your plan also sets the
+[space for published packages](./usage-and-limits.md#space).
 
 ## Publish under an organization {#organization}
 

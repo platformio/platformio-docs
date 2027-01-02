@@ -39,4 +39,4 @@ Search by tier with [`pio pkg search`](../reference/cli/pio-pkg/search.md#search
 | [Find and install packages](./packages.md) | Search, install and version requirements |
 | [Publish packages](./publish.md) | The manifest, packing, publishing and unpublishing |
 | [Access control](./access-control.md) | Public and private packages, access levels |
-| [Usage and limits](./usage-and-limits.md) | Download limits and what happens at the limit |
+| [Usage and limits](./usage-and-limits.md) | Why there are limits, downloads and space by plan, and how to stay below them |

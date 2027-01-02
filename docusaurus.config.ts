@@ -162,10 +162,9 @@ const config: Config = {
           type: 'dropdown',
           position: 'right',
           items: [
-            {type: 'docSidebar', sidebarId: 'ide', label: 'PlatformIO IDE'},
             {type: 'docSidebar', sidebarId: 'core', label: 'PlatformIO Core'},
             {type: 'docSidebar', sidebarId: 'registry', label: 'PlatformIO Registry'},
-            {type: 'docSidebar', sidebarId: 'account', label: 'PlatformIO Account'},
+            {type: 'docSidebar', sidebarId: 'ide', label: 'PlatformIO IDE'},
           ],
         },
         {
@@ -198,6 +197,7 @@ const config: Config = {
           type: 'dropdown',
           position: 'right',
           items: [
+            {type: 'docSidebar', sidebarId: 'account', label: 'PlatformIO Account'},
             {to: '/resources/faq', activeBasePath: '/resources/faq', label: 'FAQ & troubleshooting'},
             {to: '/resources/migration', activeBasePath: '/resources/migration', label: 'Migration'},
             {to: '/resources/changelog', activeBasePath: '/resources/changelog', label: 'Changelog'},
@@ -233,10 +233,9 @@ const config: Config = {
         {
           title: 'Products',
           items: [
-            {label: 'PlatformIO IDE', to: '/ide'},
             {label: 'PlatformIO Core', to: '/core'},
             {label: 'PlatformIO Registry', to: '/registry'},
-            {label: 'PlatformIO Account', to: '/account'},
+            {label: 'PlatformIO IDE', to: '/ide'},
           ],
         },
         {
@@ -251,6 +250,7 @@ const config: Config = {
         {
           title: 'Resources',
           items: [
+            {label: 'PlatformIO Account', to: '/account'},
             {label: 'Get started', to: '/get-started'},
             {label: 'CLI reference', to: '/reference/cli'},
             {label: 'platformio.ini', to: '/reference/platformio-ini'},
